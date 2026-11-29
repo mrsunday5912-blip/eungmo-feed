@@ -100,8 +100,9 @@ def capture_event(browser, event, group, metadata, hosts, source_root, stamp):
             poster = re.sub(REDACT, "[비공개]", metadata["posterText"])
             text += "\n\n공식 공고 화면에 표시된 포스터 글\n" + re.sub(PERSONAL_LABEL, "[비공개]", poster)
         Path(str(stem) + ".png").write_bytes(screenshot)
+        opened = now().isoformat(timespec="seconds")
         Path(str(stem) + ".txt").write_text(
-            f"URL: {url}\nOpenedAt: {now().isoformat()}\nFinalURL: {final}\n\n{text}\n", encoding="utf-8")
+            f"URL: {url}\nOpenedAt: {opened}\nFinalURL: {final}\n\n{text}\n", encoding="utf-8")
 
 
 def capture_notice(browser, url, origins, selector, masks):

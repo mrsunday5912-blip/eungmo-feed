@@ -88,6 +88,8 @@ def url_parts(value):
     if not value or len(value) > 2048 or "\\" in value or any(ord(ch) < 33 for ch in value.strip()):
         raise ValueError("invalid HTTP(S) URL")
     parts = urlsplit(value.strip())
+    if parts.port is not None and parts.port == 0:
+        raise ValueError("invalid URL port")
     if (parts.scheme not in {"http", "https"} or not parts.hostname or
             parts.username is not None or parts.password is not None or not re.fullmatch(
                 r"[a-z0-9.-]+", parts.hostname.encode("idna").decode("ascii"))):
