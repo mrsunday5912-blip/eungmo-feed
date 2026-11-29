@@ -1,7 +1,7 @@
 {
   "format": "eungmo-toss-v1",
   "review": "ai-double-checked",
-  "updatedAt": "2026-11-29T13:46:47+09:00",
+  "updatedAt": "2026-11-29T16:21:34+09:00",
   "officialHosts": [
     "kosis.kr",
     "www.ganghwa.go.kr",
@@ -43,7 +43,9 @@
     "enews.sen.go.kr",
     "ggtour.or.kr",
     "www.kmrb.or.kr",
-    "www.gmhc.kr"
+    "www.gmhc.kr",
+    "cpoint.or.kr",
+    "mvoting.seoul.go.kr"
   ],
   "events": [
     {
@@ -1077,6 +1079,56 @@
         "credit": "AI 이미지",
         "wide": "images/gmhc-website-survey-2026-wide.webp",
         "square": "images/gmhc-website-survey-2026-square.webp"
+      }
+    },
+    {
+      "id": "seoul-november-content-vote-2026",
+      "title": "SEOUL 11월 이달의 콘텐츠 시민투표",
+      "organizer": "서울특별시",
+      "prize": "모바일 커피 쿠폰 · 추첨 100명",
+      "startDate": "2026-11-20",
+      "deadline": "2026-11-29",
+      "deadlineTime": null,
+      "announcementDate": null,
+      "announcementMethod": "공식 공고에 발표 일정과 방법이 안내되지 않았어요.",
+      "rules": "서울시 정책에 관심 있는 서울시민 누구나 서울시 엠보팅에서 기존 후보 콘텐츠 10건 중 최대 3건에 투표할 수 있어요. 투표 참여자 중에서 추첨해요.",
+      "firstPublishedOn": "2026-11-29",
+      "referenceUrl": "https://news.seoul.go.kr/gov/archives/582047",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "verifiedAt": "2026-11-29",
+      "category": "event",
+      "entryUrl": "https://mvoting.seoul.go.kr/99503",
+      "image": {
+        "wide": "images/seoul-november-content-vote-2026-wide.webp",
+        "square": "images/seoul-november-content-vote-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지"
+      }
+    },
+    {
+      "id": "keiti-cpoint-energy-survey-2026",
+      "title": "2026년 탄소중립포인트 에너지 참여 만족도 조사",
+      "organizer": "한국환경산업기술원",
+      "prize": "모바일 상품권 · 추첨 100명",
+      "startDate": "2026-11-11",
+      "deadline": "2026-12-04",
+      "deadlineTime": null,
+      "announcementDate": null,
+      "announcementMethod": "공식 공고에 발표 일정과 방법이 안내되지 않았어요.",
+      "rules": "탄소중립포인트제 에너지 분야 참여와 시스템 이용에 관한 온라인 설문이에요. 공고에 있는 링크나 QR로 설문에 응답하면 참여자 중에서 추첨해요.",
+      "firstPublishedOn": "2026-11-29",
+      "referenceUrl": "https://cpoint.or.kr/user/notice/read.do?notice_seq=12326",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "verifiedAt": "2026-11-29",
+      "category": "survey",
+      "entryUrl": "https://forms.gle/uhLDGue64L1Vg5mGA",
+      "image": {
+        "wide": "images/keiti-cpoint-energy-survey-2026-wide.webp",
+        "square": "images/keiti-cpoint-energy-survey-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지"
       }
     }
   ]
