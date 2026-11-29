@@ -1,7 +1,7 @@
 {
   "format": "eungmo-toss-v4",
   "review": "ai-double-checked",
-  "updatedAt": "2026-11-29T16:21:34+09:00",
+  "updatedAt": "2026-11-29T20:55:53+09:00",
   "officialHosts": [
     "kosis.kr",
     "www.ganghwa.go.kr",
@@ -46,6 +46,8 @@
     "www.gmhc.kr",
     "cpoint.or.kr",
     "mvoting.seoul.go.kr",
+    "mcfamily.or.kr",
+    "gangdong.familynet.or.kr",
     "www.hscity.go.kr",
     "www.stop.or.kr",
     "www.kcdf.or.kr",
@@ -1177,6 +1179,34 @@
         "square": "images/keiti-cpoint-energy-survey-2026-square.webp",
         "kind": "ai",
         "credit": "AI 이미지"
+      },
+      "source": "public"
+    },
+    {
+      "id": "gangdong-family-christmas-quiz-2026",
+      "title": "크리스마스 우리 가족 유형 테스트",
+      "organizer": "강동구가족센터",
+      "prize": "커피 기프티콘 · 10명",
+      "startDate": "2026-11-27",
+      "deadline": "2026-12-11",
+      "deadlineTime": null,
+      "announcementDate": "2026-12-18",
+      "announcementMethod": "강동구가족센터 홈페이지 공지사항에 발표해요.",
+      "rules": "가족 유형 테스트에 참여하면 응모돼요. 참여자 가운데 10명을 무작위로 뽑아요.",
+      "referenceUrl": "https://mcfamily.or.kr/programs/family/15106",
+      "announcementUrl": "https://gangdong.familynet.or.kr/center/lay1/bbs/S295T311C312/A/6/list.do",
+      "resultUrl": null,
+      "category": "event",
+      "entryUrl": "https://forms.gle/g17ZJoBVp3PqGbN36",
+      "firstPublishedOn": "2026-11-29",
+      "verifiedAt": "2026-11-29",
+      "image": {
+        "wide": "images/gangdong-family-christmas-quiz-2026-wide.webp",
+        "square": "images/gangdong-family-christmas-quiz-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
       },
       "source": "public"
     },
