@@ -12,6 +12,8 @@
 
 ## 갱신
 
+정기·빠른확인 회차는 [후보함과 게시 운영](docs/feed-cycle.md)을 따릅니다. 수집기 입력은 [JSON Lines 연결 계약](docs/collection-contract.md)에 맞춥니다.
+
 Node.js 22 이상과 Git으로 저장소에서 아래 순서대로 진행합니다.
 
 1. 직전 검수본에서 초안을 만듭니다. 기존 행사의 `id`와 `firstPublishedOn`을 유지합니다. 공개되지 않은 날짜, 시각, 주소는 `null`로 적습니다. `referenceUrl`은 공고문, `announcementUrl`은 발표 확인 게시판, `resultUrl`은 실제 발표문 주소입니다. 선택 필드 `entryUrl`에는 해당 회차의 공식 공고에 표시된 HTTPS 응모 주소만 적습니다. 개인정보와 추적 매개변수는 금지합니다. 선택 필드 `category`는 `quiz`(퀴즈), `survey`(설문), `event`(추첨·투표·간단 참여) 중 하나여야 합니다. `contest`와 같은 공모전 분류는 검증에서 거부합니다.
