@@ -139,7 +139,11 @@ def capture_notice(browser, url, origins, selector, masks):
         # the saved page area and the saved plain text.
         area.evaluate(r"""(element, {masks, pattern, labels}) => {
             for (const selector of masks) element.querySelectorAll(selector).forEach(node => node.remove());
-            element.querySelectorAll('input, textarea, [contenteditable], iframe').forEach(node => node.remove());
+            element.querySelectorAll('input, textarea, [contenteditable], iframe, #comments, [data-comment-id]').forEach(node => node.remove());
+            for (const table of element.querySelectorAll('table')) {
+                if ([...table.querySelectorAll('th')].some(th => /^(당첨자\s*명단|성명|이름|닉네임|휴대전화번호|쿠폰번호)$/.test(th.innerText.trim())))
+                    table.remove();
+            }
             const redact = new RegExp(pattern, 'giu');
             const personal = new RegExp(labels, 'gu');
             for (const row of element.querySelectorAll('tr')) {

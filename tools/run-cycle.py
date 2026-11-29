@@ -249,6 +249,8 @@ def path_if_present(explicit, default):
 def report(work, db_path, audit, cycle, stamp, mode, plan, details):
     with connect(db_path) as db:
         sources = source_report(db, cycle=cycle)
+        details["research_pending"] = db.execute("""SELECT count(*) FROM candidate
+            WHERE status IN ('새로','원문찾는중','검증중')""").fetchone()[0]
     data = {(row["source_type"], row["source_name"]): row for row in sources}
     for row in plan.get("scans", []):
         key = row["source_type"], row["source_name"]
@@ -340,7 +342,6 @@ def execute(root, stage, db_path, source_root, audit, journal, stamp, cycle, mom
             if row["status"] == "OK_WITHOUT_ENTRY":
                 proposal["event"]["entryUrl"] = None
             approved[feed_id] = proposal
-        details["research_pending"] = len(pending(db, moment))
     final = {**prior, **{key: item["event"] for key, item in approved.items()}}
     publish_time = now()
     closed_new = [key for key, item in approved.items()

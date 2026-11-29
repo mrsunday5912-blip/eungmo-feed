@@ -87,8 +87,12 @@ def parse_review(result, events):
             raise ValueError("verifier output has invalid fields")
         if status == "OK_WITHOUT_ENTRY" and (fields != ["entryUrl"] or not wanted[row["id"]].get("entryUrl")):
             raise ValueError("OK_WITHOUT_ENTRY requires a nonempty entry URL and that field alone")
-        if status == "OK" and fields:
-            raise ValueError("OK cannot include failed fields")
+        if status == "OK" and (fields or row["reason"] != "verified"):
+            raise ValueError("OK requires reason=verified and no failed fields")
+        if status == "OK_WITHOUT_ENTRY" and row["reason"] != "entry_url_unverified":
+            raise ValueError("OK_WITHOUT_ENTRY requires reason=entry_url_unverified")
+        if status == "FAIL" and row["reason"] not in {"source_unavailable", "mismatch", "ineligible", "privacy"}:
+            raise ValueError("FAIL has an unsupported reason")
         answers[row["id"]] = row
     if answers.keys() != wanted.keys():
         raise ValueError("verifier output is missing expected event IDs")
