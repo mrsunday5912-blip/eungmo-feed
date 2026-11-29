@@ -217,7 +217,7 @@ function checkCompanyText(value, path) {
 
 function eventIdentity(event) {
   const normalize = value => value.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '');
-  return normalize(event.organizer) + '|' + normalize(event.title);
+  return [normalize(event.organizer), normalize(event.title), event.deadline ?? ''].join('|');
 }
 
 export function isInstagramPostUrl(value) {
@@ -460,7 +460,7 @@ export function validateCatalog(catalog, previous = null, { sources, schemaOnly 
   const previousById = new Map(previous?.events.map(event => [event.id, event]));
   const previousByIdentity = new Map(previous?.events.map(event => [eventIdentity(event), event.id]));
   const previousBySource = new Map(previous?.events.flatMap(event =>
-    event.referenceUrl ? [[new URL(event.referenceUrl).href, event.id]] : []));
+    event.referenceUrl ? [[new URL(event.referenceUrl).href + '|' + (event.deadline ?? ''), event.id]] : []));
   for (const [i, event] of catalog.events.entries()) {
     const path = 'events[' + i + ']';
     checkFields(event, classified ? [...requiredEventFields, 'source'] : requiredEventFields, path, optionalEventFields);
@@ -560,7 +560,7 @@ export function validateCatalog(catalog, previous = null, { sources, schemaOnly 
     const identity = eventIdentity(event);
     requireCondition(!identities.has(identity), path, '같은 제목과 주최의 행사가 중복되었습니다.');
     identities.add(identity);
-    for (const formerId of [previousByIdentity.get(identity), previousBySource.get(reference?.href)]) {
+    for (const formerId of [previousByIdentity.get(identity), previousBySource.get(reference?.href + '|' + (event.deadline ?? ''))]) {
       requireCondition(!formerId || event.id === formerId, path + '.id', '기존 행사 ID를 바꿀 수 없습니다.');
     }
     if (former) {
@@ -659,6 +659,8 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === resolve(process.argv[1
     const args = process.argv.slice(2);
     const reviewInput = args[0] === '--review-input';
     if (reviewInput) args.shift();
+    const draft = args[0] === '--cycle-draft';
+    if (draft) args.shift();
     const version = args[0] === '--v4' ? 'v4' : args[0] === '--v3' ? 'v3' : args[0] === '--v2';
     if (version) args.shift();
     const sources = reviewInput ? undefined : takeSourceArgs(args);
@@ -668,7 +670,7 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === resolve(process.argv[1
     const previous = reviewInput ? null : readPrevious(version)?.catalog;
     const candidate = reviewInput && !version ? readCatalog(args[0]) : readCandidate(args[0], version);
     const result = validateCatalog(candidate, previous, { sources, schemaOnly: reviewInput });
-    if (result.format === 'eungmo-toss-v4' && !reviewInput) {
+    if (result.format === 'eungmo-toss-v4' && !reviewInput && !draft) {
       checkV4Base(result, readCandidate(undefined, 'v3'));
       checkSnsAssets(result);
     }

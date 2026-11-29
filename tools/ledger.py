@@ -39,6 +39,8 @@ CREATE TABLE IF NOT EXISTS candidate (
     last_seen TEXT NOT NULL,
     search_since TEXT,
     retry_at TEXT,
+    published_at TEXT,
+    published_cycle TEXT,
     feed_id TEXT UNIQUE
 );
 CREATE TABLE IF NOT EXISTS sighting (
@@ -150,7 +152,8 @@ def match_candidate(incoming, rows, explicit_id=None):
         return [row for row in candidates if key and any(
             key == url_keys(value)[index] for value in (row["official_url"], row.get("entry_url")))];
 
-    matches = [] if short_url(url) else matching_urls(rows, exact, 0)
+    known = [row for row in rows if row.get('feed_id')] if short_url(url) else rows
+    matches = matching_urls(known, exact, 0)
     if explicit_id:
         selected = [row for row in rows if row.get("feed_id") == explicit_id]
         if not selected:
@@ -208,6 +211,10 @@ def connect(path):
         db.executescript(SCHEMA)
         with db:
             db.execute("BEGIN IMMEDIATE")
+            columns = {row['name'] for row in db.execute('PRAGMA table_info(candidate)')}
+            for column in ('published_at', 'published_cycle'):
+                if column not in columns:
+                    db.execute('ALTER TABLE candidate ADD COLUMN ' + column + ' TEXT')
             yield db
 
 
@@ -288,15 +295,17 @@ def add_rows(db, incoming, moment, cycle=None):
         review_key = (url_keys(official)[0], name_key(identity), item["deadline"], reason)
         if reason:
             matched = review.get(review_key)
-        elif not matched and not official and (not item["organizer"] or not item["deadline"]):
+        elif not matched:
             # A repeat from the exact same source post can be recognized without
             # assuming its title is a globally unique identity.
             matches = db.execute("""SELECT DISTINCT candidate_id FROM sighting
                 WHERE source_type=? AND source_name=? AND source_url=? AND title=?""",
                 (item["source_type"], item["source_name"], item["source_url"], item["title"])).fetchall()
             if len(matches) == 1:
-                matched = next((row for row in all_rows if row["id"] == matches[0][0] and
-                                not different_dates(identity, row)), None)
+                matched = next((row for row in all_rows if row['id'] == matches[0][0]
+                                and not different_dates(identity, row)
+                                and (not official or not row['official_url'] or short_url(row['official_url']))
+                                and (not name_key(identity) or not name_key(row) or name_key(identity) == name_key(row))), None)
         if matched is None:
             status = "확인필요" if reason else "새로" if official and not short_url(official) else "원문찾는중"
             cursor = db.execute("""INSERT INTO candidate
@@ -314,8 +323,9 @@ def add_rows(db, incoming, moment, cycle=None):
         else:
             candidate_id = matched["id"]
             seen_key = (candidate_id, item["source_type"], item["source_name"], item["source_url"], found)
-            if seen_key in seen or db.execute("""SELECT 1 FROM sighting WHERE candidate_id=?
-                AND source_type=? AND source_name=? AND source_url=? AND found_at=?""", seen_key).fetchone():
+            if (*seen_key, official) in seen or db.execute("""SELECT 1 FROM sighting WHERE candidate_id=?
+                AND source_type=? AND source_name=? AND source_url=? AND found_at=? AND official_url IS ?""",
+                    (*seen_key, official)).fetchone():
                 results.append({"id": candidate_id, "duplicate": True, "recorded": False})
                 continue
             status, reason = matched["status"], matched["reason"]
@@ -340,9 +350,12 @@ def add_rows(db, incoming, moment, cycle=None):
         duplicate = matched is not None
         db.execute("""INSERT INTO sighting
             (candidate_id,source_type,source_name,source_url,official_url,title,found_at,snippet,cycle,duplicate,status,reason)
-            VALUES(?,?,?,?,?,?,?,?,?,?,?,?)""", (candidate_id, item["source_type"], item["source_name"],
+            VALUES(?,?,?,?,?,?,?,?,?,?,?,?)
+            ON CONFLICT(candidate_id,source_type,source_name,source_url,found_at) DO UPDATE
+            SET official_url=excluded.official_url,status=excluded.status,reason=excluded.reason
+            WHERE sighting.official_url IS NULL""", (candidate_id, item["source_type"], item["source_name"],
             item["source_url"], official, item["title"], found, item["snippet"], cycle, duplicate, status, reason))
-        seen.add((candidate_id, item["source_type"], item["source_name"], item["source_url"], found))
+        seen.add((candidate_id, item["source_type"], item["source_name"], item["source_url"], found, official))
         results.append({"id": candidate_id, "duplicate": duplicate, "recorded": True})
     return results
 
@@ -360,6 +373,8 @@ def change_status(db, candidate_id, status, reason, moment, cycle=None):
         raise ValueError(f"unknown candidate {candidate_id}")
     if status not in STATES - {"게시됨"} or row["feed_id"]:
         raise ValueError("published entries are managed by link and the publication cycle")
+    if row['status'] in {'뺌', '마감지남'} and row['status'] != status:
+        raise ValueError('closed candidates remain closed until an eligible new official sighting')
     if status in {"뺌", "확인필요"} and not reason:
         raise ValueError("a reason is required")
     since = row["search_since"] if row["status"] == "원문찾는중" else None
@@ -369,7 +384,7 @@ def change_status(db, candidate_id, status, reason, moment, cycle=None):
         if moment >= datetime.fromisoformat(since) + timedelta(days=7):
             status, reason = "뺌", "7일 동안 공식 원문 미발견"
         else:
-            retry = min(iso(moment + timedelta(hours=1)), iso(datetime.fromisoformat(since) + timedelta(days=7)))
+            retry = min(iso(moment + timedelta(microseconds=1)), iso(datetime.fromisoformat(since) + timedelta(days=7)))
     db.execute("""UPDATE candidate SET status=?,reason=?,search_since=?,retry_at=? WHERE id=?""",
                (status, reason, since, retry, candidate_id))
     update_sightings(db, candidate_id, status, reason, cycle)
@@ -390,12 +405,10 @@ def link(db, candidate_id, feed_id, moment, cycle=None):
     row = db.execute("SELECT status,feed_id FROM candidate WHERE id=?", (candidate_id,)).fetchone()
     if row is None or row["feed_id"] not in {None, feed_id} or row["status"] not in {"검증중", "게시됨"}:
         raise ValueError("link requires a verified candidate and a consistent feed event ID")
-    db.execute("""UPDATE candidate SET status='게시됨',reason=NULL,retry_at=NULL,feed_id=? WHERE id=?""",
-               (feed_id, candidate_id))
-    # Attribute a publication once, to the earliest source that found the event.
-    db.execute("""UPDATE sighting SET status='게시됨',reason=NULL,cycle=coalesce(?,cycle)
-        WHERE id=(SELECT id FROM sighting WHERE candidate_id=? ORDER BY found_at,id LIMIT 1)""",
-        (cycle, candidate_id))
+    db.execute("""UPDATE candidate SET status='게시됨',reason=NULL,retry_at=NULL,feed_id=?,
+        published_at=coalesce(published_at,?),published_cycle=coalesce(published_cycle,?) WHERE id=?""",
+        (feed_id, iso(moment), cycle, candidate_id))
+    update_sightings(db, candidate_id, '게시됨', None, cycle)
 
 
 def expire(db, moment, cycle=None):
@@ -426,10 +439,26 @@ def source_report(db, since=None, cycle=None):
             count["원문 못 찾음"] += 1
         elif row["status"] == "확인필요":
             count["확인필요"] += 1
-        elif row["status"] == "게시됨" and not row["duplicate"]:
-            count["실음"] += 1
+    for row in db.execute("""SELECT s.source_type,s.source_name FROM candidate c JOIN sighting s ON
+        s.id=(SELECT x.id FROM sighting x WHERE x.candidate_id=c.id ORDER BY x.found_at,x.id LIMIT 1)
+        WHERE c.published_at IS NOT NULL AND (? IS NULL OR c.published_at>=?)
+        AND (? IS NULL OR c.published_cycle=?)""", (since, since, cycle, cycle)):
+        counts[row['source_type'], row['source_name']]['실음'] += 1
     return [{"source_type": kind, "source_name": name, **count}
             for (kind, name), count in sorted(counts.items())]
+
+
+def weekly_report(db, work, since):
+    sources = {(row["source_type"], row["source_name"]): row for row in source_report(db, since)}
+    for path in (work / "reports").glob("*.json"):
+        packet = read_json(path)
+        if packet["stamp"] < since:
+            continue
+        for scan in packet["scans"]:
+            key = scan["source_type"], scan["source_name"]
+            row = sources.setdefault(key, {"source_type": key[0], "source_name": key[1]})
+            row["훑은 수"] = row.get("훑은 수", 0) + scan["scanned"]
+    return [sources[key] for key in sorted(sources)]
 
 
 def main():
@@ -477,7 +506,10 @@ def main():
             else:
                 if args.days < 1:
                     raise ValueError("--days must be positive")
-                result = {"sources": source_report(db, iso(moment - timedelta(days=args.days))),
+                database = path_for_db(args.db)
+                default_work = database.parent.parent if os.name == "nt" else database.parent.parent / "cycles"
+                work = path_for_db(os.environ.get("EUNGMO_CYCLE_DIR", default_work))
+                result = {"sources": weekly_report(db, work, iso(moment - timedelta(days=args.days))),
                           "states": dict(db.execute("SELECT status,count(*) FROM candidate GROUP BY status"))}
         print(json.dumps(result, ensure_ascii=False))
         return 2 if errors else 0

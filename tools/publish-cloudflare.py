@@ -24,7 +24,7 @@ WRANGLER = 'wrangler@4.169.0'
 
 def cloudflare_env():
     account = os.environ.get('CLOUDFLARE_ACCOUNT_ID')
-    token = os.environ.get('CLOUDFLARE_API_TOKEN')
+    token = os.environ.get('CLOUDFLARE_API_TOKEN') or os.environ.get('CLOUDFLARE_FEED_DEPLOY_TOKEN')
     if os.name == 'nt' and not (account and token):
         sys.dont_write_bytecode = True
         sys.path.insert(0, str(VAULT))
