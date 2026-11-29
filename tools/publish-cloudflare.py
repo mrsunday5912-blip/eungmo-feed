@@ -53,7 +53,9 @@ def published_revision():
 
 def deployed_revision():
     try:
-        request = Request(f'{ORIGIN}/feed-revision.txt', headers={'Cache-Control': 'no-cache'})
+        request = Request(f'{ORIGIN}/feed-revision.txt', headers={
+            'Cache-Control': 'no-cache', 'User-Agent': 'eungmo-feed-publisher/1.0',
+        })
         with urlopen(request, timeout=10) as response:
             return response.read(128).decode('ascii').strip()
     except (URLError, TimeoutError, UnicodeError):
@@ -73,10 +75,11 @@ def deploy(revision, env, npx):
     with tempfile.TemporaryDirectory(prefix='eungmo-feed-') as temporary:
         work = Path(temporary)
         archive = work / 'feed.zip'
-        git('archive', '--format=zip', '-o', str(archive), revision)
+        # GitHub Pages serves LF bytes. Keep the publishing machine's checkout setting out of the archive.
+        git('-c', 'core.autocrlf=false', 'archive', '--format=zip', '-o', str(archive), revision)
         with ZipFile(archive) as bundle:
             bundle.extractall(work / 'assets')
-        (work / 'assets' / 'feed-revision.txt').write_text(revision + '\n', encoding='ascii')
+        (work / 'assets' / 'feed-revision.txt').write_bytes((revision + '\n').encode('ascii'))
         config = {
             'name': WORKER,
             'compatibility_date': '2026-11-29',
