@@ -1,7 +1,7 @@
 {
   "format": "eungmo-toss-v2",
   "review": "ai-double-checked",
-  "updatedAt": "2026-11-28T16:26:17+09:00",
+  "updatedAt": "2026-11-29T13:46:47+09:00",
   "officialHosts": [
     "kosis.kr",
     "www.ganghwa.go.kr",
@@ -41,7 +41,9 @@
     "stat.mcst.go.kr",
     "ai.kisdi.re.kr",
     "enews.sen.go.kr",
-    "ggtour.or.kr"
+    "ggtour.or.kr",
+    "www.kmrb.or.kr",
+    "www.gmhc.kr"
   ],
   "events": [
     {
@@ -1063,6 +1065,58 @@
         "credit": "AI 이미지",
         "wide": "images/ggtour-platform-survey-2026-wide.webp",
         "square": "images/ggtour-platform-survey-2026-square.webp"
+      },
+      "source": "public"
+    },
+    {
+      "id": "kmrb-homepage-survey-2026",
+      "title": "2026년 홈페이지 서비스 이용 만족도 조사",
+      "organizer": "영상물등급위원회",
+      "prize": "영화관람권",
+      "startDate": "2026-11-19",
+      "deadline": "2026-12-04",
+      "announcementMethod": "발표 일정과 방법은 공고에 안내되지 않았어요.",
+      "rules": "영상물등급위원회 홈페이지 이용자가 온라인 설문을 작성해요. 개인정보 수집·이용에 동의한 참여자 중 추첨해요.",
+      "referenceUrl": "https://www.kmrb.or.kr/main/na/ntt/selectNttInfo.do?bbsId=1008&nttSn=99796&mi=1110",
+      "entryUrl": "https://naver.me/G9UGVo5C",
+      "deadlineTime": null,
+      "announcementDate": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-11-29",
+      "verifiedAt": "2026-11-29",
+      "category": "survey",
+      "image": {
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "wide": "images/kmrb-homepage-survey-2026-wide.webp",
+        "square": "images/kmrb-homepage-survey-2026-square.webp"
+      },
+      "source": "public"
+    },
+    {
+      "id": "gmhc-website-survey-2026",
+      "title": "광주광역정신건강복지센터 홈페이지 이용자 만족도 조사",
+      "organizer": "광주광역정신건강복지센터",
+      "prize": "올리브영 5,000원권 · 60명",
+      "startDate": "2026-11-25",
+      "deadline": "2026-12-06",
+      "announcementMethod": "당첨되지 않은 참여자에게는 별도로 연락하지 않아요.",
+      "rules": "광주광역정신건강복지센터 부설 광주자살예방센터 홈페이지 이용자 대상이에요. 이용 만족도 설문에 응답한 사람 중 60명을 추첨해요.",
+      "referenceUrl": "https://www.gmhc.kr/gallery.do?M=0503010000&S=S01&b_code=0011&b_list=12&keyField=&keyWord=&list_no=75&mod=view&nPage=1&v_type=SK4&vlist_no_npage=0",
+      "entryUrl": "https://forms.gle/i7d7yaxJtBTdpyTJ7",
+      "deadlineTime": null,
+      "announcementDate": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-11-29",
+      "verifiedAt": "2026-11-29",
+      "category": "survey",
+      "image": {
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "wide": "images/gmhc-website-survey-2026-wide.webp",
+        "square": "images/gmhc-website-survey-2026-square.webp"
       },
       "source": "public"
     }
