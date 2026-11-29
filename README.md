@@ -4,6 +4,8 @@
 
 오류를 발견하면 [이 저장소의 이슈](https://github.com/mrsunday5912-blip/eungmo-feed/issues/new)에 행사 제목, 정정할 항목, 확인 가능한 공식 공고 주소를 적어 주세요. 이슈는 공개되므로 개인정보를 적지 마세요.
 
+게시할 커밋을 만든 뒤 `python -X utf8 tools/publish-cloudflare.py --push`를 실행합니다. 이 명령은 GitHub `main`에 올린 공개 스냅샷을 [Cloudflare 정적 피드](https://eungmo-feed.eungmo-note.workers.dev/catalog-v4.json)에도 배포하고 반영된 커밋을 출력합니다. 이미 푸시한 뒤 Cloudflare 배포가 실패했거나 이번 회차의 변경이 없으면 `--push` 없이 실행해 원격 `main`을 대조하고 필요한 경우 배포합니다. Node.js 24와 Python 3이 필요합니다. Windows 게시기는 지정 자격 증명에서 계정과 토큰을 읽습니다. 다른 게시 환경에서는 `CLOUDFLARE_ACCOUNT_ID`와 `CLOUDFLARE_API_TOKEN`을 실행 프로세스의 비밀 환경에 주입합니다.
+
 ## 게재 기준
 
 공공기관과 기업·브랜드 모두 공식 공고에서 확인한 무료 추첨·퀴즈·설문·투표·간단 참여 경품 응모만 게재합니다. 참가자가 작품·아이디어·영상·사진·글·슬로건 등을 만들어 제출하고 그 제출물을 심사해 시상하는 행사와, 참가 방식이나 경품 선정 기준이 불명확한 행사는 제외합니다. 행사 제목에 쓰인 표현에 관계없이 실제 참여 방식과 선정 기준을 공식 원문에서 확인합니다.

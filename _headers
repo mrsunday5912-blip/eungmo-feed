@@ -1,0 +1,11 @@
+/*
+  Access-Control-Allow-Origin: *
+
+/*.json
+  Cache-Control: public, max-age=300, must-revalidate
+
+/images/*
+  Cache-Control: public, max-age=86400
+
+/feed-revision.txt
+  Cache-Control: no-store
