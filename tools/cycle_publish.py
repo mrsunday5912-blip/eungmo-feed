@@ -2,6 +2,7 @@
 
 from contextlib import contextmanager
 import hashlib
+import json
 import os
 from pathlib import Path
 import re
@@ -16,7 +17,7 @@ from cycle_verify import write_json
 from ledger import read_json
 
 FILES = {"public": "catalog.json", "company": "catalog-v2.json",
-         "instagram": "catalog-v3.json", "sns": "catalog-v4.json"}
+         "instagram": "catalog-v3.json", "sns": "catalog-v4.json", "full": "catalog-v5.json"}
 REMOTE = "git@github.com:mrsunday5912-blip/eungmo-feed.git"
 PAGES = "https://mrsunday5912-blip.github.io/eungmo-feed"
 CLOUDFLARE = "https://eungmo-feed.eungmo-note.workers.dev"
@@ -101,7 +102,10 @@ def copy_images(root, event, proof):
 
 
 def configs(root):
-    return {group: read_json(root / name) for group, name in FILES.items()}
+    result = {group: read_json(root / name) for group, name in FILES.items() if (root / name).is_file()}
+    if "full" not in result:
+        result["full"] = dict(result["sns"], format="eungmo-toss-v5")
+    return result
 
 
 def compose(baseline, events, metadata, updated):
@@ -109,10 +113,11 @@ def compose(baseline, events, metadata, updated):
     for event in events.values():
         by_group[layer(event)].append(event)
     public_events = [{key: value for key, value in event.items() if key != "source"} for event in by_group["public"]]
-    public = {**baseline["public"], "events": public_events}
-    company_hosts = dict(baseline["company"].get("companyHosts", {}))
+    full = baseline["full"]
+    public = {**baseline["public"], "officialHosts": list(full["officialHosts"]), "events": public_events}
+    company_hosts = dict(full.get("companyHosts", {}))
     accounts = {row["accountUrl"]: {**row, "postUrls": list(row["postUrls"])}
-                for row in baseline["instagram"].get("officialSocial", [])}
+                for row in full.get("officialSocial", [])}
     for feed_id, item in metadata.items():
         event = events[feed_id]
         group = layer(event)
@@ -149,10 +154,23 @@ def compose(baseline, events, metadata, updated):
           "officialSocial": social, "events": v2_events + by_group["instagram"]}
     v4 = {**baseline["sns"], "officialHosts": v3_hosts, "companyHosts": company_hosts,
           "officialSocial": social, "events": v3["events"] + by_group["sns"]}
-    drafts = dict(zip(FILES, (public, v2, v3, v4)))
+    approved = {**v4, "format": "eungmo-toss-v5", "updatedAt": full["updatedAt"]}
+    project = Path(__file__).resolve().parents[1]
+    script = ("import {readFileSync} from 'node:fs';"
+              "import {buildCatalogs} from './tools/catalog-v5.mjs';"
+              "const input=JSON.parse(readFileSync(0,'utf8'));"
+              "console.log(JSON.stringify(buildCatalogs(input.catalog,{now:Date.parse(input.updated),previous:input.previous}).catalogs));")
+    result = subprocess.run(["node", "--input-type=module", "-e", script], cwd=project,
+                            input=json.dumps({"catalog": approved, "updated": updated, "previous": full}),
+                            text=True, encoding="utf-8", errors="replace", capture_output=True, timeout=90)
+    if result.returncode:
+        raise ValueError("v1~v5 composition failed · " + result.stderr.strip())
+    drafts = dict(zip(FILES, json.loads(result.stdout)))
+    changed = any({**catalog, "updatedAt": None} != {**baseline[group], "updatedAt": None}
+                  for group, catalog in drafts.items())
+    latest = max(updated, *(catalog["updatedAt"] for catalog in baseline.values()))
     for group, catalog in drafts.items():
-        if catalog != baseline[group]:
-            catalog["updatedAt"] = max(updated, baseline[group]["updatedAt"])
+        catalog["updatedAt"] = latest if changed else baseline[group]["updatedAt"]
     return drafts
 
 
@@ -169,23 +187,12 @@ def validate_drafts(root, audit, drafts, options):
 
 
 def integrate(root, audit, baseline, drafts, options, company_enabled):
+    approved = audit / "approved-full.json"
+    write_json(approved, drafts["full"])
+    print(run(root, "node", "tools/sync-v5.mjs", *options, str(approved)).stdout.strip(), flush=True)
     if drafts["public"] != baseline["public"]:
-        write_json(root / FILES["public"], drafts["public"])
         run(root, "node", "tools/snapshot.mjs", *options)
-    company = audit / "approved-company.json"
-    write_json(company, drafts["company"])
-    run(root, "node", "tools/sync-v2.mjs", *options, *([str(company)] if company_enabled else []))
-    instagram = audit / "approved-instagram.json"
-    write_json(instagram, drafts["instagram"])
-    run(root, "node", "tools/sync-v3.mjs", *options, str(instagram), FILES["instagram"])
-    sns = audit / "approved-sns.json"
-    write_json(sns, {"updatedAt": drafts["sns"]["updatedAt"],
-                     "events": [event for event in drafts["sns"]["events"] if event["source"] == "sns"]})
-    run(root, "node", "tools/sync-v4.mjs", *options, str(sns), FILES["sns"])
-    run(root, "node", "tools/validate.mjs", *options)
-    run(root, "node", "tools/sync-v2.mjs", "--check", *options)
-    run(root, "node", "tools/validate.mjs", "--v3", *options)
-    run(root, "node", "tools/sync-v4.mjs", "--check", *options)
+    run(root, "node", "tools/sync-v5.mjs", "--check", *options)
     actual = configs(root)
     for group in drafts:
         if {**actual[group], "updatedAt": None} != {**drafts[group], "updatedAt": None}:
@@ -195,7 +202,10 @@ def integrate(root, audit, baseline, drafts, options, company_enabled):
 def public_bytes(url):
     request = Request(url, headers={"Cache-Control": "no-cache", "User-Agent": "eungmo-feed-cycle/1.0"})
     with urlopen(request, timeout=10) as response:
-        return response.read(2_000_000)
+        result = response.read(10 * 1024 * 1024 + 1)
+        if len(result) > 10 * 1024 * 1024:
+            raise ValueError("published catalog exceeds 10 MiB")
+        return result
 
 
 def hashes(root):

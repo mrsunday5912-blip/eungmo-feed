@@ -222,7 +222,9 @@ def connect(path):
 
 def public_events(root):
     events = {}
-    for name in ("catalog.json", "catalog-v2.json", "catalog-v3.json", "catalog-v4.json"):
+    names = ("catalog-v5.json",) if (root / "catalog-v5.json").is_file() else (
+        "catalog.json", "catalog-v2.json", "catalog-v3.json", "catalog-v4.json")
+    for name in names:
         path = root / name
         if path.exists():
             for entry in read_json(path)["events"]:

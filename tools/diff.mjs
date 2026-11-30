@@ -1,5 +1,5 @@
 import { isDeepStrictEqual } from 'node:util';
-import { eventFields, readCandidate, readPrevious, runCli, takeSourceArgs, validateCatalog } from './validate.mjs';
+import { eventFields, readCandidate, readPrevious, runCli, takeSourceArgs, validateCatalog, validationBaseline } from './validate.mjs';
 
 runCli(() => {
   const args = process.argv.slice(2);
@@ -12,7 +12,7 @@ runCli(() => {
     throw new Error('사용법: node tools/diff.mjs [--changes-json] [--v2] [--sources 원문폴더 YYYYMMDD-HHmm] [후보.json]');
   }
   const previous = readPrevious(v2)?.catalog;
-  const candidate = validateCatalog(readCandidate(args[0], v2), previous, { sources });
+  const candidate = validateCatalog(readCandidate(args[0], v2), validationBaseline(v2), { sources });
   const oldById = new Map(previous?.events.map(event => [event.id, event]));
   const ids = new Set(candidate.events.map(event => event.id));
   const changes = candidate.events.map(event => {
