@@ -1,7 +1,7 @@
 {
   "format": "eungmo-toss-v1",
   "review": "ai-double-checked",
-  "updatedAt": "2026-12-01T05:55:26+09:00",
+  "updatedAt": "2026-12-01T06:31:36+09:00",
   "officialHosts": [
     "kosis.kr",
     "www.ganghwa.go.kr",
@@ -118,7 +118,16 @@
     "chattingpluspc.com",
     "news.sktelecom.com",
     "www.geumcheon.go.kr",
-    "egangdong.kr"
+    "egangdong.kr",
+    "www.goyang.go.kr",
+    "www.cbwf.re.kr",
+    "www.debc.or.kr",
+    "www.kolon.com",
+    "news.bucheon.go.kr",
+    "bgli.re.kr",
+    "tour.gb.go.kr",
+    "www.nowon.kr",
+    "gwangyang.go.kr"
   ],
   "events": [
     {
@@ -147,6 +156,33 @@
       }
     },
     {
+      "id": "cbwf-women-violence-prevention-quiz-2026",
+      "title": "충북여성재단 여성폭력 추방주간 퀴즈 이벤트",
+      "organizer": "충북여성재단",
+      "startDate": "2026-11-25",
+      "deadline": "2026-12-01",
+      "deadlineTime": null,
+      "announcementDate": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "announcementMethod": "당첨자 발표 일정과 방법은 공고에 안내되지 않았어요.",
+      "prize": "음료 기프티콘 · 추첨 300명",
+      "rules": "충북도민 누구나 참여할 수 있어요. 공고의 카드뉴스를 읽고 연결된 구글폼에서 퀴즈 정답을 제출해요. 추첨으로 300명을 선정해요.",
+      "referenceUrl": "https://www.cbwf.re.kr/home/sub.php?menukey=454&mod=view&no=1001938",
+      "entryUrl": "https://forms.gle/n2P5ciVadKa5W5aN8",
+      "category": "quiz",
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "image": {
+        "wide": "images/cbwf-women-violence-prevention-quiz-2026-wide.webp",
+        "square": "images/cbwf-women-violence-prevention-quiz-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
+    },
+    {
       "startDate": "2026-11-18",
       "deadlineTime": null,
       "announcementDate": null,
@@ -169,6 +205,33 @@
         "credit": "AI 이미지",
         "wide": "images/gwangjin-fmc-awareness-survey-2026-wide.webp",
         "square": "images/gwangjin-fmc-awareness-survey-2026-square.webp"
+      }
+    },
+    {
+      "id": "khepi-alcohol-opportunity-cost-certification-2026",
+      "startDate": "2026-11-19",
+      "deadlineTime": null,
+      "announcementDate": "2026-12-04",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "announcementMethod": "2026년 12월 4일 무음모드ON 인스타그램 채널에 당첨자를 발표해요.",
+      "entryUrl": "https://m.site.naver.com/2l8ND",
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "referenceUrl": "https://www.goyang.go.kr/health/user/bbs/BD_selectBbs.do?q_bbsCode=1057&q_bbscttSn=20261123104152544&q_clCode=3",
+      "title": "음주 기회비용 계산기 참여 인증 이벤트",
+      "organizer": "한국건강증진개발원·고양시 일산동구보건소",
+      "deadline": "2026-12-01",
+      "prize": "카카오톡 선물하기 상품권 1만원권 · 추첨 70명",
+      "rules": "음주 기회비용 계산기로 결과 카드를 저장하고 본인 인스타그램 피드에 필수 해시태그와 함께 게시해요. 본문에는 #음주기회비용계산기, 포스터에는 #음주기회비용으로 표기돼 있으며 공통 태그는 #절주하고기부하자예요. 무음모드ON 인스타그램 프로필 링크 또는 첨부 포스터 QR의 이벤트폼을 작성해요. 1인 1회 참여하며 비공개 계정은 당첨에서 제외될 수 있어요. 당첨자 발표 전 계정 팔로우와 게시물을 유지해요.",
+      "category": "event",
+      "image": {
+        "wide": "images/khepi-alcohol-opportunity-cost-certification-2026-wide.webp",
+        "square": "images/khepi-alcohol-opportunity-cost-certification-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
       }
     },
     {
@@ -344,6 +407,31 @@
       "image": {
         "wide": "images/bcf-promotion-channel-survey-2026-wide.webp",
         "square": "images/bcf-promotion-channel-survey-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지"
+      }
+    },
+    {
+      "id": "bucheonpay-incentive-share-2026-11",
+      "title": "부천페이 인센티브 지급방식 변경 안내 소문내기 이벤트",
+      "organizer": "부천시",
+      "prize": "투썸플레이스 생블루베리 요거트 생크림 40명",
+      "startDate": "2026-11-24",
+      "deadline": "2026-12-02",
+      "deadlineTime": null,
+      "announcementDate": "2026-12-09",
+      "announcementMethod": "2026년 12월 9일 당첨자를 발표해요. 구체적인 발표 경로는 공고에 안내되지 않았어요.",
+      "rules": "부천시 공식 인스타그램을 팔로우하고 공고의 SNS 바로가기로 연결된 이벤트 게시물에 친구를 태그해 부천페이 인센티브 지급방식 변경 안내를 소문내는 댓글을 남겨요. 추첨으로 40명을 선정해요.",
+      "firstPublishedOn": "2026-12-01",
+      "referenceUrl": "https://news.bucheon.go.kr/home/kor/M366733089/sns/social/edit.do?idx=cb00d1a0008a85e71a41b8741facbffe4600cbb40bb0cf2bd9994f79223cd6dd",
+      "entryUrl": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "verifiedAt": "2026-12-01",
+      "category": "event",
+      "image": {
+        "wide": "images/bucheonpay-incentive-share-2026-11-wide.webp",
+        "square": "images/bucheonpay-incentive-share-2026-11-square.webp",
         "kind": "ai",
         "credit": "AI 이미지"
       }
@@ -673,6 +761,31 @@
       "image": {
         "wide": "images/mois-population-vote-2026-wide.webp",
         "square": "images/mois-population-vote-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지"
+      }
+    },
+    {
+      "id": "busan-siminopen-participation-2026",
+      "title": "부산 시민열린마루 참여·홈페이지 개선의견 이벤트",
+      "organizer": "부산광역시",
+      "prize": "정책참여: 편의점 모바일 상품권 1만원 50명 · 개선의견: 동백전 정책지원금 2만원 20명(각 추첨)",
+      "startDate": "2026-11-12",
+      "deadline": "2026-12-04",
+      "deadlineTime": null,
+      "announcementDate": null,
+      "announcementMethod": "2026년 12월 11일까지 당첨자에게 개별 연락해요.",
+      "rules": "부산 시정에 관심 있는 시민 누구나 참여할 수 있어요. 공식 공고에 첨부된 홍보물의 부문별 QR코드로 접속해요. 정책참여는 시민열린마루 시민생각에 정책을 제안하거나 다른 제안에 공감·댓글을 남겨요. 개선의견은 홈페이지 이용 불편사항이나 개선의견을 제출해요. 부문별 경품과 인원이 달라요.",
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "referenceUrl": "https://bgli.re.kr/kor/CMS/Board/Board.do?board_seq=26301&mCode=MN098&mgr_seq=29&mode=view",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "entryUrl": null,
+      "category": "event",
+      "image": {
+        "wide": "images/busan-siminopen-participation-2026-wide.webp",
+        "square": "images/busan-siminopen-participation-2026-square.webp",
         "kind": "ai",
         "credit": "AI 이미지"
       }
@@ -1206,162 +1319,6 @@
         "credit": "AI 이미지",
         "wide": "images/ggtour-platform-survey-2026-wide.webp",
         "square": "images/ggtour-platform-survey-2026-square.webp"
-      }
-    },
-    {
-      "id": "gimje-ieda-program-demand-2027",
-      "title": "김제청년공간 E:DA 프로그램 수요조사",
-      "organizer": "김제청년공간 E:DA(이다)",
-      "prize": "모바일 커피 쿠폰 · 200명 무작위 추첨",
-      "startDate": "2026-11-30",
-      "deadline": "2026-12-06",
-      "deadlineTime": null,
-      "announcementDate": null,
-      "announcementMethod": "2026년 12월 둘째 주에 당첨자에게 개별 문자로 안내할 예정이에요. 정확한 날짜는 공고에 안내되지 않았어요.",
-      "rules": "2027년 김제청년공간 교육 프로그램에 대한 수요를 묻는 조사예요. 공식 공고의 네이버폼 링크나 포스터 QR코드로 접속해 설문을 작성하고 제출해요. 성실 응답자 중 200명을 무작위 추첨해요. 참여 대상 제한은 공고에 별도로 안내되지 않았어요.",
-      "referenceUrl": "https://www.ieda.or.kr/naru_board/board2026.php?id=483&naru_show=read&tablename=notice",
-      "announcementUrl": null,
-      "resultUrl": null,
-      "entryUrl": "https://naver.me/5mvf2qRU",
-      "firstPublishedOn": "2026-12-01",
-      "verifiedAt": "2026-12-01",
-      "category": "survey",
-      "image": {
-        "wide": "images/gimje-ieda-program-demand-2027-wide.webp",
-        "square": "images/gimje-ieda-program-demand-2027-square.webp",
-        "kind": "ai",
-        "credit": "AI 이미지",
-        "sourceUrl": null,
-        "license": null
-      }
-    },
-    {
-      "id": "gmhc-website-survey-2026",
-      "title": "광주광역정신건강복지센터 홈페이지 이용자 만족도 조사",
-      "organizer": "광주광역정신건강복지센터",
-      "prize": "올리브영 5,000원권 · 60명",
-      "startDate": "2026-11-25",
-      "deadline": "2026-12-06",
-      "announcementMethod": "당첨되지 않은 참여자에게는 별도로 연락하지 않아요.",
-      "rules": "광주광역정신건강복지센터 부설 광주자살예방센터 홈페이지 이용자 대상이에요. 이용 만족도 설문에 응답한 사람 중 60명을 추첨해요.",
-      "referenceUrl": "https://www.gmhc.kr/gallery.do?M=0503010000&S=S01&b_code=0011&b_list=12&keyField=&keyWord=&list_no=75&mod=view&nPage=1&v_type=SK4&vlist_no_npage=0",
-      "entryUrl": "https://forms.gle/i7d7yaxJtBTdpyTJ7",
-      "deadlineTime": null,
-      "announcementDate": null,
-      "announcementUrl": null,
-      "resultUrl": null,
-      "firstPublishedOn": "2026-11-29",
-      "verifiedAt": "2026-11-29",
-      "category": "survey",
-      "image": {
-        "kind": "ai",
-        "credit": "AI 이미지",
-        "wide": "images/gmhc-website-survey-2026-wide.webp",
-        "square": "images/gmhc-website-survey-2026-square.webp"
-      }
-    },
-    {
-      "deadlineTime": null,
-      "announcementDate": "2026-12-11",
-      "announcementUrl": "https://archive.gugak.go.kr/portal/noticepopup/searchNoticePopup",
-      "resultUrl": null,
-      "entryUrl": null,
-      "id": "gugak-archive-survey-2026",
-      "title": "2026년도 국악아카이브 홈페이지 이용자 만족도 조사",
-      "organizer": "국립국악원",
-      "prize": "1만 원 상당 모바일 기프티콘 · 추첨 100명",
-      "startDate": "2026-11-30",
-      "deadline": "2026-12-06",
-      "announcementMethod": "12월 11일 국악아카이브 홈페이지 공지사항에 발표할 예정이에요.",
-      "rules": "국악아카이브 홈페이지 이용자가 설문에 응답하면 100명을 추첨해요. 1인 1회 참여할 수 있어요.",
-      "referenceUrl": "https://www.gugak.go.kr/site/program/board/basicboard/view?menuid=001005006001&pagesize=10&boardtypeid=58&boardid=49240&lang=ko",
-      "category": "survey",
-      "firstPublishedOn": "2026-11-30",
-      "verifiedAt": "2026-11-30",
-      "image": {
-        "wide": "images/gugak-archive-survey-2026-wide.webp",
-        "square": "images/gugak-archive-survey-2026-square.webp",
-        "kind": "ai",
-        "credit": "AI 이미지",
-        "sourceUrl": null,
-        "license": null
-      }
-    },
-    {
-      "startDate": "2026-11-27",
-      "deadlineTime": null,
-      "announcementDate": null,
-      "announcementUrl": null,
-      "resultUrl": null,
-      "entryUrl": "https://naver.me/5jXcowaG",
-      "announcementMethod": "당첨자 발표 일정과 방법은 공고에 공개되지 않았어요.",
-      "firstPublishedOn": "2026-11-27",
-      "verifiedAt": "2026-11-27",
-      "id": "gwangjin-fmc-innovation-vote-2026",
-      "title": "광진구시설관리공단 적극행정 우수사례 선호도 조사",
-      "organizer": "광진구시설관리공단",
-      "category": "event",
-      "deadline": "2026-12-06",
-      "prize": "음료 쿠폰 · 추첨 100명",
-      "rules": "국민 누구나 기존 적극행정 사례 가운데 가장 공감하는 사례를 온라인 설문에서 선택한 뒤 제출하면 추첨 대상이 돼요.",
-      "referenceUrl": "https://www.gwangjin.or.kr/common/bbs/selectBbs.do?bbs_code=A1021&bbs_seq=3158&sch_type=&sch_text=&currentPage=1",
-      "image": {
-        "kind": "ai",
-        "credit": "AI 이미지",
-        "wide": "images/gwangjin-fmc-innovation-vote-2026-wide.webp",
-        "square": "images/gwangjin-fmc-innovation-vote-2026-square.webp"
-      }
-    },
-    {
-      "id": "jbdc-epeople-2026",
-      "title": "전북개발공사 홈페이지 이용자 만족도 조사",
-      "organizer": "전북개발공사",
-      "prize": "모바일 쿠폰 1만원 상당 · 30명 추첨",
-      "startDate": "2026-11-25",
-      "deadline": "2026-12-06",
-      "deadlineTime": null,
-      "announcementDate": null,
-      "announcementMethod": "2026년 12월 중 당첨자에게 개별 안내해요.",
-      "rules": "전북개발공사 홈페이지 방문자 누구나 14문항 설문에 참여할 수 있어요. 국민생각함 로그인 후 참여할 수 있어요.",
-      "referenceUrl": "https://www.epeople.go.kr/api/thk/qstnr/selectQstnrThinkBoxDetail.npaid?ideaRegNo=1AE-2611-0001272",
-      "announcementUrl": null,
-      "resultUrl": null,
-      "entryUrl": null,
-      "firstPublishedOn": "2026-12-01",
-      "verifiedAt": "2026-12-01",
-      "category": "survey",
-      "image": {
-        "wide": "images/jbdc-epeople-2026-wide.webp",
-        "square": "images/jbdc-epeople-2026-square.webp",
-        "kind": "ai",
-        "credit": "AI 이미지"
-      }
-    },
-    {
-      "id": "jbsci-minor-snow-quiz-2026",
-      "title": "국립전북기상과학관 24절기 소설 퀴즈 이벤트",
-      "organizer": "기상청 국립전북기상과학관",
-      "category": "quiz",
-      "startDate": "2026-11-22",
-      "deadline": "2026-12-06",
-      "deadlineTime": null,
-      "prize": "음료 쿠폰 · 5명 추첨, 금액 미기재",
-      "announcementDate": "2026-12-13",
-      "announcementMethod": "12월 13일 공식 블로그와 인스타그램에서 발표해요.",
-      "rules": "국립전북기상과학관 인스타그램 @jb_sci를 팔로우하고 이벤트 게시물에 좋아요를 눌러요. 게시물에 24절기 퀴즈 정답을 댓글로 남긴 다음 공고의 네이버폼에 참여 정보를 제출해요. 인스타그램 계정이 필요하며, 참여자 중 5명을 추첨해요.",
-      "referenceUrl": "https://science.kma.go.kr/jbsci/kor/festival/event?ca=&idx=54&page=&sel_search=&txt_search=&viewMode=view",
-      "entryUrl": "https://naver.me/FqId2chh",
-      "announcementUrl": null,
-      "resultUrl": null,
-      "firstPublishedOn": "2026-12-01",
-      "verifiedAt": "2026-12-01",
-      "image": {
-        "wide": "images/jbsci-minor-snow-quiz-2026-wide.webp",
-        "square": "images/jbsci-minor-snow-quiz-2026-square.webp",
-        "kind": "ai",
-        "credit": "AI 이미지",
-        "sourceUrl": null,
-        "license": null
       }
     }
   ]
