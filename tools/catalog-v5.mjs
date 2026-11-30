@@ -1,4 +1,5 @@
 import { eventExpired, eventIdentity, isInstagramPostUrl, validateCatalog } from './validate.mjs';
+import { isLegacyCompatibleEvent } from './catalog-policy.mjs';
 
 export const CATALOG_FILES = ['catalog.json', 'catalog-v2.json', 'catalog-v3.json', 'catalog-v4.json', 'catalog-v5.json'];
 
@@ -60,7 +61,8 @@ export function buildCatalogs(input, { now = Date.now(), previous = null } = {})
   const grouped = [...unique].sort((a, b) => eventLayer(a) - eventLayer(b) || deadlineOrder(a, b));
   const full = { ...input, officialSocial: socialFor(input.officialSocial, grouped), events: grouped };
   validateCatalog(full, previous, { schemaOnly: true });
-  const selected = new Set([...grouped].sort(deadlineOrder).slice(0, 80).map(event => event.id));
+  const compatible = grouped.filter(isLegacyCompatibleEvent);
+  const selected = new Set([...compatible].sort(deadlineOrder).slice(0, 80).map(event => event.id));
   const legacy = grouped.filter(event => selected.has(event.id));
   const { companyHosts, officialSocial, ...base } = full;
   const v1 = { ...base, format: 'eungmo-toss-v1', events: legacy.filter(event => eventLayer(event) === 0)
@@ -74,5 +76,6 @@ export function buildCatalogs(input, { now = Date.now(), previous = null } = {})
   const catalogs = [v1, v2, v3, v4, full];
   for (const catalog of catalogs) validateCatalog(catalog, null, { schemaOnly: true });
   return { catalogs, expired: input.events.length - active.length, duplicates: active.length - unique.length,
-    waiting: Math.max(0, full.events.length - v4.events.length) };
+    legacyExcluded: grouped.length - compatible.length,
+    waiting: Math.max(0, compatible.length - v4.events.length) };
 }

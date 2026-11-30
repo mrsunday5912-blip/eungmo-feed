@@ -24,7 +24,7 @@ test('published v5 waiting rows promote without recapture across sync, validate,
   };
   mkdirSync(join(root, 'tools'));
   mkdirSync(join(root, 'images'));
-  for (const name of ['validate.mjs', 'catalog-v5.mjs', 'sync-v5.mjs', 'diff.mjs', 'snapshot.mjs',
+  for (const name of ['validate.mjs', 'catalog-policy.mjs', 'catalog-v5.mjs', 'sync-v5.mjs', 'diff.mjs', 'snapshot.mjs',
     'cycle_publish.py', 'cycle_evidence.py', 'cycle_verify.py', 'ledger.py']) {
     copyFileSync(fileURLToPath(new URL(name, import.meta.url)), join(root, 'tools', name));
   }

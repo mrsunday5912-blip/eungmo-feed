@@ -175,7 +175,7 @@ test('the unified CLI validates every catalog before writing and commits can inc
   const root = mkdtempSync(join(tmpdir(), 's986-cli-'));
   const command = (...args) => spawnSync(args[0], args.slice(1), { cwd: root, encoding: 'utf8', windowsHide: true });
   mkdirSync(join(root, 'tools'));
-  for (const name of ['validate.mjs', 'catalog-v5.mjs', 'sync-v5.mjs']) {
+  for (const name of ['validate.mjs', 'catalog-policy.mjs', 'catalog-v5.mjs', 'sync-v5.mjs']) {
     copyFileSync(fileURLToPath(new URL(name, import.meta.url)), join(root, 'tools', name));
   }
   writeFileSync(join(root, 'feed-settings.json'), JSON.stringify({ company: true }));
@@ -205,7 +205,7 @@ test('check accepts CRLF in all five files while rejecting changed values, inval
   const root = mkdtempSync(join(tmpdir(), 's986-crlf-'));
   const command = (...args) => spawnSync(args[0], args.slice(1), { cwd: root, encoding: 'utf8', windowsHide: true });
   mkdirSync(join(root, 'tools'));
-  for (const name of ['validate.mjs', 'catalog-v5.mjs', 'sync-v5.mjs']) {
+  for (const name of ['validate.mjs', 'catalog-policy.mjs', 'catalog-v5.mjs', 'sync-v5.mjs']) {
     copyFileSync(fileURLToPath(new URL(name, import.meta.url)), join(root, 'tools', name));
   }
   writeFileSync(join(root, 'feed-settings.json'), JSON.stringify({ company: true }));
