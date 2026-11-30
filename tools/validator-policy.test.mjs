@@ -52,6 +52,11 @@ test('company paid participation and gambling remain blocked in text and capture
     assert.throws(() => validateCatalog({ ...catalog, events: [{ ...event, rules: bad }] }, null, { schemaOnly: true }), /참가비|구매|결제|사행성/);
     assert.throws(() => validateCatalog(catalog, null, captured(event, bad)), /참가비|구매|결제|사행성/);
   }
+  const event = { ...base, source: 'company', organizer: '예시 회사', referenceUrl: 'https://company.example/notice/1', rules: '회원가입 후 참여해요.' };
+  for (const path of ['login', 'signin', 'signup', 'checkout', 'redirect']) {
+    assert.throws(() => validateCatalog({ ...full([{ ...event, entryUrl: `https://company.example/${path}` }]),
+      companyHosts: { '예시 회사': ['company.example'] } }, null, { schemaOnly: true }), /entryUrl/);
+  }
 });
 
 test('product name and winner account maintenance text pass the original full notice path', () => {

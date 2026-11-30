@@ -51,7 +51,7 @@ const companyRestrictedText = [
   /(?:도박|사행성|베팅|배팅|카지노|스포츠\s*토토|복권\s*(?:구매|판매)|현금\s*충전)/iu,
 ];
 
-const companyRestrictedPath = /(?:^|\/)(?:checkout|payment|purchase|cart|buy|order|redirect)(?:[._-][\w.-]*|[A-Z][\w.-]*)?(?:\/|$)/;
+const companyRestrictedPath = /(?:^|\/)(?:login|signin|sign-in|signup|sign-up|join|register|checkout|payment|purchase|cart|buy|order|redirect)(?:[._-][\w.-]*|[A-Z][\w.-]*)?(?:\/|$)/;
 const formPath = /\/(?:survey|vote|apply|entry|login|redirect)(?:\/|[a-z0-9_.-]|$)/i;
 const categories = new Set(['quiz', 'survey', 'event']);
 const trackingQueryKey = /^(?:utm_.*|_ga(?:_.*)?|_gl|fbclid|gclid|gclsrc|dclid|msclkid|ttclid|twclid|igsh(?:id)?|mc_[ce]id|mkt_tok|yclid|wbraid|gbraid|si|spm|ref(?:_src|errer)?|tracking(?:[_-]id)?)$/i;
@@ -597,7 +597,7 @@ function validateBaseCatalog(catalog, previous, { sources, schemaOnly = false, v
         const entryPath = decodeURIComponent(entry.pathname);
         requireCondition(!socialHost.test(entry.hostname) && !companyRestrictedPath.test(entryPath) &&
           !companyRestrictedPath.test(entryPath.toLowerCase()),
-          path + '.entryUrl', 'SNS, 구매, 결제, 리디렉션 주소는 사용할 수 없습니다.');
+          path + '.entryUrl', 'SNS, 가입, 로그인, 구매, 결제 주소는 사용할 수 없습니다.');
         if (companyNotice !== undefined) {
           requireCondition(companyNotice.split(/\s+/u).includes(event.entryUrl), path + '.entryUrl',
             '공식 공고 본문에 있는 동일한 주소가 필요합니다.');
