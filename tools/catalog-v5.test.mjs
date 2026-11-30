@@ -173,3 +173,38 @@ test('the unified CLI validates every catalog before writing and commits can inc
   assert.deepEqual(CATALOG_FILES.map(name => readCatalog(join(root, name)).events.length), [80, 80, 80, 80, 81]);
   assert.equal(command(process.execPath, 'tools/sync-v5.mjs', '--check').status, 0);
 });
+
+test('check accepts CRLF in all five files while rejecting changed values, invalid UTF-8 and BOM', () => {
+  const root = mkdtempSync(join(tmpdir(), 's986-crlf-'));
+  const command = (...args) => spawnSync(args[0], args.slice(1), { cwd: root, encoding: 'utf8', windowsHide: true });
+  mkdirSync(join(root, 'tools'));
+  for (const name of ['validate.mjs', 'catalog-v5.mjs', 'sync-v5.mjs']) {
+    copyFileSync(fileURLToPath(new URL(name, import.meta.url)), join(root, 'tools', name));
+  }
+  writeFileSync(join(root, 'feed-settings.json'), JSON.stringify({ company: true }));
+  const rules = '참여 안내의 \\r\\n 문자를 그대로 유지해요.';
+  const catalogs = buildCatalogs(full([{ ...event(0), deadline: '2099-12-31', rules }]), { now }).catalogs;
+  for (const [index, catalog] of catalogs.entries()) writeFileSync(join(root, CATALOG_FILES[index]), JSON.stringify(catalog, null, 2) + '\n');
+  assert.equal(command('git', 'init', '--quiet').status, 0);
+  assert.equal(command('git', 'add', '.').status, 0);
+  assert.equal(command('git', '-c', 'user.name=S986 test', '-c', 'user.email=s986@example.invalid', 'commit', '--quiet', '-m', 'LF baseline').status, 0);
+  const crlf = CATALOG_FILES.map(name => Buffer.from(readFileSync(join(root, name), 'utf8').replace(/\n/g, '\r\n')));
+  for (const [index, name] of CATALOG_FILES.entries()) writeFileSync(join(root, name), crlf[index]);
+  const accepted = command(process.execPath, 'tools/sync-v5.mjs', '--check');
+  assert.equal(accepted.status, 0, accepted.stderr);
+  for (const [index, name] of CATALOG_FILES.entries()) {
+    assert.ok(readFileSync(join(root, name)).equals(crlf[index]));
+    assert.equal(readCatalog(join(root, name)).events[0].rules, rules);
+  }
+  const target = join(root, CATALOG_FILES[0]);
+  const changed = JSON.parse(crlf[0].toString('utf8'));
+  changed.events[0].rules += ' 실제 값 변경';
+  writeFileSync(target, JSON.stringify(changed, null, 2).replace(/\n/g, '\r\n') + '\r\n');
+  assert.equal(command(process.execPath, 'tools/sync-v5.mjs', '--check').status, 1);
+  writeFileSync(target, Buffer.concat([crlf[0], Buffer.from([0xff])]));
+  assert.equal(command(process.execPath, 'tools/sync-v5.mjs', '--check').status, 1);
+  writeFileSync(target, Buffer.concat([Buffer.from([0xef, 0xbb, 0xbf]), crlf[0]]));
+  assert.equal(command(process.execPath, 'tools/sync-v5.mjs', '--check').status, 1);
+  writeFileSync(target, crlf[0].toString('utf8').replace(/\r\n/g, '\r'));
+  assert.equal(command(process.execPath, 'tools/sync-v5.mjs', '--check').status, 1);
+});
