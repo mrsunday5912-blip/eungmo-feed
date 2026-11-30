@@ -1,10 +1,14 @@
 # 응모노트 공고 피드
 
+**v5 = 전체 행사, v1~v4 = 옛 앱용 최대 80건입니다.** [catalog-v5.json](https://eungmo-feed.eungmo-note.workers.dev/catalog-v5.json)은 v4와 같은 필드에 `format: "eungmo-toss-v5"`를 사용합니다. 일반·기업·SNS를 합해 안전 상한 5,000건, UTF-8 파일 10MiB까지 받습니다. 마감이 지난 행사는 모든 판에서 제외하고, 같은 행사는 중복을 제거합니다. 같은 소식지·PDF에 실린 별개의 퀴즈와 설문은 각각 유지합니다.
+
+전체 승인본을 한 번에 `tools/sync-v5.mjs`에 넣습니다. v4는 마감이 가까운 80건을 먼저 고르고 v1~v3는 그 집합에서 각 판이 지원하는 행사를 담아 `v1 ⊂ v2 ⊂ v3 ⊂ v4 ⊂ v5`를 유지합니다. 남는 행사는 실패시키지 않고 `옛 앱 대기 n건(v5 전체 수록)`으로 출력합니다. 같은 마감이면 ID 순, 시각 미공개는 그날 23:59까지, 마감일 미공개는 마지막 순서입니다. 게시할 때마다 **직전 v5 전체를 출발점으로** 신규·수정·내림을 반영해야 80건 밖의 행사도 다음 회차에 남습니다.
+
 응모노트의 [catalog.json](https://mrsunday5912-blip.github.io/eungmo-feed/catalog.json)은 대한민국 정부, 지방자치단체, 공공기관, 공기업이 직접 주최하는 무료 행사를 싣습니다. 새 앱이 읽는 [catalog-v2.json](https://mrsunday5912-blip.github.io/eungmo-feed/catalog-v2.json)은 같은 공공기관 목록과, 공개가 승인되면 기업·브랜드의 공식 무료 행사를 담습니다. 공고에서 확인한 응모 링크는 앱의 응모 버튼에 사용하며, 링크가 비어 있으면 공고를 엽니다. 개인 이름, 연락처, 당첨자 명단, 쿠폰 번호는 수집하거나 싣지 않습니다.
 
 오류를 발견하면 [이 저장소의 이슈](https://github.com/mrsunday5912-blip/eungmo-feed/issues/new)에 행사 제목, 정정할 항목, 확인 가능한 공식 공고 주소를 적어 주세요. 이슈는 공개되므로 개인정보를 적지 마세요.
 
-게시할 커밋을 만든 뒤 `python -X utf8 tools/publish-cloudflare.py --push`를 실행합니다. 이 명령은 GitHub `main`에 올린 공개 스냅샷을 [Cloudflare 정적 피드](https://eungmo-feed.eungmo-note.workers.dev/catalog-v4.json)에도 배포하고 반영된 커밋을 출력합니다. 이미 푸시한 뒤 Cloudflare 배포가 실패했거나 이번 회차의 변경이 없으면 `--push` 없이 실행해 원격 `main`을 대조하고 필요한 경우 배포합니다. Node.js 24와 Python 3이 필요합니다. Windows 게시기는 지정 자격 증명에서 계정과 토큰을 읽습니다. 다른 게시 환경에서는 `CLOUDFLARE_ACCOUNT_ID`와 `CLOUDFLARE_API_TOKEN`을 실행 프로세스의 비밀 환경에 주입합니다.
+게시할 커밋을 만든 뒤 `python -X utf8 tools/publish-cloudflare.py --push`를 실행합니다. 이 명령은 GitHub `main`에 올린 공개 스냅샷을 [Cloudflare 정적 피드](https://eungmo-feed.eungmo-note.workers.dev/catalog-v5.json)에도 배포하고 반영된 커밋을 출력합니다. 이미 푸시한 뒤 Cloudflare 배포가 실패했거나 이번 회차의 변경이 없으면 `--push` 없이 실행해 원격 `main`을 대조하고 필요한 경우 배포합니다. Node.js 24와 Python 3이 필요합니다. Windows 게시기는 지정 자격 증명에서 계정과 토큰을 읽습니다. 다른 게시 환경에서는 `CLOUDFLARE_ACCOUNT_ID`와 `CLOUDFLARE_API_TOKEN`을 실행 프로세스의 비밀 환경에 주입합니다. 설치가 금지된 환경에서는 기존 `wrangler@4.169.0` 캐시를 확인하고 `npm_config_offline=true`를 설정한 프로세스에서 실행합니다.
 
 ## 게재 기준
 
@@ -16,10 +20,25 @@
 
 Node.js 22 이상과 Git으로 저장소에서 아래 순서대로 진행합니다.
 
-1. 직전 검수본에서 초안을 만듭니다. 기존 행사의 `id`와 `firstPublishedOn`을 유지합니다. 공개되지 않은 날짜, 시각, 주소는 `null`로 적습니다. `referenceUrl`은 공고문, `announcementUrl`은 발표 확인 게시판, `resultUrl`은 실제 발표문 주소입니다. 선택 필드 `entryUrl`에는 해당 회차의 공식 공고에 표시된 HTTPS 응모 주소만 적습니다. 개인정보와 추적 매개변수는 금지합니다. 선택 필드 `category`는 `quiz`(퀴즈), `survey`(설문), `event`(추첨·투표·간단 참여) 중 하나여야 합니다. `contest`와 같은 공모전 분류는 검증에서 거부합니다.
-2. Playwright로 행사별 공고 본문과 화면을 지정 원문 폴더에 저장합니다. `node tools/validate.mjs --sources "<원문 루트>" <수집시각> <후보.json>`으로 검사합니다. 새로 넣거나 변경한 외부 응모 주소는 공고 본문에 그대로 있어야 합니다. 같은 원문 옵션으로 `node tools/diff.mjs`에서 변경을 확인하고 `--changes-json`을 붙여 변경 목록을 저장소 밖에 UTF-8로 저장합니다.
+1. 직전 `catalog-v5.json` 전체에서 초안을 만듭니다. v5가 처음 생기는 회차에는 기존 v4 전체를 가져옵니다. 기존 행사의 `id`와 `firstPublishedOn`을 유지합니다. 공개되지 않은 날짜, 시각, 주소는 `null`로 적습니다. `referenceUrl`은 공고문, `announcementUrl`은 발표 확인 게시판, `resultUrl`은 실제 발표문 주소입니다. 선택 필드 `entryUrl`에는 해당 회차의 공식 공고에 표시된 HTTPS 응모 주소만 적습니다. 개인정보와 추적 매개변수는 금지합니다. 선택 필드 `category`는 `quiz`(퀴즈), `survey`(설문), `event`(추첨·투표·간단 참여) 중 하나여야 합니다. `contest`와 같은 공모전 분류는 검증에서 거부합니다.
+2. Playwright로 행사별 공고 본문과 화면을 지정 원문 폴더에 저장합니다. `node tools/validate.mjs --cycle-draft --v5 --sources "<원문 루트>" <수집시각> <후보.json>`으로 전체를 검사합니다. 새로 넣거나 변경한 외부 응모 주소는 공고 본문에 그대로 있어야 합니다. 서로 다른 회차의 승인본을 합치면 아래 `--sources-map`을 사용합니다. 원문 시각을 이번 시각으로 바꾸지 않습니다.
 3. 변경 목록과 수집 시각을 `toss-feed-verify.ps1`의 `-Events`와 `-Stamp`에 전달합니다. 종료 코드 0과 `state=complete`를 확인합니다. `OK`는 그대로 반영하고, `OK_WITHOUT_ENTRY`는 응모 주소를 비운 뒤 행사 정보를 반영합니다. 원문 누락이나 `FAIL`이면 신규는 제외하고 수정은 직전 값으로 돌립니다. Neon 실행이나 결과 형식에 오류가 있으면 게시를 중단합니다.
-4. 승인된 공공기관 변경을 `catalog.json`에 반영해 다시 검사하고 `node tools/snapshot.mjs --sources "<원문 루트>" <수집시각>`을 실행합니다. 직전 커밋의 v1 피드를 한국 시간 기준 파일로 보관하고 최신 90개를 유지합니다. 아래의 v2 동기화와 검사까지 마친 후 `log/YYYY-MM.md`에 결과 한 줄을 적고 피드 전용 배포 키로 `main`을 올립니다.
+4. 승인된 전체 목록을 `node tools/sync-v5.mjs --sources "<원문 루트>" <수집시각> <승인전체-v5.json>`으로 반영합니다. 도구가 v1~v5를 전부 검사한 뒤 다섯 파일을 함께 씁니다. 일반 행사도 옛 판의 80건 밖까지 원문 검사를 받습니다. `node tools/sync-v5.mjs --check`에 같은 원문 옵션을 붙여 다시 확인하고 `node tools/snapshot.mjs`에도 같은 원문 옵션을 붙여 직전 v1을 보관합니다. `catalog.json`, `catalog-v2.json`, `catalog-v3.json`, `catalog-v4.json`, `catalog-v5.json`과 그림·기록을 **한 커밋**으로 게시합니다. 도구 자체는 커밋·푸시·배포하지 않습니다.
+
+다른 회차의 원문을 합칠 때는 저장소 밖 UTF-8 JSON에 행사별 위치를 적습니다. `root/<행사id>/<stamp>.txt`·`.png`와 필요한 `-official-social` 원문을 사용합니다. 새 행사·변경 행사에는 해당 원문이 필요하며 기존 행사도 원문 대응표에 함께 적을 수 있습니다.
+
+```json
+{
+  "event-id": { "root": "C:/private/sources", "stamp": "20261130-1800" }
+}
+```
+
+```text
+node tools/sync-v5.mjs --sources-map C:/private/sources-map.json C:/private/approved-v5.json
+node tools/sync-v5.mjs --check --sources-map C:/private/sources-map.json
+```
+
+`sync-v2.mjs`, `sync-v3.mjs`, `sync-v4.mjs`는 옛 판만 다루는 유지 도구입니다. v5 게시 회차에 이 도구들을 이어 실행하거나 v4의 80건을 전체 승인본으로 사용하지 않습니다. 정기 도구 `run-cycle.py`도 같은 v5 생성기를 사용하고, 후보함·복구·공개 대조는 v5 전체를 기준으로 처리합니다.
 
 ## 분류 피드
 

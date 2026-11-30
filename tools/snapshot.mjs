@@ -1,14 +1,14 @@
 import { randomUUID } from 'node:crypto';
 import { linkSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { readCatalog, readPrevious, repoRoot, runCli, takeSourceArgs, validateCatalog } from './validate.mjs';
+import { readCatalog, readPrevious, repoRoot, runCli, takeSourceArgs, validateCatalog, validationBaseline } from './validate.mjs';
 
 runCli(() => {
   const args = process.argv.slice(2);
   const sources = takeSourceArgs(args);
   if (args.length) throw new Error('사용법: node tools/snapshot.mjs [--sources 원문폴더 YYYYMMDD-HHmm]');
   const previous = readPrevious();
-  validateCatalog(readCatalog(), previous?.catalog, { sources });
+  validateCatalog(readCatalog(), validationBaseline(), { sources });
   if (!previous) {
     console.log('첫 게시 · 직전본 없음');
     return;

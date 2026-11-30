@@ -9,6 +9,9 @@ const catalogPath = fileURLToPath(new URL('../catalog.json', import.meta.url));
 export const v2Path = fileURLToPath(new URL('../catalog-v2.json', import.meta.url));
 const v3Path = fileURLToPath(new URL('../catalog-v3.json', import.meta.url));
 const v4Path = fileURLToPath(new URL('../catalog-v4.json', import.meta.url));
+const v5Path = fileURLToPath(new URL('../catalog-v5.json', import.meta.url));
+export const V5_MAX_EVENTS = 5000;
+export const CATALOG_MAX_BYTES = 10 * 1024 * 1024;
 const catalogFields = ['format', 'review', 'updatedAt', 'officialHosts', 'events'];
 const textFields = ['title', 'organizer', 'prize', 'announcementMethod', 'rules'];
 const dateFields = ['startDate', 'deadline', 'announcementDate', 'firstPublishedOn', 'verifiedAt'];
@@ -163,9 +166,22 @@ function checkImage(image, eventId, hosts, path) {
 }
 
 export function takeSourceArgs(args) {
+  if (args[0] === '--sources-map') {
+    const [, file] = args.splice(0, 2);
+    requireCondition(file && !file.startsWith('-'), '--sources-map', '행사별 원문 대응 JSON이 필요합니다.');
+    const mapping = readCatalog(file);
+    checkFields(mapping, [], '--sources-map', Object.keys(mapping ?? {}));
+    const byId = {};
+    for (const [id, row] of Object.entries(mapping)) {
+      requireCondition(idPattern.test(id), '--sources-map', '행사 ID가 필요합니다.');
+      checkFields(row, ['root', 'stamp'], '--sources-map.' + id);
+      byId[id] = takeSourceArgs(['--sources', row.root, row.stamp]);
+    }
+    return { byId };
+  }
   if (args[0] !== '--sources') return undefined;
   const [, root, stamp] = args.splice(0, 3);
-  requireCondition(root && /^\d{8}-\d{4}$/.test(stamp ?? ''), '--sources', '원문 폴더와 수집 시각 YYYYMMDD-HHmm이 필요합니다.');
+  requireCondition(typeof root === 'string' && root && /^\d{8}-\d{4}$/.test(stamp ?? ''), '--sources', '원문 폴더와 수집 시각 YYYYMMDD-HHmm이 필요합니다.');
   const date = stamp.slice(0, 8).replace(/^(\d{4})(\d{2})(\d{2})$/, '$1-$2-$3');
   requireCondition(isCalendarDate(date) && timePattern.test(stamp.slice(9).replace(/^(\d{2})(\d{2})$/, '$1:$2')),
     '--sources', '실제 수집 날짜와 시각이 필요합니다.');
@@ -173,6 +189,7 @@ export function takeSourceArgs(args) {
 }
 
 function sourceCapture(event, sources, suffix = '') {
+  sources = sources?.byId ? sources.byId[event.id] : sources;
   if (!sources) return null;
   const directory = resolve(sources.root, event.id);
   const file = resolve(directory, sources.stamp + suffix + '.txt');
@@ -215,7 +232,7 @@ function checkCompanyText(value, path) {
     path, '참가비·구매·결제·가입·SNS 참여·사행성 조건은 넣을 수 없습니다.');
 }
 
-function eventIdentity(event) {
+export function eventIdentity(event) {
   const normalize = value => value.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '');
   return [normalize(event.organizer), normalize(event.title), event.deadline ?? ''].join('|');
 }
@@ -249,7 +266,8 @@ function checkSnsCapture(event, sources, path) {
     proof.body.split(/\r?\n/).includes(accountLine),
   path + '.sns.evidenceUrl', '공식 연결 또는 플랫폼 인증 표시를 대조한 원문이 필요합니다.');
   for (const suffix of ['', '-official-social']) {
-    const file = resolve(sources.root, event.id, sources.stamp + suffix + '.png');
+    const selected = sources?.byId ? sources.byId[event.id] : sources;
+    const file = resolve(selected.root, event.id, selected.stamp + suffix + '.png');
     requireCondition(lstatSync(file, { throwIfNoEntry: false })?.isFile(),
       path + '.sns.evidenceUrl', '공개 게시물과 공식 계정 근거 화면이 모두 필요합니다.');
   }
@@ -313,9 +331,17 @@ function checkSnsEvent(event, hosts, path, former, { sources, schemaOnly, now })
 
 function validateV4(catalog, previous, options) {
   requireCondition(Array.isArray(catalog.events), 'events', '행사 배열이 필요합니다.');
+  const v5 = catalog.format === 'eungmo-toss-v5';
+  const limit = v5 ? V5_MAX_EVENTS : 80;
+  requireCondition(catalog.events.length <= limit, 'events', `전체 행사는 최대 ${limit}건입니다.`);
+  if (v5) requireCondition(Buffer.byteLength(JSON.stringify(catalog, null, 2) + '\n', 'utf8') <= CATALOG_MAX_BYTES,
+    'catalog', 'UTF-8 파일은 최대 10MiB입니다.');
   const { events, ...base } = catalog;
   const legacy = events.filter(event => event?.source !== 'sns');
-  validateCatalog({ ...base, format: 'eungmo-toss-v3', events: legacy }, null, { schemaOnly: true });
+  const previousLegacy = previous && { ...previous, format: 'eungmo-toss-v3',
+    events: previous.events.filter(event => event.source !== 'sns') };
+  validateBaseCatalog({ ...base, format: 'eungmo-toss-v3', events: legacy }, v5 ? previousLegacy : null,
+    v5 ? options : { schemaOnly: true }, limit);
   requireCondition(legacy.every((event, index) => events[index] === event), 'events', 'v3 다음에 SNS 행사를 넣으세요.');
   requireCondition(catalog.officialHosts.every(host => !snsHosts.test(host)), 'officialHosts', 'SNS 호스트는 등록할 수 없습니다.');
   for (const event of legacy) {
@@ -332,7 +358,6 @@ function validateV4(catalog, previous, options) {
   const previousByPost = new Map(previousSns.map(event => [event.referenceUrl, event.id]));
   const previousByIdentity = new Map(previousSns.map(event => [eventIdentity(event), event.id]));
   const rows = events.slice(legacy.length);
-  requireCondition(rows.length <= 80, 'events', 'SNS 행사는 최대 80건입니다.');
   const hosts = new Set(catalog.officialHosts);
   for (const [index, event] of rows.entries()) {
     const path = 'events[' + (legacy.length + index) + ']';
@@ -351,7 +376,15 @@ function validateV4(catalog, previous, options) {
     identities.add(identity);
     posts.add(event.referenceUrl);
   }
+  if (v5 && !options.schemaOnly) {
+    for (const event of events) requireCondition(!eventExpired(event, options.now),
+      'events.' + event.id + '.deadline', '마감이 지난 행사는 실을 수 없습니다.');
+  }
   return catalog;
+}
+
+export function eventExpired(event, now = Date.now()) {
+  return event.deadline !== null && Date.parse(event.deadline + 'T' + (event.deadlineTime ?? '23:59') + ':59.999+09:00') < now;
 }
 
 export function checkV4Base(catalog, base) {
@@ -417,7 +450,12 @@ function socialNoticeBody(event, account, sources, path) {
 }
 
 export function validateCatalog(catalog, previous = null, { sources, schemaOnly = false, now = Date.now() } = {}) {
-  if (catalog?.format === 'eungmo-toss-v4') return validateV4(catalog, previous, { sources, schemaOnly, now });
+  const options = { sources, schemaOnly, now };
+  if (catalog?.format === 'eungmo-toss-v4' || catalog?.format === 'eungmo-toss-v5') return validateV4(catalog, previous, options);
+  return validateBaseCatalog(catalog, previous, options, 80);
+}
+
+function validateBaseCatalog(catalog, previous, { sources, schemaOnly = false }, limit) {
   const v3 = catalog?.format === 'eungmo-toss-v3';
   const classified = v3 || catalog?.format === 'eungmo-toss-v2';
   const fields = classified ? [...catalogFields, 'companyHosts'] : catalogFields;
@@ -452,15 +490,21 @@ export function validateCatalog(catalog, previous = null, { sources, schemaOnly 
   }
   const socialPosts = v3 ? checkOfficialSocial(catalog.officialSocial, hosts) : new Map();
   const previousSocial = new Map(previous?.officialSocial?.flatMap(row => row.postUrls.map(url => [url, row])));
-  requireCondition(Array.isArray(catalog.events) && catalog.events.length <= 80, 'events', '배열로 최대 80건을 넣을 수 있습니다.');
+  requireCondition(Array.isArray(catalog.events) && catalog.events.length <= limit, 'events', `배열로 최대 ${limit}건을 넣을 수 있습니다.`);
 
   const ids = new Set();
   const identities = new Set();
   const socialReferences = new Set();
   const previousById = new Map(previous?.events.map(event => [event.id, event]));
   const previousByIdentity = new Map(previous?.events.map(event => [eventIdentity(event), event.id]));
-  const previousBySource = new Map(previous?.events.flatMap(event =>
-    event.referenceUrl ? [[new URL(event.referenceUrl).href + '|' + (event.deadline ?? ''), event.id]] : []));
+  const previousBySource = new Map();
+  for (const event of previous?.events ?? []) {
+    if (!event.referenceUrl) continue;
+    const key = new URL(event.referenceUrl).href + '|' + (event.deadline ?? '');
+    const ids = previousBySource.get(key) ?? new Set();
+    ids.add(event.id);
+    previousBySource.set(key, ids);
+  }
   for (const [i, event] of catalog.events.entries()) {
     const path = 'events[' + i + ']';
     checkFields(event, classified ? [...requiredEventFields, 'source'] : requiredEventFields, path, optionalEventFields);
@@ -560,9 +604,10 @@ export function validateCatalog(catalog, previous = null, { sources, schemaOnly 
     const identity = eventIdentity(event);
     requireCondition(!identities.has(identity), path, '같은 제목과 주최의 행사가 중복되었습니다.');
     identities.add(identity);
-    for (const formerId of [previousByIdentity.get(identity), previousBySource.get(reference?.href + '|' + (event.deadline ?? ''))]) {
-      requireCondition(!formerId || event.id === formerId, path + '.id', '기존 행사 ID를 바꿀 수 없습니다.');
-    }
+    const formerIdentityId = previousByIdentity.get(identity);
+    const formerSourceIds = previousBySource.get(reference?.href + '|' + (event.deadline ?? ''));
+    requireCondition((!formerIdentityId || event.id === formerIdentityId) &&
+      (!formerSourceIds || formerSourceIds.has(event.id)), path + '.id', '기존 행사 ID를 바꿀 수 없습니다.');
     if (former) {
       requireCondition(!classified || event.source === (former.source ?? 'public'), path + '.source', '기존 행사의 주최 분류를 바꿀 수 없습니다.');
       requireCondition(event.firstPublishedOn === former.firstPublishedOn, path + '.firstPublishedOn', '최초 게시일을 바꿀 수 없습니다.');
@@ -573,6 +618,7 @@ export function validateCatalog(catalog, previous = null, { sources, schemaOnly 
 }
 
 function parseCatalog(raw, label) {
+  requireCondition(Buffer.byteLength(raw, 'utf8') <= CATALOG_MAX_BYTES, label, 'UTF-8 파일은 최대 10MiB입니다.');
   let catalog;
   try {
     catalog = JSON.parse(raw);
@@ -598,8 +644,10 @@ function parseCatalog(raw, label) {
 export function readCatalog(file = catalogPath) {
   let raw;
   try {
+    requireCondition(lstatSync(file).size <= CATALOG_MAX_BYTES, 'catalog', 'UTF-8 파일은 최대 10MiB입니다.');
     raw = new TextDecoder('utf-8', { fatal: true }).decode(readFileSync(file));
-  } catch {
+  } catch (error) {
+    if (error.message.includes('10MiB')) throw error;
     throw new Error('후보 JSON 파일을 읽을 수 없습니다.');
   }
   return parseCatalog(raw, '후보');
@@ -614,7 +662,7 @@ export function readPrevious(v2 = false) {
   const head = spawnSync('git', ['rev-parse', '--verify', '--quiet', 'HEAD'], { cwd: repoRoot });
   if (head.status === 1 && !head.stderr?.length) return null;
   requireCondition(head.status === 0, 'HEAD', '직전 커밋을 확인할 수 없습니다.');
-  if (v2 === 'v4' && spawnSync('git', ['cat-file', '-e', 'HEAD:catalog-v4.json'], { cwd: repoRoot }).status === 128) {
+  if ((v2 === 'v4' || v2 === 'v5') && spawnSync('git', ['cat-file', '-e', `HEAD:catalog-${v2}.json`], { cwd: repoRoot }).status === 128) {
     return null;
   }
   if (v2 === 'v3' && spawnSync('git', ['cat-file', '-e', 'HEAD:catalog-v3.json'], { cwd: repoRoot }).status === 128) {
@@ -624,11 +672,11 @@ export function readPrevious(v2 = false) {
     const legacy = readPrevious();
     return legacy && { ...legacy, catalog: asPublicV2(legacy.catalog) };
   }
-  const name = v2 === 'v4' ? 'catalog-v4.json' : v2 === 'v3' ? 'catalog-v3.json' : v2 ? 'catalog-v2.json' : 'catalog.json';
+  const name = v2 === 'v5' ? 'catalog-v5.json' : v2 === 'v4' ? 'catalog-v4.json' : v2 === 'v3' ? 'catalog-v3.json' : v2 ? 'catalog-v2.json' : 'catalog.json';
   let raw;
   try {
     raw = execFileSync('git', ['show', 'HEAD:' + name], {
-      cwd: repoRoot, encoding: 'utf8', maxBuffer: 4 * 1024 * 1024, stdio: ['ignore', 'pipe', 'pipe'],
+      cwd: repoRoot, encoding: 'utf8', maxBuffer: CATALOG_MAX_BYTES + 1, stdio: ['ignore', 'pipe', 'pipe'],
     });
   } catch {
     throw new Error('HEAD: 직전 커밋에서 ' + name + '을 읽을 수 없습니다.');
@@ -636,11 +684,25 @@ export function readPrevious(v2 = false) {
   return { raw, catalog: validateCatalog(parseCatalog(raw, '직전 커밋'), null, { schemaOnly: true }) };
 }
 
+export function validationBaseline(version = false, full = readPrevious('v5')?.catalog) {
+  if (!full) return readPrevious(version)?.catalog ?? (version === 'v5' ? readPrevious('v4')?.catalog : null);
+  const v = version === false ? 'v1' : version === true ? 'v2' : version;
+  if (v === 'v5') return full;
+  if (v === 'v4') return { ...full, format: 'eungmo-toss-v4' };
+  const { companyHosts, officialSocial, ...base } = full;
+  const legacy = full.events.filter(event => event.source !== 'sns');
+  const plain = legacy.filter(event => !isInstagramPostUrl(event.referenceUrl));
+  if (v === 'v1') return { ...base, format: 'eungmo-toss-v1', events: plain.filter(event => event.source === 'public')
+    .map(({ source, ...event }) => event) };
+  if (v === 'v2') return { ...base, format: 'eungmo-toss-v2', companyHosts, events: plain };
+  return { ...base, format: 'eungmo-toss-v3', companyHosts, officialSocial, events: legacy };
+}
+
 export function readCandidate(file, v2) {
-  const version = v2 === 'v4' ? 'v4' : v2 === 'v3' ? 'v3' : v2 ? 'v2' : 'v1';
-  const result = readCatalog(file ?? (version === 'v4' ? v4Path : version === 'v3' ? v3Path : v2 ? v2Path : catalogPath));
+  const version = v2 === 'v5' ? 'v5' : v2 === 'v4' ? 'v4' : v2 === 'v3' ? 'v3' : v2 ? 'v2' : 'v1';
+  const result = readCatalog(file ?? (version === 'v5' ? v5Path : version === 'v4' ? v4Path : version === 'v3' ? v3Path : v2 ? v2Path : catalogPath));
   requireCondition(result?.format === 'eungmo-toss-' + version,
-    'format', version === 'v1' ? 'eungmo-toss-v1이어야 합니다. v2~v4는 버전 옵션을 사용하세요.' :
+    'format', version === 'v1' ? 'eungmo-toss-v1이어야 합니다. v2~v5는 버전 옵션을 사용하세요.' :
       `--${version}는 eungmo-toss-${version}만 검사합니다.`);
   return result;
 }
@@ -661,19 +723,20 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === resolve(process.argv[1
     if (reviewInput) args.shift();
     const draft = args[0] === '--cycle-draft';
     if (draft) args.shift();
-    const version = args[0] === '--v4' ? 'v4' : args[0] === '--v3' ? 'v3' : args[0] === '--v2';
+    const version = args[0] === '--v5' ? 'v5' : args[0] === '--v4' ? 'v4' : args[0] === '--v3' ? 'v3' : args[0] === '--v2';
     if (version) args.shift();
     const sources = reviewInput ? undefined : takeSourceArgs(args);
     if (args.length > 1 || args[0]?.startsWith('-') || (reviewInput && args.length !== 1)) {
-      throw new Error('사용법: node tools/validate.mjs [--v2|--v3|--v4] [--sources 원문폴더 YYYYMMDD-HHmm] [후보.json]');
+      throw new Error('사용법: node tools/validate.mjs [--v2|--v3|--v4|--v5] [--sources 원문폴더 YYYYMMDD-HHmm] [후보.json]');
     }
-    const previous = reviewInput ? null : readPrevious(version)?.catalog;
+    const previous = reviewInput ? null : validationBaseline(version);
     const candidate = reviewInput && !version ? readCatalog(args[0]) : readCandidate(args[0], version);
     const result = validateCatalog(candidate, previous, { sources, schemaOnly: reviewInput });
     if (result.format === 'eungmo-toss-v4' && !reviewInput && !draft) {
       checkV4Base(result, readCandidate(undefined, 'v3'));
       checkSnsAssets(result);
     }
+    if (result.format === 'eungmo-toss-v5' && !reviewInput && !draft) checkSnsAssets(result);
     if (reviewInput) {
       if (result.events.length === 0) throw new Error('대조할 행사가 없습니다.');
       console.log(JSON.stringify(result));

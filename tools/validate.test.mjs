@@ -272,3 +272,7 @@ test('v4 keeps v3 intact and rejects unavailable evidence, disallowed participat
   source('', referenceUrl, '게시 계정: ' + accountUrl + '\n앱 설치 후 참여');
   assert.throws(() => check(), /referenceUrl.*앱 설치/);
 });
+
+// Keep the established CI entrypoint covering complete catalogs and promotion history.
+import './catalog-v5.test.mjs';
+import './promotion-v5.test.mjs';

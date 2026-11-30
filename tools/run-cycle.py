@@ -2,7 +2,6 @@
 
 import argparse
 from contextlib import contextmanager
-from datetime import timedelta
 import json
 import os
 from pathlib import Path
@@ -65,12 +64,8 @@ def maintenance(events, moment):
     for feed_id, event in events.items():
         if not slot_expired(event, moment):
             continue
-        announced = event.get("announcementDate")
-        if event.get("source") == "sns":
-            removals[feed_id] = "SNS 접수 마감"
-        elif announced and parse_day(announced) + timedelta(days=60) <= moment.date():
-            removals[feed_id] = "발표 뒤 60일 경과"
-        elif not event.get("resultUrl"):
+        removals[feed_id] = "SNS 접수 마감" if event.get("source") == "sns" else "접수 마감"
+        if not event.get("resultUrl") and not event.get("source") == "sns":
             check.append(feed_id)
     return removals, check
 
@@ -215,7 +210,7 @@ def stage_and_review(root, audit, catalog, events, proposals, source_root, stamp
                 event = item["event"]
                 group = layer(event)
                 if group == 'instagram' and 'officialSocial' not in item:
-                    proof = next((row for row in catalog['instagram']['officialSocial']
+                    proof = next((row for row in catalog['full']['officialSocial']
                                   if event['referenceUrl'] in row['postUrls']), None)
                     if proof:
                         item['officialSocial'] = {key: proof[key] for key in ('organizer', 'accountUrl', 'evidenceUrl')}
@@ -231,14 +226,24 @@ def stage_and_review(root, audit, catalog, events, proposals, source_root, stamp
     validate_drafts(root, audit, drafts, options)
     answers = {}
     for group, candidate in drafts.items():
+        if group == "full":
+            continue
+        candidate = {**candidate, "officialHosts": drafts["full"]["officialHosts"]}
+        if group != "public":
+            candidate["companyHosts"] = drafts["full"]["companyHosts"]
+        if group in {"instagram", "sns"}:
+            candidate["officialSocial"] = drafts["full"]["officialSocial"]
         review_events = [item["event"] for item in proposals.values() if layer(item["event"]) == group]
         if not review_events:
             continue
         if group == "public":
             review_events = [{key: val for key, val in event.items() if key != "source"} for event in review_events]
-        request = {"version": 1, "stamp": stamp, "source_root": str(source_root), "workdir": str(root),
-                   "catalog": {**candidate, "events": review_events}}
-        answers.update(review(request, audit))
+        for offset in range(0, len(review_events), 80):
+            request = {"version": 1, "stamp": stamp, "source_root": str(source_root), "workdir": str(root),
+                       "catalog": {**candidate, "events": review_events[offset:offset + 80]}}
+            batch = audit / f"review-{group}-{offset // 80 + 1}"
+            batch.mkdir(exist_ok=True)
+            answers.update(review(request, batch))
     return answers
 
 
@@ -355,6 +360,9 @@ def execute(root, stage, db_path, source_root, audit, journal, stamp, cycle, mom
     for key in removals:
         final.pop(key)
     approved_public = {key: item for key, item in approved.items() if key in final}
+    drafts = compose(catalog, final, approved_public, publish_time.isoformat(timespec="seconds"))
+    final = {event["id"]: event for event in drafts["full"]["events"]}
+    approved_public = {key: item for key, item in approved_public.items() if key in final}
     counts = {"신규": [key for key in final if key not in prior],
               "수정": [key for key in final if key in prior and final[key] != prior[key]],
               "내림": [key for key in prior if key not in final]}
@@ -362,13 +370,12 @@ def execute(root, stage, db_path, source_root, audit, journal, stamp, cycle, mom
                                          "organizer": (final.get(feed_id) or prior[feed_id])["organizer"],
                                          "url": (final.get(feed_id) or prior[feed_id])["referenceUrl"]}
                                for feed_id in ids} for key, ids in counts.items()}
-    if not any(counts.values()):
+    if not any(counts.values()) and (stage / "catalog-v5.json").is_file():
         revision = publisher(stage, False)
         check_live(revision, hashes(stage))
         details.update(headline="바뀐 것 없음 · GitHub와 Cloudflare 응답 확인", revision=revision)
         return
     options = ["--sources", str(source_root), stamp]
-    drafts = compose(catalog, final, approved_public, moment.isoformat(timespec="seconds"))
     integrate(stage, audit, catalog, drafts, options, company_enabled)
     images = []
     for feed_id in counts["신규"]:
@@ -381,7 +388,7 @@ def execute(root, stage, db_path, source_root, audit, journal, stamp, cycle, mom
     with (stage / log).open("a", encoding="utf-8") as stream:
         stream.write(f"\n- {moment:%Y-%m-%d %H:%M} KST · {line}\n")
     git(stage, "add", "--", "catalog.json", "catalog-v2.json", "catalog-v3.json",
-        "catalog-v4.json", "history", log, *images)
+        "catalog-v4.json", "catalog-v5.json", "history", log, *images)
     git(stage, "diff", "--cached", "--check")
     git(stage, "commit", "-m", f"feed: {moment:%Y-%m-%d %H:%M} KST · {line}")
     revision = git(stage, "rev-parse", "HEAD")
