@@ -29,7 +29,11 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === resolve(process.argv[1
   const files = catalogs.map((catalog, index) => ({ path: resolve(repoRoot, CATALOG_FILES[index]),
     json: JSON.stringify(catalog, null, 2) + '\n' }));
   if (check) {
-    for (const file of files) if (!readFileSync(file.path).equals(Buffer.from(file.json))) throw new Error(file.path + ': 전체 승인본 생성 결과와 다릅니다.');
+    const decoder = new TextDecoder('utf-8', { fatal: true, ignoreBOM: true });
+    for (const file of files) {
+      const actual = decoder.decode(readFileSync(file.path)).replace(/\r\n/g, '\n');
+      if (actual !== file.json) throw new Error(file.path + ': 전체 승인본 생성 결과와 다릅니다.');
+    }
   } else {
     const staged = files.map(file => ({ ...file, temporary: file.path + '.' + randomUUID() + '.tmp' }));
     for (const file of staged) writeFileSync(file.temporary, file.json, { flag: 'wx' });
