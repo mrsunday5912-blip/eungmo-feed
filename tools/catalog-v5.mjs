@@ -35,7 +35,8 @@ function deduplicate(events, previous) {
   for (const { event } of ordered) {
     const keys = duplicateKeys(event);
     const matches = new Set(keys.map(key => seen.get(key)).filter(Boolean));
-    const group = matches.values().next().value ?? { event, keys: new Set(), removed: false };
+    const group = [...matches].reduce((best, match) => !best || match.rank < best.rank ? match : best, null)
+      ?? { event, rank: groups.length, keys: new Set(), removed: false };
     if (!matches.size) groups.push(group);
     for (const match of matches) {
       if (match === group) continue;
