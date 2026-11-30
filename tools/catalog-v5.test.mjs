@@ -95,6 +95,33 @@ test('duplicate identities and canonical notice or entry links collapse before s
   assert.deepEqual(result.catalogs[4].events.map(row => row.id), [first.id]);
 });
 
+test('a three-row bridge matching the published URL last preserves the published ID and first date', () => {
+  const published = { ...event(0), title: '중복 연결 퀴즈', firstPublishedOn: '2026-11-29' };
+  const alternate = { ...event(1), title: published.title + ' 이벤트', entryUrl: 'https://example.go.kr/entry?id=alternate' };
+  const bridge = { ...event(2), title: published.title + ' 참여', referenceUrl: alternate.referenceUrl,
+    entryUrl: published.referenceUrl };
+  const result = buildCatalogs(full([alternate, bridge, published]), { now, previous: full([published]) });
+  assert.equal(result.duplicates, 2);
+  for (const catalog of result.catalogs) {
+    assert.equal(catalog.events[0].id, published.id);
+    assert.equal(catalog.events[0].firstPublishedOn, published.firstPublishedOn);
+  }
+});
+
+test('transitive merges preserve completeness priority and original input order when completeness ties', () => {
+  for (const richer of [false, true]) {
+    const preferred = { ...event(0), title: '중복 연결 퀴즈', entryUrl: 'https://example.go.kr/entry?id=preferred',
+      ...(richer ? { image: { wide: 'images/event-0-wide.webp', square: 'images/event-0-square.webp', kind: 'ai', credit: 'AI 이미지' } } : {}) };
+    const alternate = { ...event(1), title: preferred.title + ' 이벤트', entryUrl: 'https://example.go.kr/entry?id=alternate' };
+    const bridge = { ...event(2), title: preferred.title + ' 참여', referenceUrl: alternate.referenceUrl,
+      entryUrl: preferred.referenceUrl };
+    const rows = richer ? [alternate, bridge, preferred] : [preferred, alternate, bridge];
+    const result = buildCatalogs(full(rows), { now });
+    assert.equal(result.duplicates, 2);
+    assert.deepEqual(result.catalogs[4].events, [preferred]);
+  }
+});
+
 test('a shared PDF or entry page preserves distinct quiz and survey opportunities', () => {
   const referenceUrl = 'https://example.go.kr/board/file/down.do?fid=33319749';
   const entryUrl = 'https://example.go.kr/entry';
