@@ -1,7 +1,7 @@
 {
   "format": "eungmo-toss-v1",
   "review": "ai-double-checked",
-  "updatedAt": "2026-11-30T12:46:42+09:00",
+  "updatedAt": "2026-11-30T16:04:27+09:00",
   "officialHosts": [
     "kosis.kr",
     "www.ganghwa.go.kr",
@@ -55,7 +55,8 @@
     "kr.enewsstory.com",
     "www.ddm.go.kr",
     "nsinfo.go.kr",
-    "www.krivet.re.kr"
+    "www.krivet.re.kr",
+    "www.yongsannews.com"
   ],
   "events": [
     {
@@ -1378,6 +1379,33 @@
       "image": {
         "wide": "images/krivet-website-mail-survey-2026-wide.webp",
         "square": "images/krivet-website-mail-survey-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
+    },
+    {
+      "id": "yongsan-newsletter-2026-12-picture-quiz",
+      "title": "용산구소식 12월호 다른 그림 찾기",
+      "organizer": "용산구",
+      "prize": "기프티콘 · 정답자 중 추첨 10명",
+      "startDate": null,
+      "deadline": "2026-12-13",
+      "deadlineTime": "23:59",
+      "announcementDate": null,
+      "announcementMethod": "용산구소식 2027년 1월호 ‘용산구민 모여라’에서 확인해요. 정확한 발표 날짜는 안내되지 않았어요.",
+      "rules": "두 그림을 비교해 다른 곳 세 곳을 찾아 클릭한 뒤 응모 정보를 제출해요. 정답자 중 10명을 추첨해 기프티콘을 드려요.",
+      "firstPublishedOn": "2026-11-30",
+      "referenceUrl": "https://www.yongsannews.com/vol602/sub17.html",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "verifiedAt": "2026-11-30",
+      "category": "quiz",
+      "entryUrl": null,
+      "image": {
+        "wide": "images/yongsan-newsletter-2026-12-picture-quiz-wide.webp",
+        "square": "images/yongsan-newsletter-2026-12-picture-quiz-square.webp",
         "kind": "ai",
         "credit": "AI 이미지",
         "sourceUrl": null,
