@@ -1,7 +1,7 @@
 {
   "format": "eungmo-toss-v3",
   "review": "ai-double-checked",
-  "updatedAt": "2026-11-30T10:15:58+09:00",
+  "updatedAt": "2026-11-30T10:21:39+09:00",
   "officialHosts": [
     "kosis.kr",
     "www.ganghwa.go.kr",
@@ -52,6 +52,7 @@
     "readin.or.kr",
     "www.gugak.go.kr",
     "archive.gugak.go.kr",
+    "kr.enewsstory.com",
     "www.hscity.go.kr",
     "www.stop.or.kr",
     "www.kcdf.or.kr",
@@ -1291,6 +1292,34 @@
       "image": {
         "wide": "images/gugak-archive-survey-2026-wide.webp",
         "square": "images/gugak-archive-survey-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      },
+      "source": "public"
+    },
+    {
+      "deadlineTime": null,
+      "announcementDate": null,
+      "announcementMethod": "발표 일정은 공고에 안내되지 않았어요.",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "id": "kr-magazine-reader-survey-2026",
+      "title": "2026년 철길로 미래로 독자 만족도 조사",
+      "organizer": "국가철도공단",
+      "prize": "1만원 상당 기프티콘, 레일로 굿즈, 국가철도공단 캘린더 · 추첨",
+      "startDate": "2026-11-25",
+      "deadline": "2026-12-06",
+      "rules": "철길로 미래로 독자 누구나 설문에 참여할 수 있어요. 설문 참여자 중 추첨해 경품을 드려요.",
+      "referenceUrl": "https://kr.enewsstory.com/131/sub3_9.html",
+      "entryUrl": null,
+      "category": "survey",
+      "firstPublishedOn": "2026-11-30",
+      "verifiedAt": "2026-11-30",
+      "image": {
+        "wide": "images/kr-magazine-reader-survey-2026-wide.webp",
+        "square": "images/kr-magazine-reader-survey-2026-square.webp",
         "kind": "ai",
         "credit": "AI 이미지",
         "sourceUrl": null,
