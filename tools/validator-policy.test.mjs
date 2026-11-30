@@ -46,7 +46,7 @@ test('free company membership, login, subscription and social conditions remain 
 });
 
 test('company paid participation and gambling remain blocked in text and captured notices', () => {
-  for (const bad of ['참가비 1000원', '구매 필수', '결제를 해야 참여해요.', '유료 회원가입 후 참여', '스포츠 토토 베팅']) {
+  for (const bad of ['참가비 1000원', '구매 필수', '결제를 해야 참여해요.', '유료 회원가입 후 참여', '유료 구독이 필수예요.', '유료 채널 구독 후 참여', '유료 멤버십 가입 후 참여', '스포츠 토토 베팅']) {
     const event = { ...base, source: 'company', organizer: '예시 회사', referenceUrl: 'https://company.example/notice/1' };
     const catalog = { ...full([event]), companyHosts: { '예시 회사': ['company.example'] } };
     assert.throws(() => validateCatalog({ ...catalog, events: [{ ...event, rules: bad }] }, null, { schemaOnly: true }), /참가비|구매|결제|사행성/);
@@ -67,7 +67,7 @@ test('real public personal information requests remain blocked even beside benig
       assert.throws(() => validateSocial(prefix + bad), /개인정보/);
     }
   }
-  for (const bad of ['구매 후 댓글 참여', '유료 회원가입 후 댓글', '앱 설치 후 댓글']) assert.throws(() => validateSocial(bad));
+  for (const bad of ['구매 후 댓글 참여', '유료 회원가입 후 댓글', '유료 구독 후 댓글', '유료 채널 구독 후 댓글', '유료 멤버십 가입 후 댓글', '앱 설치 후 댓글']) assert.throws(() => validateSocial(bad));
   const company = { ...base, source: 'company', organizer: '예시 회사', referenceUrl: 'https://company.example/notice/1', rules: '성명을 댓글에 적어주세요.' };
   assert.throws(() => validateCatalog({ ...full([company]), companyHosts: { '예시 회사': ['company.example'] } }, null, { schemaOnly: true }), /개인정보/);
 });
