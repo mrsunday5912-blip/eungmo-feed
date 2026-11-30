@@ -35,7 +35,7 @@ const youtubePost = /^https:\/\/www\.youtube\.com\/(?:watch\?v=[A-Za-z0-9_-]{11}
 const snsHosts = /(^|\.)(instagram\.com|youtube\.com|youtu\.be|x\.com|twitter\.com|blog\.naver\.com)$/;
 const snsMethods = new Set(['follow', 'like', 'comment', 'subscribe', 'watch', 'tag', 'share']);
 const snsProofBase = 'https://mrsunday5912-blip.github.io/eungmo-feed/images/';
-const paidParticipation = /(?:참가비|응모비|참여비|유료\s*(?:회원|가입|결제)|구매\s*(?:조건|필수|후|고객|인증|영수증|하신)|결제\s*(?:조건|필수|후|인증)|(?:구매|결제|입금|충전)(?:를|을)?\s*(?:해야|하셔야)|영수증\s*(?:인증|제출)|구매자\s*대상)/iu;
+const paidParticipation = /(?:참가비|응모비|참여비|유료\s*(?:채널\s*)?(?:회원|가입|결제|구독|멤버십)|구매\s*(?:조건|필수|후|고객|인증|영수증|하신)|결제\s*(?:조건|필수|후|인증)|(?:구매|결제|입금|충전)(?:를|을)?\s*(?:해야|하셔야)|영수증\s*(?:인증|제출)|구매자\s*대상)/iu;
 const publicCommentRestricted = [
   /(?:댓글|코멘트)[^.!?\n]{0,80}(?:개인\s*정보|이름|성명|연락처|전화번호|휴대폰\s*번호|핸드폰\s*번호|주소|이메일)(?:[^.!?\n]{0,35}(?:남기|남겨|기재|입력|적어|(?<!비)공개|작성|제출))|(?:개인\s*정보|이름|성명|연락처|전화번호|휴대폰\s*번호|핸드폰\s*번호|주소|이메일)[^.!?\n]{0,45}(?:댓글|코멘트)(?:로|에)?\s*(?:남기|남겨|기재|입력|적어|(?<!비)공개|작성|제출)/iu,
   /comment\s+(?:with\s+)?(?:your\s+)?(?:phone|email|address|full name)/iu,
@@ -51,7 +51,7 @@ const companyRestrictedText = [
   /(?:도박|사행성|베팅|배팅|카지노|스포츠\s*토토|복권\s*(?:구매|판매)|현금\s*충전)/iu,
 ];
 
-const companyRestrictedPath = /(?:^|\/)(?:checkout|payment|purchase|cart|buy|order|redirect)(?:[._-][\w.-]*|[A-Z][\w.-]*)?(?:\/|$)/;
+const companyRestrictedPath = /(?:^|\/)(?:login|signin|sign-in|signup|sign-up|join|register|checkout|payment|purchase|cart|buy|order|redirect)(?:[._-][\w.-]*|[A-Z][\w.-]*)?(?:\/|$)/;
 const formPath = /\/(?:survey|vote|apply|entry|login|redirect)(?:\/|[a-z0-9_.-]|$)/i;
 const categories = new Set(['quiz', 'survey', 'event']);
 const trackingQueryKey = /^(?:utm_.*|_ga(?:_.*)?|_gl|fbclid|gclid|gclsrc|dclid|msclkid|ttclid|twclid|igsh(?:id)?|mc_[ce]id|mkt_tok|yclid|wbraid|gbraid|si|spm|ref(?:_src|errer)?|tracking(?:[_-]id)?)$/i;
@@ -597,7 +597,7 @@ function validateBaseCatalog(catalog, previous, { sources, schemaOnly = false, v
         const entryPath = decodeURIComponent(entry.pathname);
         requireCondition(!socialHost.test(entry.hostname) && !companyRestrictedPath.test(entryPath) &&
           !companyRestrictedPath.test(entryPath.toLowerCase()),
-          path + '.entryUrl', 'SNS, 구매, 결제, 리디렉션 주소는 사용할 수 없습니다.');
+          path + '.entryUrl', 'SNS, 가입, 로그인, 구매, 결제 주소는 사용할 수 없습니다.');
         if (companyNotice !== undefined) {
           requireCondition(companyNotice.split(/\s+/u).includes(event.entryUrl), path + '.entryUrl',
             '공식 공고 본문에 있는 동일한 주소가 필요합니다.');
