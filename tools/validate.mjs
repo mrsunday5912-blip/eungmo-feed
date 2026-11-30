@@ -3,6 +3,7 @@ import { lstatSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { isDeepStrictEqual } from 'node:util';
+import { extendedSnsAccount, isExtendedSnsPost, isPublicVoteNoticeUrl } from './catalog-policy.mjs';
 
 export const repoRoot = fileURLToPath(new URL('../', import.meta.url));
 const catalogPath = fileURLToPath(new URL('../catalog.json', import.meta.url));
@@ -31,24 +32,26 @@ const instagramAccount = /^https:\/\/www\.instagram\.com\/[a-z\d_][a-z\d_.]{0,29
 const instagramReserved = /^https:\/\/www\.instagram\.com\/(?:about|accounts|api|challenge|developer|direct|explore|legal|p|reel|reels|stories|tv|web)\/$/;
 const youtubeAccount = /^https:\/\/www\.youtube\.com\/(?:@[A-Za-z\d_.-]{3,30}|channel\/UC[A-Za-z\d_-]{22})$/;
 const youtubePost = /^https:\/\/www\.youtube\.com\/(?:watch\?v=[A-Za-z0-9_-]{11}|shorts\/[A-Za-z0-9_-]{11}|post\/Ug[A-Za-z0-9_-]{12,80})$/;
-const snsHosts = /(^|\.)(instagram\.com|youtube\.com|youtu\.be)$/;
+const snsHosts = /(^|\.)(instagram\.com|youtube\.com|youtu\.be|x\.com|twitter\.com|blog\.naver\.com)$/;
 const snsMethods = new Set(['follow', 'like', 'comment', 'subscribe', 'watch', 'tag', 'share']);
 const snsProofBase = 'https://mrsunday5912-blip.github.io/eungmo-feed/images/';
 const paidParticipation = /(?:참가비|응모비|참여비|유료\s*(?:회원|가입|결제)|구매\s*(?:조건|필수|후|고객|인증|영수증|하신)|결제\s*(?:조건|필수|후|인증)|(?:구매|결제|입금|충전)(?:를|을)?\s*(?:해야|하셔야)|영수증\s*(?:인증|제출)|구매자\s*대상)/iu;
+const publicCommentRestricted = [
+  /(?:댓글|코멘트)[^.!?\n]{0,80}(?:개인\s*정보|이름|성명|연락처|전화번호|휴대폰\s*번호|핸드폰\s*번호|주소|이메일)(?:[^.!?\n]{0,35}(?:남기|남겨|기재|입력|적어|(?<!비)공개|작성|제출))|(?:개인\s*정보|이름|성명|연락처|전화번호|휴대폰\s*번호|핸드폰\s*번호|주소|이메일)[^.!?\n]{0,45}(?:댓글|코멘트)(?:로|에)?\s*(?:남기|남겨|기재|입력|적어|(?<!비)공개|작성|제출)/iu,
+  /comment\s+(?:with\s+)?(?:your\s+)?(?:phone|email|address|full name)/iu,
+];
 const snsRestricted = [
   paidParticipation,
   /(?:앱|어플(?:리케이션)?)\s*(?:을|를|의)?\s*(?:설치|다운로드)\s*(?:가|는|는\s*것이)?\s*(?:필수|후|해야|한\s*뒤|하고|인증)|(?:다운로드|설치)\s*(?:한\s*뒤|후|인증)/iu,
-  /(?:댓글|코멘트)[^.!?\n]{0,80}(?:개인\s*정보|이름|성명|연락처|전화번호|휴대폰\s*번호|핸드폰\s*번호|주소|이메일)(?:[^.!?\n]{0,35}(?:남기|남겨|기재|입력|적어|공개|작성|제출))|(?:개인\s*정보|이름|성명|연락처|전화번호|휴대폰\s*번호|핸드폰\s*번호|주소|이메일)[^.!?\n]{0,45}(?:댓글|코멘트)(?:로|에)?\s*(?:남기|남겨|기재|입력|적어|공개|작성|제출)/iu,
-  /(?:purchase|payment|app\s+install)\s+(?:is\s+)?required|comment\s+(?:with\s+)?(?:your\s+)?(?:phone|email|address|full name)/iu,
+  ...publicCommentRestricted,
+  /(?:purchase|payment|app\s+install)\s+(?:is\s+)?required/iu,
 ];
 const companyRestrictedText = [
   paidParticipation,
-  /(?:(?:회원\s*)?가입|로그인|구독)(?:이|을|를)?\s*(?:조건|필수|필요|후|해야|하신|한\s*뒤|완료\s*(?:후|인증))|회원\s*(?:만|전용|대상)|기존\s*회원에\s*한/iu,
-  /(?:팔로우|팔로잉|댓글|리그램|리트윗|친구\s*태그|좋아요)\s*(?:달기|달면|남기|남긴|작성|필수|인증|후|하기|하고|해\s*주|이벤트|를\s*달|을\s*달)|(?:구독자|팔로워)\s*(?:대상|전용)/iu,
   /(?:도박|사행성|베팅|배팅|카지노|스포츠\s*토토|복권\s*(?:구매|판매)|현금\s*충전)/iu,
 ];
 
-const companyRestrictedPath = /(?:^|\/)(?:login|signin|sign-in|signup|sign-up|join|register|checkout|payment|purchase|cart|buy|order|redirect)(?:[._-][\w.-]*|[A-Z][\w.-]*)?(?:\/|$)/;
+const companyRestrictedPath = /(?:^|\/)(?:checkout|payment|purchase|cart|buy|order|redirect)(?:[._-][\w.-]*|[A-Z][\w.-]*)?(?:\/|$)/;
 const formPath = /\/(?:survey|vote|apply|entry|login|redirect)(?:\/|[a-z0-9_.-]|$)/i;
 const categories = new Set(['quiz', 'survey', 'event']);
 const trackingQueryKey = /^(?:utm_.*|_ga(?:_.*)?|_gl|fbclid|gclid|gclsrc|dclid|msclkid|ttclid|twclid|igsh(?:id)?|mc_[ce]id|mkt_tok|yclid|wbraid|gbraid|si|spm|ref(?:_src|errer)?|tracking(?:[_-]id)?)$/i;
@@ -102,7 +105,7 @@ function checkEntryParameter(key, value, field) {
   }
 }
 
-function checkUrl(value, hosts, field, purpose = 'notice') {
+function checkUrl(value, hosts, field, purpose = 'notice', v5VoteNotice = false) {
   if (value === null) return null;
   const isEntry = purpose === 'entry';
   requireCondition(
@@ -122,7 +125,7 @@ function checkUrl(value, hosts, field, purpose = 'notice') {
   const authority = value.slice(8).split(/[/?#]/, 1)[0];
   requireCondition(authority === url.hostname && hostPattern.test(authority), field, '사용자 정보나 포트가 없는 정확한 호스트가 필요합니다.');
   requireCondition(isEntry || hosts.has(url.hostname), field, 'officialHosts의 정확한 호스트가 필요합니다.');
-  requireCondition(purpose !== 'notice' || !formPath.test(decodedPath), field, '응모·로그인·리디렉션 주소는 넣을 수 없습니다.');
+  requireCondition(purpose !== 'notice' || !formPath.test(decodedPath) || (v5VoteNotice && isPublicVoteNoticeUrl(value)), field, '응모·로그인·리디렉션 주소는 넣을 수 없습니다.');
   checkPrivacy(value, field);
   checkPrivacy(decodedPath, field);
   checkPrivacy(decodedHash, field);
@@ -226,10 +229,12 @@ function entryInNotice(event, hosts, sources) {
 }
 
 function checkCompanyText(value, path) {
-  const normalized = value.normalize('NFKC')
+  const normalized = commentPrivacyText(value)
     .replace(/(?:참가비|응모비|참여비)(?:는|가|\s*[:=])?\s*(?:없|무료|0\s*원)\S*/gu, '');
   requireCondition(!companyRestrictedText.some(pattern => pattern.test(normalized)),
-    path, '참가비·구매·결제·가입·SNS 참여·사행성 조건은 넣을 수 없습니다.');
+    path, '참가비·구매·결제·사행성 조건은 넣을 수 없습니다.');
+  requireCondition(!publicCommentRestricted.some(pattern => pattern.test(normalized)), path,
+    '개인정보를 공개 댓글에 적는 조건은 넣을 수 없습니다.');
 }
 
 export function eventIdentity(event) {
@@ -242,8 +247,12 @@ export function isInstagramPostUrl(value) {
     new URL(value).href === value;
 }
 
+function commentPrivacyText(text) {
+  return text.normalize('NFKC').replace(/((?:호빵|상품|제품|메뉴)(?:의)?\s*)이름/gu, '$1명칭');
+}
+
 function checkSnsConditions(text, path) {
-  const normalized = text.normalize('NFKC')
+  const normalized = commentPrivacyText(text)
     .replace(/(?:참가비|응모비|참여비)(?:는|가|\s*[:=])?\s*(?:없|무료|0\s*원)\S*/gu, '')
     .replace(/(?:구매|결제|앱\s*설치|다운로드)(?:는|가|이)?\s*(?:없이|불필요|필요\s*없\S*)/gu, '');
   requireCondition(!snsRestricted.some(pattern => pattern.test(normalized)), path,
@@ -274,7 +283,7 @@ function checkSnsCapture(event, sources, path) {
   checkSnsConditions(notice.body, path + '.referenceUrl');
 }
 
-function checkSnsEvent(event, hosts, path, former, { sources, schemaOnly, now }) {
+function checkSnsEvent(event, hosts, path, former, { sources, schemaOnly, now, v5 }) {
   checkFields(event, [...requiredEventFields, 'source', 'category', 'image', 'sns'], path, ['entryUrl']);
   const { sns, source, referenceUrl, ...base } = event;
   const { id } = event;
@@ -287,12 +296,13 @@ function checkSnsEvent(event, hosts, path, former, { sources, schemaOnly, now })
   }, null, { schemaOnly: true });
   checkFields(sns, ['platform', 'accountName', 'accountUrl', 'evidenceKind', 'evidenceUrl', 'methods', 'commentTopic', 'winnerCount'],
     path + '.sns');
-  requireCondition(sns.platform === 'instagram' || sns.platform === 'youtube', path + '.sns.platform', 'instagram 또는 youtube만 허용합니다.');
+  const extended = v5 && (sns.platform === 'x' || sns.platform === 'naver-blog');
+  requireCondition(sns.platform === 'instagram' || sns.platform === 'youtube' || extended, path + '.sns.platform', 'instagram·youtube 또는 v5의 x·naver-blog만 허용합니다.');
   requireCondition(sns.platform === 'instagram' ? isInstagramPostUrl(referenceUrl) :
-    typeof referenceUrl === 'string' && youtubePost.test(referenceUrl),
+    extended ? isExtendedSnsPost(sns.platform, referenceUrl, sns.accountUrl) : typeof referenceUrl === 'string' && youtubePost.test(referenceUrl),
   path + '.referenceUrl', '같은 플랫폼의 표준 HTTPS 게시물 주소가 필요합니다.');
   requireCondition(typeof sns.accountUrl === 'string' && (sns.platform === 'instagram'
-    ? instagramAccount.test(sns.accountUrl) && !instagramReserved.test(sns.accountUrl) : youtubeAccount.test(sns.accountUrl)),
+    ? instagramAccount.test(sns.accountUrl) && !instagramReserved.test(sns.accountUrl) : extended ? extendedSnsAccount(sns.platform, sns.accountUrl) : youtubeAccount.test(sns.accountUrl)),
   path + '.sns.accountUrl', '같은 플랫폼의 표준 HTTPS 계정 주소가 필요합니다.');
   requireCondition(Array.isArray(sns.methods) && sns.methods.length && new Set(sns.methods).size === sns.methods.length &&
     sns.methods.every(method => snsMethods.has(method)), path + '.sns.methods', '정의된 참여 방법을 중복 없이 하나 이상 적으세요.');
@@ -309,6 +319,7 @@ function checkSnsEvent(event, hosts, path, former, { sources, schemaOnly, now })
         path + '.sns.' + field, '주소는 주소 필드에만 넣으세요.');
     }
   }
+  requireCondition(!extended || sns.evidenceKind === 'official-site', path + '.sns.evidenceKind', 'X·블로그는 주최 공식 누리집의 계정 연결 근거가 필요합니다.');
   if (sns.evidenceKind === 'platform-verification') {
     requireCondition(sns.evidenceUrl === snsProofBase + id + '-verification.webp', path + '.sns.evidenceUrl',
       '플랫폼 인증 표시 캡처의 공개 피드 이미지 주소가 필요합니다.');
@@ -332,6 +343,7 @@ function checkSnsEvent(event, hosts, path, former, { sources, schemaOnly, now })
 function validateV4(catalog, previous, options) {
   requireCondition(Array.isArray(catalog.events), 'events', '행사 배열이 필요합니다.');
   const v5 = catalog.format === 'eungmo-toss-v5';
+  options = { ...options, v5 };
   const limit = v5 ? V5_MAX_EVENTS : 80;
   requireCondition(catalog.events.length <= limit, 'events', `전체 행사는 최대 ${limit}건입니다.`);
   if (v5) requireCondition(Buffer.byteLength(JSON.stringify(catalog, null, 2) + '\n', 'utf8') <= CATALOG_MAX_BYTES,
@@ -455,7 +467,7 @@ export function validateCatalog(catalog, previous = null, { sources, schemaOnly 
   return validateBaseCatalog(catalog, previous, options, 80);
 }
 
-function validateBaseCatalog(catalog, previous, { sources, schemaOnly = false }, limit) {
+function validateBaseCatalog(catalog, previous, { sources, schemaOnly = false, v5 = false }, limit) {
   const v3 = catalog?.format === 'eungmo-toss-v3';
   const classified = v3 || catalog?.format === 'eungmo-toss-v2';
   const fields = classified ? [...catalogFields, 'companyHosts'] : catalogFields;
@@ -556,7 +568,15 @@ function validateBaseCatalog(catalog, previous, { sources, schemaOnly = false },
         socialNotice = socialNoticeBody(event, account, sources, path);
       }
     } else {
-      reference = checkUrl(event.referenceUrl, eventHosts, path + '.referenceUrl');
+      reference = checkUrl(event.referenceUrl, eventHosts, path + '.referenceUrl', 'notice', v5 && event.source === 'public');
+      if (v5 && isPublicVoteNoticeUrl(event.referenceUrl) && !schemaOnly && !isDeepStrictEqual(event, former)) {
+        const selected = sources?.byId ? sources.byId[event.id] : sources;
+        const capture = sourceCapture(event, sources);
+        requireCondition(capture?.requested === event.referenceUrl && capture.final === event.referenceUrl &&
+          noticeBody(event, eventHosts, sources)?.trim() && selected &&
+          lstatSync(resolve(selected.root, event.id, selected.stamp + '.png'), { throwIfNoEntry: false })?.isFile(),
+        path + '.referenceUrl', '공개 투표 상세 공고의 원문과 화면이 필요합니다.');
+      }
     }
     const announcement = checkUrl(event.announcementUrl, eventHosts, path + '.announcementUrl');
     const result = checkUrl(event.resultUrl, eventHosts, path + '.resultUrl');
@@ -577,7 +597,7 @@ function validateBaseCatalog(catalog, previous, { sources, schemaOnly = false },
         const entryPath = decodeURIComponent(entry.pathname);
         requireCondition(!socialHost.test(entry.hostname) && !companyRestrictedPath.test(entryPath) &&
           !companyRestrictedPath.test(entryPath.toLowerCase()),
-          path + '.entryUrl', 'SNS, 가입, 로그인, 구매, 결제 주소는 사용할 수 없습니다.');
+          path + '.entryUrl', 'SNS, 구매, 결제, 리디렉션 주소는 사용할 수 없습니다.');
         if (companyNotice !== undefined) {
           requireCondition(companyNotice.split(/\s+/u).includes(event.entryUrl), path + '.entryUrl',
             '공식 공고 본문에 있는 동일한 주소가 필요합니다.');

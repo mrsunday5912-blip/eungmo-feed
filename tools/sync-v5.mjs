@@ -16,7 +16,7 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === resolve(process.argv[1
   }
   const input = readCandidate(args[0], 'v5');
   const previousFull = readPrevious('v5')?.catalog ?? readPrevious('v4')?.catalog;
-  const { catalogs, expired, duplicates, waiting } = buildCatalogs(input, { previous: previousFull });
+  const { catalogs, expired, duplicates, waiting, legacyExcluded } = buildCatalogs(input, { previous: previousFull });
   if (!readCatalog(resolve(repoRoot, 'feed-settings.json')).company && catalogs[4].events.some(event => event.source === 'company')) {
     throw new Error('기업 행사 공개가 꺼져 있습니다. 승인 전체 목록에서 기업 행사를 빼세요.');
   }
@@ -40,5 +40,5 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === resolve(process.argv[1
     for (const file of staged) renameSync(file.temporary, file.path);
   }
   console.log('v1~v5 검사 통과 · ' + catalogs.map((catalog, index) => `v${index + 1} ${catalog.events.length}건`).join(' · ')
-    + ` · 옛 앱 대기 ${waiting}건(v5 전체 수록) · 마감 제외 ${expired}건 · 중복 제외 ${duplicates}건`);
+    + ` · 옛 앱 제외 ${legacyExcluded}건(v5 전용) · 옛 앱 대기 ${waiting}건(v5 전체 수록) · 마감 제외 ${expired}건 · 중복 제외 ${duplicates}건`);
 });
