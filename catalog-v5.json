@@ -1,7 +1,7 @@
 {
   "format": "eungmo-toss-v5",
   "review": "ai-double-checked",
-  "updatedAt": "2026-12-01T10:45:35+09:00",
+  "updatedAt": "2026-12-01T10:58:50+09:00",
   "officialHosts": [
     "kosis.kr",
     "www.ganghwa.go.kr",
@@ -4828,34 +4828,6 @@
       "source": "public"
     },
     {
-      "id": "hello-ulsan-webzine-subscribe-2026-12",
-      "title": "헬로울산 12월 신규 구독 커피 이벤트",
-      "organizer": "울산광역시",
-      "category": "event",
-      "prize": "아메리카노 쿠폰 · 매달 30명 랜덤 지급",
-      "startDate": "2026-12-07",
-      "deadline": "2026-12-31",
-      "deadlineTime": null,
-      "announcementDate": null,
-      "announcementMethod": "채널홈에서 쿠폰받기를 눌렀을 때 발급 성공 화면으로 확인해요. 별도 발표일은 안내되지 않았어요.",
-      "rules": "헬로울산 카카오톡 채널 신규 구독자가 대상이에요. 채널을 추가한 뒤 채널홈 쿠폰 메뉴에서 쿠폰받기를 눌러요. 매달 첫째 주 월요일부터 말일까지 운영하고 30명에게 랜덤으로 아메리카노 쿠폰을 지급해요. 공식 월별 운영 규칙에 따른 2026년 12월 기간은 12월 7일부터 31일까지예요. 쿠폰이 소진되면 일찍 끝날 수 있어요.",
-      "referenceUrl": "https://webzine.ulsan.go.kr/event/now-event.do?nttNo=4",
-      "entryUrl": null,
-      "announcementUrl": null,
-      "resultUrl": null,
-      "firstPublishedOn": "2026-12-01",
-      "verifiedAt": "2026-12-01",
-      "image": {
-        "wide": "images/hello-ulsan-webzine-subscribe-2026-12-wide.webp",
-        "square": "images/hello-ulsan-webzine-subscribe-2026-12-square.webp",
-        "kind": "ai",
-        "credit": "AI 이미지",
-        "sourceUrl": null,
-        "license": null
-      },
-      "source": "public"
-    },
-    {
       "id": "junggu-vr-invitation-quiz-2026-12",
       "title": "서울 중구민 초대 퀴즈 VR 전시 에베레스트 최초의 등정 1953",
       "organizer": "서울 중구",
@@ -5014,32 +4986,6 @@
         "credit": "AI 이미지",
         "sourceUrl": null,
         "license": null
-      },
-      "source": "public"
-    },
-    {
-      "id": "icouncil-journal-166-quiz",
-      "title": "인천의정소식 166호 의회 속 숨은 공간 찾기",
-      "organizer": "인천광역시의회",
-      "category": "quiz",
-      "prize": "소정의 상품 · 정답자 6명 추첨(종류·금액 미기재)",
-      "startDate": "2026-12-04",
-      "deadline": "2027-01-30",
-      "announcementDate": null,
-      "announcementMethod": "인천의정소식 제167호(1·2월호) 발간 시 당첨자에게 개별 안내해요. 정확한 발표 날짜는 안내되지 않았어요.",
-      "rules": "접수는 2026년 12월 4일부터 시작해요. 인천의정소식 제166호(11·12월호)를 읽고 사진 속 공간의 이름과 역할을 작성해 공식 퀴즈 페이지에 응모해요. 정답자 중 추첨으로 소정의 상품을 드려요. 공고에는 ‘이벤트 참여 시 다음 호에 게재됩니다’라고 안내돼 있어요.",
-      "entryUrl": "https://www.icouncil.go.kr/quiz/quizMastDetail.do?quiz_seq=80",
-      "deadlineTime": "23:59",
-      "referenceUrl": "https://www.icouncil.go.kr/quiz/quizMastDetail.do?quiz_seq=80",
-      "announcementUrl": null,
-      "resultUrl": null,
-      "firstPublishedOn": "2026-12-01",
-      "verifiedAt": "2026-12-01",
-      "image": {
-        "wide": "images/icouncil-journal-166-quiz-wide.webp",
-        "square": "images/icouncil-journal-166-quiz-square.webp",
-        "kind": "ai",
-        "credit": "AI 이미지"
       },
       "source": "public"
     },
