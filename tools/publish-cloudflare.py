@@ -82,10 +82,12 @@ def deploy(revision, env, npx):
         (work / 'assets' / 'feed-revision.txt').write_bytes((revision + '\n').encode('ascii'))
         config = {
             'name': WORKER,
+            'main': './assets/worker/agent-feed.mjs',
             'compatibility_date': '2026-11-29',
             'workers_dev': True,
             'preview_urls': False,
-            'assets': {'directory': './assets', 'html_handling': 'none', 'not_found_handling': 'none'},
+            'assets': {'directory': './assets', 'binding': 'ASSETS', 'run_worker_first': ['/agent.json'],
+                       'html_handling': 'none', 'not_found_handling': 'none'},
         }
         (work / 'wrangler.json').write_text(json.dumps(config), encoding='utf-8')
         result = subprocess.run([npx, '--yes', '--package', WRANGLER, '--', 'wrangler', 'deploy',
