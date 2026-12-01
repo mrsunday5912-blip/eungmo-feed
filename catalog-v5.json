@@ -1,7 +1,7 @@
 {
   "format": "eungmo-toss-v5",
   "review": "ai-double-checked",
-  "updatedAt": "2026-12-01T06:31:36+09:00",
+  "updatedAt": "2026-12-01T10:45:35+09:00",
   "officialHosts": [
     "kosis.kr",
     "www.ganghwa.go.kr",
@@ -127,7 +127,50 @@
     "bgli.re.kr",
     "tour.gb.go.kr",
     "www.nowon.kr",
-    "gwangyang.go.kr"
+    "gwangyang.go.kr",
+    "gwangjin.newstool.co.kr",
+    "job.gwangyang.go.kr",
+    "www.bsseogu.go.kr",
+    "www.koceanmooc.or.kr",
+    "www.ilovesea.or.kr",
+    "www.gijang.go.kr",
+    "www.gcf.or.kr",
+    "jjwf.or.kr",
+    "kbchwebzine.or.kr",
+    "www.kcycle.or.kr",
+    "www.kriso.re.kr",
+    "aitestbed.kr",
+    "www.gongju.go.kr",
+    "www.seohae.go.kr",
+    "www.saha.go.kr",
+    "sb.newstool.co.kr",
+    "www.guro.go.kr",
+    "www.gwanak.go.kr",
+    "www.yeongdo.go.kr",
+    "www.yeonje.go.kr",
+    "www.gimpocouncil.go.kr",
+    "www.goesan.go.kr",
+    "www.yeosu.go.kr",
+    "junggu.newstool.co.kr",
+    "www.dongnae.go.kr",
+    "yangcheon.newstool.co.kr",
+    "www.bsbukgu.go.kr",
+    "www.gjcity.go.kr",
+    "www.gyeyang.go.kr",
+    "www.bpawebzine.com",
+    "bpawebzine.com",
+    "www.busanpa.com",
+    "www.ywcf.or.kr",
+    "www.eumseong.go.kr",
+    "www.jeonnam-gwangju.go.kr",
+    "www.miryang.go.kr",
+    "tour.chungbuk.go.kr",
+    "access.visitkorea.or.kr",
+    "www.junggu.ulsan.kr",
+    "edu.merti.or.kr",
+    "ansan.go.kr",
+    "webzine.ulsan.go.kr",
+    "www.paju.go.kr"
   ],
   "events": [
     {
@@ -207,6 +250,32 @@
         "credit": "AI 이미지",
         "wide": "images/gwangjin-fmc-awareness-survey-2026-wide.webp",
         "square": "images/gwangjin-fmc-awareness-survey-2026-square.webp"
+      },
+      "source": "public"
+    },
+    {
+      "id": "gwangjin-newsletter-2026-12-warm",
+      "title": "광진의 온도를 높여주세요 SNS 구독·나눔 댓글 이벤트",
+      "organizer": "광진구",
+      "category": "event",
+      "prize": "피자 10명 · 치킨 15명 · 커피 75명 추첨(종류는 안내 그림 기준, 브랜드·금액 미기재)",
+      "startDate": "2026-11-25",
+      "deadline": "2026-12-01",
+      "announcementDate": "2026-12-11",
+      "announcementMethod": "광진구 SNS에 게시하고 당첨자에게 개별 안내해요.",
+      "rules": "광진구민 및 광진구 생활권자가 참여해요. 광진구 공식 카카오톡·블로그·인스타그램·페이스북 4개 채널 중 1개를 구독하고, 해당 이벤트 게시글에 올겨울 실천하고 싶은 작은 나눔 한 가지를 댓글로 남겨요. 네이버폼에 구독·댓글 인증 화면을 제출해요.",
+      "entryUrl": "https://m.site.naver.com/2kBUQ",
+      "deadlineTime": null,
+      "referenceUrl": "https://gwangjin.newstool.co.kr/pdf/gwangjin_202612.pdf#page=20",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "image": {
+        "wide": "images/gwangjin-newsletter-2026-12-warm-wide.webp",
+        "square": "images/gwangjin-newsletter-2026-12-warm-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지"
       },
       "source": "public"
     },
@@ -449,6 +518,34 @@
       }
     },
     {
+      "id": "gwangyang-goodjob-user-survey-2026",
+      "title": "굿잡광양 이용 현황 및 만족도 조사 이벤트",
+      "organizer": "광양시",
+      "startDate": "2026-11-16",
+      "deadline": "2026-12-02",
+      "deadlineTime": null,
+      "announcementDate": "2026-12-09",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "announcementMethod": "2026년 12월 9일 굿잡광양 공지사항에서 발표해요.",
+      "prize": "케이크 모바일 쿠폰 6,800원 상당 · 무작위 추첨 100명",
+      "rules": "굿잡광양 이용자와 관심 있는 누구나 설문에 참여할 수 있어요. 경품은 굿잡광양 회원가입까지 완료한 설문 참여자만 받을 수 있어요. 온라인 설문에 1인 1회 참여하며, 회원가입을 완료한 참여자 중 100명을 무작위 추첨해요.",
+      "referenceUrl": "https://job.gwangyang.go.kr/view.do?no=265&pstSn=2924&view=view&pageIndex=1&sv=&sw=",
+      "entryUrl": "https://naver.me/GtYOXZxW",
+      "category": "survey",
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "image": {
+        "wide": "images/gwangyang-goodjob-user-survey-2026-wide.webp",
+        "square": "images/gwangyang-goodjob-user-survey-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      },
+      "source": "public"
+    },
+    {
       "id": "modu-renewal-event-2026",
       "title": "모두의 광장 개편 기념 이벤트",
       "organizer": "행정안전부",
@@ -497,6 +594,34 @@
         "credit": "AI 이미지",
         "wide": "images/nikom-nckm-survey-2026-wide.webp",
         "square": "images/nikom-nckm-survey-2026-square.webp"
+      },
+      "source": "public"
+    },
+    {
+      "id": "busan-seogu-newspaper-2026-11-crossword",
+      "title": "서구신문 2026년 11월호 가로세로 낱말퀴즈",
+      "organizer": "부산광역시 서구",
+      "category": "quiz",
+      "prize": "CU 모바일상품권 15,000원, 정답자 20명",
+      "deadline": "2026-12-03",
+      "rules": "서구 주민 누구나 참여할 수 있어요. 낱말퀴즈를 완성한 뒤 카카오톡에서 모바일 서구신문 채널을 추가하고 1:1 채팅으로 정답 이미지와 참여 정보를 보내거나, 완성한 종이를 엽서에 붙여 우편으로 응모해요. 이름·주소·전화번호가 없으면 추첨 대상에서 제외돼요. 정답자 중 20명을 추첨해요.",
+      "referenceUrl": "https://www.bsseogu.go.kr/upload_data/board_data/BBS_0000113/179557096974270.pdf#page=10",
+      "announcementMethod": "12월 서구신문에 발표해요. 정확한 발표일은 안내되지 않았어요.",
+      "startDate": null,
+      "deadlineTime": null,
+      "announcementDate": null,
+      "entryUrl": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "image": {
+        "wide": "images/busan-seogu-newspaper-2026-11-crossword-wide.webp",
+        "square": "images/busan-seogu-newspaper-2026-11-crossword-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
       },
       "source": "public"
     },
@@ -655,6 +780,90 @@
         "square": "images/disaster-video-epeople-2026-square.webp",
         "kind": "ai",
         "credit": "AI 이미지"
+      },
+      "source": "public"
+    },
+    {
+      "id": "kocean-course-review-event-2026",
+      "title": "K-오션MOOC 수강후기 작성 이벤트",
+      "organizer": "한국해양재단",
+      "startDate": "2026-11-19",
+      "deadline": "2026-12-03",
+      "deadlineTime": null,
+      "announcementDate": "2026-12-07",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "announcementMethod": "2026년 12월 7일 당첨자를 발표해요. 발표 방법은 공고에 안내되지 않았어요.",
+      "prize": "치킨 모바일 상품권 26,000원 상당 · 추첨 20명",
+      "rules": "본인인증을 완료한 K-오션MOOC 수강자만 참여할 수 있어요. 이벤트 기간 내 강의를 수강하고 수강후기 게시판에 후기를 작성한 뒤 해당 게시글 링크를 구글폼으로 제출해요. 참여 조건을 충족한 응모자 중 20명을 추첨해요. 도용·표절·허위정보·불성실 응모 또는 게시글 삭제로 확인할 수 없는 경우 추첨에서 제외돼요.",
+      "referenceUrl": "https://www.koceanmooc.or.kr/board/board/6/V/15",
+      "entryUrl": "https://walla.my/v/xWFdrXxZK5NDFrWaDFLU",
+      "category": "event",
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "image": {
+        "wide": "images/kocean-course-review-event-2026-wide.webp",
+        "square": "images/kocean-course-review-event-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      },
+      "source": "public"
+    },
+    {
+      "id": "kocean-expected-theme-survey-2026",
+      "title": "K-오션MOOC 기대되는 테마 설문조사 이벤트",
+      "organizer": "한국해양재단",
+      "startDate": "2026-11-19",
+      "deadline": "2026-12-03",
+      "deadlineTime": null,
+      "announcementDate": "2026-12-07",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "announcementMethod": "2026년 12월 7일 당첨자를 발표해요. 발표 방법은 공고에 안내되지 않았어요.",
+      "prize": "투썸플레이스 1만원권 · 추첨 50명",
+      "rules": "K-오션MOOC 수강자와 이용자를 대상으로 해요. 강의 만족도와 향후 개설을 희망하는 주제에 대한 설문에 응답해요. 설문의 필수 문항에 모두 응답해야 응모로 인정되며, 참여 조건을 충족한 응모자 중 50명을 추첨해요.",
+      "referenceUrl": "https://www.koceanmooc.or.kr/board/board/6/V/16",
+      "entryUrl": "https://walla.my/v/FuerbIPHXbwUF5yWBl6r",
+      "category": "survey",
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "image": {
+        "wide": "images/kocean-expected-theme-survey-2026-wide.webp",
+        "square": "images/kocean-expected-theme-survey-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      },
+      "source": "public"
+    },
+    {
+      "id": "marine-education-yearend-review-2026",
+      "title": "해양교육포털 연말결산 후기 이벤트",
+      "organizer": "한국해양재단 해양교육센터",
+      "startDate": "2026-11-19",
+      "deadline": "2026-12-03",
+      "deadlineTime": null,
+      "announcementDate": "2026-12-07",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "announcementMethod": "2026년 12월 7일 발표 예정이며 발표 방법은 공고에 안내되지 않았어요.",
+      "prize": "치킨 모바일 상품권 26,000원 상당 · 추첨 30명",
+      "rules": "2026년 해양교육센터 운영 사업 참여자가 대상이에요. 참여 조건에 해양교육포털 콘텐츠 이용도 안내되어 있어요. 사업 참여 경험과 활동후기를 개인 SNS 또는 블로그에 게시하고 이벤트 접수폼에 게시물 URL을 제출해요. 이벤트 기간에 작성한 후기를 당첨자 선정 시까지 공개 상태로 유지해요. 1인 1회이며 중복 응모는 1건만 인정해요. 조건을 충족한 응모자 중 30명을 추첨해요. 중복계정·무단 도용 등 부정 참여는 당첨 취소, 불성실한 후기와 비공개·삭제 등 확인할 수 없는 게시물은 추첨에서 제외해요.",
+      "referenceUrl": "https://www.ilovesea.or.kr/event/view.do?be01sequ=58",
+      "entryUrl": "https://walla.my/v/AFTGgXduEJLnIdYbqrWc",
+      "category": "event",
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "image": {
+        "wide": "images/marine-education-yearend-review-2026-wide.webp",
+        "square": "images/marine-education-yearend-review-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
       },
       "source": "public"
     },
@@ -845,6 +1054,62 @@
       "source": "public"
     },
     {
+      "id": "gijang-online-learning-completion-event-2026",
+      "title": "기장군 사이버평생학습 수강 이벤트",
+      "organizer": "기장군",
+      "startDate": "2026-11-09",
+      "deadline": "2026-12-04",
+      "deadlineTime": null,
+      "announcementDate": "2026-12-10",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "announcementMethod": "12월 10일 개별 문자로 안내해요. 경품 바코드는 7일 이내 휴대폰으로 발송해요.",
+      "prize": "네이버페이 포인트 상품권 · 우수 학습자 1등 3만원 1명, 2등 2만원 3명, 3등 1만원 6명 · 신규 학습자 5천원 20명",
+      "rules": "기장군 홈페이지의 평생학습 → 사이버평생학습에서 회원가입·로그인 후 강좌를 수료해요. 우수 학습자는 행사 기간 내 수료 강좌 수가 많은 상위 10명을 선정해요. 신규 학습자는 행사 기간 내 가입하고 강좌를 한 개 이상 수료한 사람 중 20명을 추첨해요. 자세한 접속 경로는 공식 공고에서 확인해요.",
+      "referenceUrl": "https://www.gijang.go.kr/lll/board/view.gijang?boardId=BBS_0000127&dataSid=250813&menuCd=DOM_000000704001000000",
+      "entryUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "category": "event",
+      "source": "public",
+      "image": {
+        "wide": "images/gijang-online-learning-completion-event-2026-wide.webp",
+        "square": "images/gijang-online-learning-completion-event-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
+    },
+    {
+      "id": "gimpo-media-art-center-second-birthday-2026",
+      "title": "김포미디어아트센터 개관 2주년 축하 댓글 이벤트",
+      "organizer": "김포문화재단 김포미디어아트센터",
+      "startDate": "2026-11-20",
+      "deadline": "2026-12-04",
+      "deadlineTime": null,
+      "announcementDate": "2026-12-07",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "announcementMethod": "12월 7일 공식 채널에서 당첨자를 안내해요.",
+      "prize": "달콤 한잔 세트 모바일쿠폰 · 200명",
+      "rules": "공식 공고에 연결된 김포미디어아트센터 인스타그램을 팔로우하고 이벤트 게시글에 좋아요를 누른 뒤 생일 축하 메시지를 댓글로 남겨요. 기존 팔로워도 참여할 수 있어요. 축하 메시지와 함께 전시 이름 퀴즈 정답을 댓글에 적으면 당첨 확률이 올라가요. 발표일에 팔로우를 취소하거나 아이디를 변경·삭제하면 당첨에서 제외될 수 있어요. 참여자 중 200명을 추첨해요.",
+      "referenceUrl": "https://www.gcf.or.kr/gmac/pst/view.do?pst_id=gmac_notice&pst_sn=63&search=",
+      "entryUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "category": "event",
+      "source": "public",
+      "image": {
+        "wide": "images/gimpo-media-art-center-second-birthday-2026-wide.webp",
+        "square": "images/gimpo-media-art-center-second-birthday-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
+    },
+    {
       "startDate": "2026-11-20",
       "deadlineTime": null,
       "announcementDate": null,
@@ -891,6 +1156,32 @@
       "image": {
         "wide": "images/gyeonggi-news-portal-survey-2026-wide.webp",
         "square": "images/gyeonggi-news-portal-survey-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지"
+      },
+      "source": "public"
+    },
+    {
+      "id": "kalis-football-hours-2026",
+      "title": "국토안전관리원 축구장 운영시간 선호도 투표",
+      "organizer": "국토안전관리원 수도권지역본부",
+      "prize": "1만원 상당 음료 쿠폰 · 무작위 추첨 20명",
+      "startDate": "2026-11-13",
+      "deadline": "2026-12-04",
+      "deadlineTime": null,
+      "announcementDate": "2026-12-11",
+      "announcementMethod": "공고의 안내에 따라 당첨자를 확인해요.",
+      "rules": "국민생각함 로그인 후 축구장 운영시간 3개 안 중 1개에 투표해요. 국민 누구나 참여할 수 있고 경품 지급을 위한 개인정보 동의가 필요해요.",
+      "referenceUrl": "https://www.epeople.go.kr/api/thk/vote/selectVoteDetail.npaid?ideaRegNo=1AE-2611-0000563",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "entryUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "category": "event",
+      "image": {
+        "wide": "images/kalis-football-hours-2026-wide.webp",
+        "square": "images/kalis-football-hours-2026-square.webp",
         "kind": "ai",
         "credit": "AI 이미지"
       },
@@ -1159,6 +1450,34 @@
       "source": "public"
     },
     {
+      "id": "mohw-welfare-policy-name-survey-2026",
+      "title": "보건복지부 신청주의 개선 정책 명칭·슬로건 제안 이벤트",
+      "organizer": "보건복지부",
+      "startDate": "2026-11-20",
+      "deadline": "2026-12-04",
+      "deadlineTime": null,
+      "announcementDate": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "announcementMethod": "당첨자 발표 일정과 방법은 공고에 안내되지 않았어요.",
+      "prize": "3만원 상당 상품권 · 참가자 중 추첨 약 100명",
+      "rules": "대한민국 국민 누구나 네이버폼으로 참여할 수 있어요. 신청주의 개선의 새로운 이름·슬로건·제안 의미와 추가 개선이 필요한 복지사업·제안 이유를 제출하는 행사예요. 각 제출 분야는 1인당 최대 1건으로 안내돼 있어요. 참가자 중 약 100명을 추첨해 상품권을 제공해요.",
+      "referenceUrl": "https://www.mohw.go.kr/gallery.es?act=view&bid=0015&list_no=380646&mid=a10314000000",
+      "entryUrl": "https://form.naver.com/response/JsbhhcPWUcK",
+      "category": "event",
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "image": {
+        "wide": "images/mohw-welfare-policy-name-survey-2026-wide.webp",
+        "square": "images/mohw-welfare-policy-name-survey-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      },
+      "source": "public"
+    },
+    {
       "id": "nemc-sns-survey-2026",
       "title": "2026 중앙응급의료센터 SNS 만족도 조사",
       "organizer": "국립중앙의료원 중앙응급의료센터",
@@ -1236,6 +1555,32 @@
       "referenceUrl": "https://www.kh.or.kr/event/view/menu/394?idx=21",
       "firstPublishedOn": "2026-12-01",
       "announcementMethod": "2026년 12월 9일 당첨자를 발표해요.",
+      "source": "public"
+    },
+    {
+      "id": "kalis-epeople-2026",
+      "title": "국토안전관리원 내부통제 개선 투표",
+      "organizer": "국토안전관리원 수도권지역본부",
+      "prize": "선호도 투표 5천원 상당 20명 · 아이디어 제안 1만원 상당 15명",
+      "startDate": "2026-11-21",
+      "deadline": "2026-12-05",
+      "deadlineTime": null,
+      "announcementDate": null,
+      "announcementMethod": "당첨자 발표 일정은 공고에 안내되지 않았어요.",
+      "rules": "국민생각함 로그인 후 내부통제 개선에 투표하거나 아이디어를 제안해요. 경품 지급 동의가 필요하고 선정 방식은 공고에 안내되지 않았어요.",
+      "referenceUrl": "https://www.epeople.go.kr/api/thk/vote/selectVoteDetail.npaid?ideaRegNo=1AE-2611-0001070",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "entryUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "category": "event",
+      "image": {
+        "wide": "images/kalis-epeople-2026-wide.webp",
+        "square": "images/kalis-epeople-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지"
+      },
       "source": "public"
     },
     {
@@ -1531,6 +1876,90 @@
       "source": "public"
     },
     {
+      "deadlineTime": null,
+      "entryUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "id": "jeonju-welfare-young-carers-support-share-2026",
+      "title": "가족돌봄청년 카카오같이가치 응원·공유 이벤트",
+      "organizer": "전주시복지재단",
+      "prize": "커피상품권 1만 원권 · 참여 이벤트 20장, 공유 이벤트 10장",
+      "startDate": null,
+      "deadline": "2026-12-06",
+      "announcementDate": "2026-12-31",
+      "announcementMethod": "12월 31일 당첨자에게 개별 통보해요. 선정 방식은 안내되지 않았어요.",
+      "rules": "참여 이벤트는 카카오같이가치의 해당 모금함에서 응원·댓글·공유 또는 기부 중 하나에 참여하고 참여 이벤트용 네이버폼을 작성해요. 응원·댓글·공유로 무료 참여할 수 있어요. 공유 이벤트는 재단 SNS를 팔로우한 뒤 공고를 #전주시복지재단 #가족돌봄청년 #카카오같이가치 해시태그와 함께 SNS에 공유하고 별도의 공유 이벤트용 네이버폼을 작성해요. 선정 방식은 안내되지 않았어요. 시작일은 본문 9월 23일과 포스터 9월 7일이 서로 달라 확인이 필요하며, 두 자료 모두 12월 6일 마감으로 안내해요.",
+      "referenceUrl": "https://jjwf.or.kr/sub04/notice.html?pmode=view&code=6abf03d5417c7&",
+      "category": "event",
+      "source": "public",
+      "image": {
+        "wide": "images/jeonju-welfare-young-carers-support-share-2026-wide.webp",
+        "square": "images/jeonju-welfare-young-carers-support-share-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
+    },
+    {
+      "id": "kbch-biosafety-webzine-subscription-event-2026",
+      "title": "바이오세이프티 웹진 구독 이벤트",
+      "organizer": "한국바이오안전성정보센터",
+      "startDate": "2026-11-05",
+      "deadline": "2026-12-06",
+      "deadlineTime": null,
+      "announcementDate": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "announcementMethod": "2026년 제6호 웹진에서 당첨자를 발표해요. 12월 발행 예정이며 정확한 날짜는 안내되지 않았어요.",
+      "prize": "메가커피 경품 · 50명",
+      "rules": "바이오세이프티 웹진의 구독신청 이미지를 누르고 구독신청폼에 정보를 입력해요. 선정 방식은 공고에 안내되지 않았어요.",
+      "referenceUrl": "https://kbchwebzine.or.kr/",
+      "entryUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "category": "event",
+      "source": "public",
+      "image": {
+        "wide": "images/kbch-biosafety-webzine-subscription-event-2026-wide.webp",
+        "square": "images/kbch-biosafety-webzine-subscription-event-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
+    },
+    {
+      "startDate": "2026-11-16",
+      "deadlineTime": null,
+      "announcementDate": "2026-12-18",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "announcementMethod": "2026년 12월 18일 결과를 발표하며 발표 방법은 안내되지 않았어요.",
+      "entryUrl": null,
+      "category": "event",
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "id": "kcycle-healthy-slogan-2026",
+      "title": "경륜·경정 건전화 희망길벗 슬로건 공모 참가상",
+      "organizer": "국민체육진흥공단 경륜경정총괄본부",
+      "deadline": "2026-12-06",
+      "prize": "참가상 네이버페이 3만원 상품권 · 추첨 총 30명",
+      "rules": "일반부 슬로건 부문에 참여하는 안내예요. 희망길벗을 친근하게 알릴 슬로건을 띄어쓰기 제외 20자 내외로 작성해 공모전 전용 홈페이지로 온라인 접수해요. 분야별 1인 또는 1팀 최대 2점까지 제출하고 팀은 최대 3인이에요. 전체 참가상은 30명 추첨이며 슬로건 참가자에게만 배정된 인원은 안내되지 않았어요. 슬로건 본상은 심사로 별도 선정하고 제세공과금이 발생하면 제하고 지급해요. 숏폼·포스터 제작 부문과 별개인 짧은 문구 참여 안내예요.",
+      "referenceUrl": "https://www.kcycle.or.kr/customerplaza/event/info/10735",
+      "source": "public",
+      "image": {
+        "wide": "images/kcycle-healthy-slogan-2026-wide.webp",
+        "square": "images/kcycle-healthy-slogan-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
+    },
+    {
       "startDate": "2026-11-23",
       "deadlineTime": null,
       "announcementDate": null,
@@ -1615,6 +2044,34 @@
       "source": "public"
     },
     {
+      "id": "kriso-eco-fuel-center-opening-comment-2026",
+      "title": "KRISO 친환경연료추진연구센터 개소 축하 댓글 이벤트",
+      "organizer": "선박해양플랜트연구소",
+      "startDate": "2026-11-25",
+      "deadline": "2026-12-06",
+      "deadlineTime": null,
+      "announcementDate": "2026-12-16",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "announcementMethod": "12월 16일 고정 댓글로 발표한 뒤 당첨자에게 개별 문자를 보내요.",
+      "prize": "배달의민족 모바일상품권 5천원 · 추첨 30명",
+      "rules": "KRISO 공식 인스타그램을 팔로우하고 친환경연료추진연구센터 개소를 축하하는 댓글을 남겨요. 공식 누리집의 이벤트 안내에 적힌 구글폼에 팔로우·댓글 인증 화면과 경품 발송 정보를 제출해요. 팔로우 취소 시 당첨에서 제외되며 비공개 계정은 참여 확인이 어려워 추첨에서 제외될 수 있어요. 댓글을 여러 개 남겨도 한 번만 추첨하고 중복 당첨은 불가해요.",
+      "referenceUrl": "https://www.kriso.re.kr/",
+      "entryUrl": "https://forms.gle/b2Q4FRrxn7fgx4CP7",
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "category": "event",
+      "source": "public",
+      "image": {
+        "wide": "images/kriso-eco-fuel-center-opening-comment-2026-wide.webp",
+        "square": "images/kriso-eco-fuel-center-opening-comment-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
+    },
+    {
       "id": "kstamp-newyear-quiz-2026",
       "title": "한국우표포털 연하우표 발행 기념 퀴즈",
       "organizer": "한국우편사업진흥원",
@@ -1665,6 +2122,34 @@
         "square": "images/mois-website-survey-2026-square.webp"
       },
       "source": "public"
+    },
+    {
+      "id": "nia-ai-testbed-sns-share-2026",
+      "title": "모두의 AI 실험실 바이브코딩 알리기 이벤트",
+      "organizer": "한국지능정보사회진흥원",
+      "prize": "투썸플레이스 카페라떼 R 2잔 · 추첨 100명",
+      "startDate": "2026-11-17",
+      "deadline": "2026-12-06",
+      "deadlineTime": null,
+      "announcementDate": null,
+      "announcementMethod": "이벤트 종료 후 모두의 AI 실험실 공지사항에서 당첨자 발표와 경품 안내를 확인해요. 정확한 발표일은 안내되지 않았어요.",
+      "rules": "모두의 AI 실험실에 회원가입한 뒤 이벤트 페이지의 홈페이지 주소와 소개 내용을 복사해 내 SNS에 게시해요. 이벤트 페이지에서 SNS 게시물 URL을 등록하면 참여자 중 100명을 추첨해요. 기간 내 참여 건만 인정하고 이벤트별 1인 1회 참여할 수 있으며, 다른 이벤트와 중복 당첨은 가능해요.",
+      "referenceUrl": "https://aitestbed.kr/sns-event",
+      "entryUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "category": "event",
+      "source": "public",
+      "image": {
+        "wide": "images/nia-ai-testbed-sns-share-2026-wide.webp",
+        "square": "images/nia-ai-testbed-sns-share-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
     },
     {
       "id": "nsinfo-promotion-content-survey-2026",
@@ -1991,6 +2476,58 @@
       "source": "public"
     },
     {
+      "title": "흥미진진 공주 12월호 공주말 학력고사",
+      "organizer": "공주시",
+      "category": "quiz",
+      "prize": "상품(종류·수량 미기재)",
+      "startDate": null,
+      "deadline": "2026-12-07",
+      "deadlineTime": null,
+      "announcementDate": null,
+      "announcementMethod": "공식 지면에 발표 일정과 방법이 안내되지 않았어요.",
+      "rules": "12월호 공주말 문항과 공주사투리 소개 항목을 작성하고, 지면의 답안지 제출 QR코드를 통해 보내요. 상품 발송을 위해 성함·연락처·거주 지역(도시명)을 함께 적어야 해요. 경품 종류·수량과 선정 방식은 지면에 안내되지 않았어요.",
+      "referenceUrl": "https://www.gongju.go.kr/cmm/fms/FileDown.do?atchFileId=FILE_0000144215Vr6sO&fileSn=0#page=19",
+      "id": "gongju-december-dialect-quiz-2026",
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "entryUrl": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "image": {
+        "wide": "images/gongju-december-dialect-quiz-2026-wide.webp",
+        "square": "images/gongju-december-dialect-quiz-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지"
+      },
+      "source": "public"
+    },
+    {
+      "id": "gwangjin-newsletter-2026-12-quiz",
+      "title": "아차산메아리 2026년 12월 퀴즈톡톡 이벤트",
+      "organizer": "광진구",
+      "category": "quiz",
+      "prize": "모바일 상품권 · 50명 추첨(금액 미기재)",
+      "startDate": null,
+      "deadline": "2026-12-07",
+      "announcementDate": null,
+      "announcementMethod": "발표 날짜와 방법은 공고에 안내되지 않았어요.",
+      "rules": "퀴즈 정답과 광진구청 카카오톡 채널 구독 인증 화면을 지면 QR코드의 네이버폼으로 보내요. 추첨으로 50명에게 모바일 상품권을 드려요.",
+      "entryUrl": "https://m.site.naver.com/2lADf",
+      "deadlineTime": null,
+      "referenceUrl": "https://gwangjin.newstool.co.kr/pdf/gwangjin_202612.pdf#page=19",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "image": {
+        "wide": "images/gwangjin-newsletter-2026-12-quiz-wide.webp",
+        "square": "images/gwangjin-newsletter-2026-12-quiz-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지"
+      },
+      "source": "public"
+    },
+    {
       "deadlineTime": null,
       "announcementDate": "2026-12-09",
       "announcementUrl": "https://www.nps.or.kr/pnsgdnc/newgdnc/getOHAE0001M0List.do",
@@ -2013,6 +2550,58 @@
         "credit": "AI 이미지",
         "wide": "images/nps-website-survey-2026-wide.webp",
         "square": "images/nps-website-survey-2026-square.webp"
+      },
+      "source": "public"
+    },
+    {
+      "id": "seohae-newsletter-2026-12-place",
+      "title": "서해구 구정소식지 12월호 우리 동네 운동 명소 추천",
+      "organizer": "서해구",
+      "category": "event",
+      "prize": "편의점 모바일 상품권 5천원권 · 선정 인원 미기재",
+      "startDate": null,
+      "deadline": "2026-12-07",
+      "announcementDate": null,
+      "announcementMethod": "발표 날짜와 방법은 공고에 안내되지 않았어요.",
+      "rules": "서해구민이 지면 QR코드로 우리 동네 운동 명소와 추천 이유를 보내요. 사진 업로드는 선택 사항이에요. 추천 장소는 다음 호에 소개되며, 구체적인 경품 선정 방식은 공고에 안내되지 않았어요.",
+      "entryUrl": "https://forms.gle/6nTPt7sDcCgdEZho6",
+      "deadlineTime": null,
+      "referenceUrl": "https://www.seohae.go.kr/open_content/publicity/newsNoFileDown.do?news_seq=258#page=7",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "image": {
+        "wide": "images/seohae-newsletter-2026-12-place-wide.webp",
+        "square": "images/seohae-newsletter-2026-12-place-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지"
+      },
+      "source": "public"
+    },
+    {
+      "id": "seohae-newsletter-2026-12-quiz",
+      "title": "서해구 구정소식지 2026년 12월호 독자 퀴즈",
+      "organizer": "서해구",
+      "category": "quiz",
+      "prize": "편의점 모바일 상품권 5천원권 · 추첨 인원 미기재",
+      "startDate": null,
+      "deadline": "2026-12-07",
+      "announcementDate": null,
+      "announcementMethod": "당첨자는 다음 호 소식지에 공지하며, 정확한 발표 날짜는 안내되지 않았어요.",
+      "rules": "서해구민이 지면 퀴즈의 정답을 QR코드로 제출해요. 참여자 중 추첨으로 경품을 드려요.",
+      "entryUrl": "https://m.site.naver.com/2aah3",
+      "deadlineTime": null,
+      "referenceUrl": "https://www.seohae.go.kr/open_content/publicity/newsNoFileDown.do?news_seq=258#page=9",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "image": {
+        "wide": "images/seohae-newsletter-2026-12-quiz-wide.webp",
+        "square": "images/seohae-newsletter-2026-12-quiz-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지"
       },
       "source": "public"
     },
@@ -2121,6 +2710,60 @@
       "source": "public"
     },
     {
+      "id": "saha-news-351-kakao-quiz-2026",
+      "title": "사하구보 제351호 카카오톡 정답 찾기",
+      "organizer": "부산광역시 사하구",
+      "category": "quiz",
+      "prize": "1만 원 상당 기프티콘 · 정답자 10명 추첨",
+      "startDate": "2026-11-25",
+      "deadline": "2026-12-08",
+      "deadlineTime": null,
+      "announcementDate": "2026-12-15",
+      "announcementMethod": "12월 15일에 당첨자를 확인할 수 있어요. 확인 장소는 지면 안내에 명시되지 않았어요.",
+      "rules": "사하구보의 퀴즈에서 정답을 찾고 카카오톡에서 ‘사하구청’을 검색해 채널을 추가한 뒤 정답 번호를 전송해요. 정답자 중 10명을 추첨해요.",
+      "referenceUrl": "https://www.saha.go.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000201542&fileSn=0#page=11",
+      "entryUrl": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "image": {
+        "wide": "images/saha-news-351-kakao-quiz-2026-wide.webp",
+        "square": "images/saha-news-351-kakao-quiz-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      },
+      "source": "public"
+    },
+    {
+      "id": "seongbuk-newsletter-2026-12-quiz",
+      "title": "성북소리 2026년 12월호 가로세로 낱말퀴즈",
+      "organizer": "성북구",
+      "category": "quiz",
+      "prize": "모바일 커피 쿠폰 1매 · 정답자 40명 추첨",
+      "startDate": null,
+      "deadline": "2026-12-08",
+      "announcementDate": null,
+      "announcementMethod": "발표 날짜와 방법은 공고에 안내되지 않았어요.",
+      "rules": "가로세로 낱말퀴즈를 풀고 정답을 적은 지면을 촬영해 QR코드의 네이버폼으로 제출해요. 정답자 40명을 추첨해 모바일 커피 쿠폰을 보내요. 촬영은 퀴즈 답 제출용이에요.",
+      "entryUrl": "https://m.site.naver.com/2kCm0",
+      "deadlineTime": null,
+      "referenceUrl": "https://sb.newstool.co.kr/pdf/sb_202612.pdf#page=8",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "image": {
+        "wide": "images/seongbuk-newsletter-2026-12-quiz-wide.webp",
+        "square": "images/seongbuk-newsletter-2026-12-quiz-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지"
+      },
+      "source": "public"
+    },
+    {
       "id": "ddm-health-needs-survey-2026",
       "title": "동대문구 통합건강증진사업 주민 요구도 조사",
       "organizer": "동대문구 보건소",
@@ -2221,6 +2864,32 @@
       "image": {
         "wide": "images/gongju-epeople-2026-wide.webp",
         "square": "images/gongju-epeople-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지"
+      },
+      "source": "public"
+    },
+    {
+      "id": "guro-newsletter-2026-12-yearend",
+      "title": "구로가 좋다 2026 연말 독자 이벤트",
+      "organizer": "구로구",
+      "category": "event",
+      "prize": "1만원 상품권 · 180명 추첨",
+      "startDate": "2026-11-27",
+      "deadline": "2026-12-09",
+      "announcementDate": "2026-12-10",
+      "announcementMethod": "당첨자에게 개별 문자로 안내해요.",
+      "rules": "2026년 소식지 1~12월호에서 가장 좋았던 기사 한 편을 골라 발행월과 기사명 또는 면 번호, 좋았던 이유를 한 줄로 보내요. 지면의 송년 이벤트 QR코드로 응모해요.",
+      "entryUrl": "https://m.site.naver.com/2l9bz",
+      "deadlineTime": null,
+      "referenceUrl": "https://www.guro.go.kr/www/downloadBbsFile.do?atchmnflNo=358183&bbsNo=989&nttNo=242454&&pageUnit=8&key=1797&pageIndex=1#page=24",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "image": {
+        "wide": "images/guro-newsletter-2026-12-yearend-wide.webp",
+        "square": "images/guro-newsletter-2026-12-yearend-square.webp",
         "kind": "ai",
         "credit": "AI 이미지"
       },
@@ -2441,6 +3110,34 @@
       "source": "public"
     },
     {
+      "deadlineTime": null,
+      "entryUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "category": "event",
+      "id": "gwanak-green-life-practice-round4-2026",
+      "title": "탄소중립 녹색생활 실천 인증 이벤트 4차",
+      "organizer": "서울특별시 관악구",
+      "prize": "네이버페이 5천 원",
+      "startDate": "2026-11-20",
+      "deadline": "2026-12-10",
+      "announcementDate": null,
+      "announcementMethod": "선정 방식과 인원, 당첨자 발표일·방법은 공식 공고에 안내되지 않았어요.",
+      "rules": "관악구민 또는 관악구가 생활권인 사람이 참여할 수 있어요. 공고의 QR코드로 접속해 텀블러·다회용기·장바구니 사용 실천 사진을 인증하거나 에코마일리지에 신규 가입하는 등 실천사항 1개 이상에 참여해요. 에코마일리지 신규 가입은 건물 에너지 정보 등록이 필수예요. 사진 인증의 상세 내용은 응모기간에 활성화된 네이버폼에서 확인해요. 선정 방식은 안내되지 않았어요.",
+      "referenceUrl": "https://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?bcIdx=214022&cbIdx=239&parentSeq=214022",
+      "source": "public",
+      "image": {
+        "wide": "images/gwanak-green-life-practice-round4-2026-wide.webp",
+        "square": "images/gwanak-green-life-practice-round4-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
+    },
+    {
       "startDate": "2026-11-16",
       "deadlineTime": null,
       "announcementDate": null,
@@ -2519,6 +3216,90 @@
       "source": "public"
     },
     {
+      "id": "yeongdo-news-410-policy-quiz-2026",
+      "title": "영도소식 제410호 정책퀴즈",
+      "organizer": "부산광역시 영도구",
+      "category": "quiz",
+      "prize": "모바일 상품권 · 매월 10명 추첨(금액·브랜드 미기재)",
+      "startDate": null,
+      "deadline": "2026-12-10",
+      "deadlineTime": null,
+      "announcementDate": "2026-12-25",
+      "announcementMethod": "12월 25일 소식지 11면에서 결과를 확인해요.",
+      "rules": "지면에 안내된 영도구 정책퀴즈 카카오톡 ID를 친구로 추가한 뒤, 소식지 11면의 퀴즈 참여신청서를 작성해 사진으로 전송해요. 매월 10명을 추첨해요. 경품을 받는 휴대전화의 명의가 다르면 상품권 이용이 제한될 수 있어요.",
+      "referenceUrl": "https://www.yeongdo.go.kr/00000/02293/02198.web",
+      "entryUrl": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "image": {
+        "wide": "images/yeongdo-news-410-policy-quiz-2026-wide.webp",
+        "square": "images/yeongdo-news-410-policy-quiz-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      },
+      "source": "public"
+    },
+    {
+      "id": "yeonje-news-371-quiz-2026",
+      "title": "연제소식 제371호 연제퀴즈",
+      "organizer": "부산광역시 연제구",
+      "category": "quiz",
+      "prize": "당첨 상품 우송(종류·금액·선정 인원 미기재)",
+      "startDate": null,
+      "deadline": "2026-12-10",
+      "deadlineTime": null,
+      "announcementDate": null,
+      "announcementMethod": "연제소식 제372호에 발표해요. 정확한 발표일은 안내되지 않았어요.",
+      "rules": "연제구민만 응모할 수 있어요. 연제구 공식 홈페이지에서 빈칸 퀴즈의 정답을 입력해요. 상품 우송에 필요한 정보를 정확히 적어야 해요. 구체적인 선정 기준은 안내되지 않았어요.",
+      "referenceUrl": "https://www.yeonje.go.kr/inews/quiz.do?mId=0904000000",
+      "entryUrl": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "image": {
+        "wide": "images/yeonje-news-371-quiz-2026-wide.webp",
+        "square": "images/yeonje-news-371-quiz-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      },
+      "source": "public"
+    },
+    {
+      "id": "yecheon-news-2026-12-quiz",
+      "title": "예천별별소식 2026년 12월호 퀴즈이벤트",
+      "organizer": "예천군",
+      "category": "quiz",
+      "prize": "모바일 상품권(금액·선정 인원 미기재)",
+      "startDate": "2026-12-01",
+      "deadline": "2026-12-11",
+      "deadlineTime": "18:30",
+      "announcementDate": null,
+      "announcementMethod": "소식지 지면과 문자로 안내해요. 공고에는 2026년 12월호라고 표기되어 있으며 정확한 발표일은 안내되지 않았어요.",
+      "rules": "예천별별소식 12월호의 퀴즈 정답과 성명·연락처를 공식 네이버 폼에 입력해요. 정답자 중 추첨하며 연락처를 잘못 적어 받지 못한 경품은 재발송하지 않아요.",
+      "referenceUrl": "https://www.ycg.kr/assets/download/file.open/?i=2534|31|%e2%98%85%ec%98%88%ec%b2%9c%ea%b5%b0_%eb%b3%84%eb%b3%84%ec%86%8c%ec%8b%9d%ec%a7%80_12%ec%9b%94%ed%98%b8.pdf#page=8&viewrect=67,893,301,152",
+      "entryUrl": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "image": {
+        "wide": "images/yecheon-news-2026-12-quiz-wide.webp",
+        "square": "images/yecheon-news-2026-12-quiz-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      },
+      "source": "public"
+    },
+    {
       "id": "dasi-website-satisfaction-2026",
       "title": "다시함께상담센터 홈페이지·시민참여 플랫폼 만족도 조사",
       "organizer": "서울특별시립 다시함께상담센터",
@@ -2569,6 +3350,86 @@
         "credit": "AI 이미지",
         "sourceUrl": null,
         "license": null
+      },
+      "source": "public"
+    },
+    {
+      "id": "gimpo-council-missing-puzzle-2026",
+      "title": "김포시의회를 찾아라! 빈 퍼즐 조각 퀴즈",
+      "organizer": "김포시의회",
+      "prize": "굽네치킨 고추바사삭+모짜치즈볼 10명, 맘스터치 싸이버거 세트 40명 · 추첨",
+      "startDate": "2026-11-23",
+      "deadline": "2026-12-11",
+      "deadlineTime": null,
+      "announcementDate": "2026-12-17",
+      "announcementMethod": "12월 17일 결과를 발표할 예정이에요. 발표 채널은 공고에 안내되지 않았어요.",
+      "rules": "김포시의회 SNS를 구독하고 이벤트 게시물에 좋아요를 눌러요. 사진 속 사라진 퍼즐 조각을 찾은 뒤 공고의 네이버폼에 구독 인증 화면과 정답을 제출하면 추첨해요. 같은 휴대전화 번호로 중복 참여하면 최초 1회만 유효해요. 참여 방법을 지키지 않거나 부정한 방법으로 참여하면 추첨에서 제외돼요. 경품 유효기간 연장과 교환은 불가해요.",
+      "referenceUrl": "https://www.gimpocouncil.go.kr/cnts/bbs/boardView.php?bbsCd=cns&bbsSn=749096&bbsSubCd=cns01",
+      "entryUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "category": "event",
+      "source": "public",
+      "image": {
+        "wide": "images/gimpo-council-missing-puzzle-2026-wide.webp",
+        "square": "images/gimpo-council-missing-puzzle-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
+    },
+    {
+      "id": "goesan-carbon-point-new-member-2026",
+      "title": "괴산군 탄소중립포인트제 에너지 신규가입 이벤트",
+      "organizer": "괴산군",
+      "category": "event",
+      "prize": "괴산사랑상품권 1만원 · 신규가입자 선착순 100명",
+      "startDate": null,
+      "deadline": "2026-12-11",
+      "deadlineTime": null,
+      "announcementDate": null,
+      "announcementMethod": "선착순 100명에게 지급하며, 지급일과 발표 방법은 소식지에 안내되지 않았어요.",
+      "rules": "탄소중립포인트제 에너지 분야에 새로 가입하는 괴산군민이 대상이에요. 신규가입하면 자동 응모돼요. 기존 가입자는 지원 대상에서 제외돼요. 선착순 100명에게 괴산사랑상품권 1만원을 지급해요.",
+      "referenceUrl": "https://www.goesan.go.kr/www/selectBbsNttView.do?key=140&bbsNo=217&nttNo=140818&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode=",
+      "entryUrl": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "image": {
+        "wide": "images/goesan-carbon-point-new-member-2026-wide.webp",
+        "square": "images/goesan-carbon-point-new-member-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지"
+      },
+      "source": "public"
+    },
+    {
+      "id": "guro-newsletter-2026-12-sns",
+      "title": "구로구 공식 유튜브 구로 ON 구독 이벤트",
+      "organizer": "구로구",
+      "category": "event",
+      "prize": "커피 모바일금액권 5천원권 · 100명 추첨",
+      "startDate": "2026-11-06",
+      "deadline": "2026-12-11",
+      "announcementDate": "2026-12-29",
+      "announcementMethod": "12월 29일 발표 예정이며, 발표 방법은 공고에 안내되지 않았어요.",
+      "rules": "구로구에 관심 있는 누구나 참여해요. 구로구 유튜브 채널을 구독하고 인증 화면을 캡처한 뒤 지면 QR코드의 네이버폼에 첨부해 제출해요. 당첨자 발표와 경품 지급 때까지 구독을 유지해야 해요.",
+      "entryUrl": "https://m.site.naver.com/2kjP6",
+      "deadlineTime": null,
+      "referenceUrl": "https://www.guro.go.kr/www/downloadBbsFile.do?atchmnflNo=358183&bbsNo=989&nttNo=242454&&pageUnit=8&key=1797&pageIndex=1#page=24",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "image": {
+        "wide": "images/guro-newsletter-2026-12-sns-wide.webp",
+        "square": "images/guro-newsletter-2026-12-sns-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지"
       },
       "source": "public"
     },
@@ -2701,6 +3562,32 @@
       "image": {
         "wide": "images/naju-epeople-2026-wide.webp",
         "square": "images/naju-epeople-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지"
+      },
+      "source": "public"
+    },
+    {
+      "id": "public-rejudge-568-2026",
+      "title": "전남광주소통온 온라인 시민정책참여단 신규가입 이벤트",
+      "organizer": "전남광주통합특별시",
+      "prize": "5천원 상당 커피교환권 · 500명 추첨",
+      "startDate": "2026-11-23",
+      "deadline": "2026-12-11",
+      "deadlineTime": null,
+      "announcementDate": null,
+      "announcementMethod": "당첨자 발표 일정은 공고에 안내되지 않았어요.",
+      "rules": "만 14세 이상 전남광주통합특별시 거주자가 온라인 시민정책참여단에 신규 가입하면 자동 응모해요.",
+      "referenceUrl": "https://www.yeosu.go.kr/www/govt/news/notice?idx=585347&mode=view",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "entryUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "category": "event",
+      "image": {
+        "wide": "images/public-rejudge-568-2026-wide.webp",
+        "square": "images/public-rejudge-568-2026-square.webp",
         "kind": "ai",
         "credit": "AI 이미지"
       },
@@ -2841,6 +3728,32 @@
         "credit": "AI 이미지",
         "sourceUrl": null,
         "license": null
+      },
+      "source": "public"
+    },
+    {
+      "id": "junggu-exam-fee-survey-2026-12",
+      "title": "서울 중구 자격증 등 응시료 지원사업 만족도 조사",
+      "organizer": "서울 중구",
+      "category": "survey",
+      "prize": "커피 쿠폰 · 50명 추첨(브랜드·금액 미기재)",
+      "startDate": null,
+      "deadline": "2026-12-13",
+      "announcementDate": null,
+      "announcementMethod": "발표 날짜와 방법은 공고에 안내되지 않았어요.",
+      "rules": "2025~2026년 중구 응시료 지원사업 수혜 청년이 참여하는 만족도 조사예요. 공식 안내 QR코드로 설문에 참여해요. 참여자 중 50명을 추첨해 커피 쿠폰을 드려요.",
+      "entryUrl": "https://naver.me/xD84TQb8",
+      "deadlineTime": null,
+      "referenceUrl": "https://junggu.newstool.co.kr/pdf/junggu_202612.pdf#page=7",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "image": {
+        "wide": "images/junggu-exam-fee-survey-2026-12-wide.webp",
+        "square": "images/junggu-exam-fee-survey-2026-12-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지"
       },
       "source": "public"
     },
@@ -3029,6 +3942,114 @@
       "source": "public"
     },
     {
+      "id": "dongnae-goeul-365-quiz-2026",
+      "title": "동래고을 제365호 얼쑤동래퀴즈",
+      "organizer": "부산광역시 동래구",
+      "category": "quiz",
+      "prize": "당첨 상품(종류·금액·선정 인원 미기재)",
+      "startDate": null,
+      "deadline": "2026-12-14",
+      "deadlineTime": null,
+      "announcementDate": null,
+      "announcementMethod": "동래고을 제366호와 동래구 홈페이지에 발표해요. 정확한 발표일은 안내되지 않았어요.",
+      "rules": "동래구 공식 홈페이지의 퀴즈에서 정답을 선택하고 응모해요. 성명·주소·전화번호를 정확히 적어야 하며 당첨 상품은 거주지로 우편 발송해요. 구체적인 선정 기준은 안내되지 않았어요.",
+      "referenceUrl": "https://www.dongnae.go.kr/index.dongnae?menuCd=DOM_000000104001009000",
+      "entryUrl": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "image": {
+        "wide": "images/dongnae-goeul-365-quiz-2026-wide.webp",
+        "square": "images/dongnae-goeul-365-quiz-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      },
+      "source": "public"
+    },
+    {
+      "title": "괴산군 청소년 토크콘서트 사전 질문 이벤트",
+      "organizer": "괴산군청소년상담복지센터",
+      "category": "event",
+      "prize": "문화상품권 1만원권 · 질문 제출자 중 20명 선정",
+      "startDate": null,
+      "deadline": "2026-12-14",
+      "deadlineTime": null,
+      "announcementDate": "2026-12-15",
+      "announcementMethod": "12월 15일 당첨자에게 개별 연락해요.",
+      "rules": "9~24세 청소년 누구나 참여할 수 있어요. 공식 지면의 사전질문 참여하기 QR코드를 스캔해 질문을 작성하고 제출해요. 남겨준 질문 중 20명을 선정해 문화상품권 1만원권을 증정해요. 무작위 추첨 여부는 안내되지 않았어요.",
+      "referenceUrl": "https://www.goesan.go.kr/DATA/ebook/202612/files/page/8.png",
+      "id": "goesan-youth-talk-question-2026",
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "entryUrl": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "image": {
+        "wide": "images/goesan-youth-talk-question-2026-wide.webp",
+        "square": "images/goesan-youth-talk-question-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지"
+      },
+      "source": "public"
+    },
+    {
+      "id": "yangcheon-top10-news-2026-vote",
+      "title": "2026년 양천구 10대 뉴스 투표",
+      "organizer": "양천구",
+      "category": "survey",
+      "prize": "1만원 상당 기프티콘 200명 추첨",
+      "startDate": "2026-11-30",
+      "deadline": "2026-12-14",
+      "announcementDate": "2026-12-18",
+      "announcementMethod": "12월18일 결과 발표 예정이에요. 발표 매체는 공고에 나와 있지 않으며, 경품 기프티콘은 문자로 보내요.",
+      "rules": "양천구 홈페이지의 구민참여 → 설문조사 게시판에서 후보사업 중 순위에 관계없이 뉴스5개를 선택해 투표해요. 참여자 중200명을 무작위로 선정해 기프티콘을 문자로 보내요. 결과 발표는12월18일 예정이에요. 이 공고에 직접 접수주소는 나와 있지 않아 공식 공고의 참여 경로를 확인해 주세요.",
+      "entryUrl": null,
+      "deadlineTime": null,
+      "referenceUrl": "https://yangcheon.newstool.co.kr/view.php?eid=9068&aid=18594",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "image": {
+        "wide": "images/yangcheon-top10-news-2026-vote-wide.webp",
+        "square": "images/yangcheon-top10-news-2026-vote-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지"
+      },
+      "source": "public"
+    },
+    {
+      "id": "busan-bukgu-news-374-quiz-2026",
+      "title": "희망북구 제374호 독자퀴즈",
+      "organizer": "부산광역시 북구",
+      "category": "quiz",
+      "prize": "식사권 3명·호두과자 1만 원 상품권 6명·2만 원 상품권 3명·1만 원 상품권 7명",
+      "startDate": null,
+      "deadline": "2026-12-15",
+      "deadlineTime": null,
+      "announcementDate": null,
+      "announcementMethod": "2026년 12월호 희망북구에 당첨자를 게재해요. 정확한 발표일은 안내되지 않았어요.",
+      "rules": "지면상 참여 자격은 ‘주민 누구나’예요. 공식 홈페이지에서 정답을 제출하거나, 정답·성명·주소·전화번호와 개인정보수집 동의서를 우편으로 보내요. 12월 15일 소인까지 유효해요. 직전 3개월 당첨자, 전화번호 누락, 개인정보수집 미동의, 동일 주소 중복 응모는 추첨에서 제외돼요.",
+      "referenceUrl": "https://www.bsbukgu.go.kr/news/board/download.bsbukgu?boardId=BBS_0000073&menuCd=DOM_000000713000000000&paging=ok&startPage=1&dataSid=1109775&command=update&fileSid=260174#page=7",
+      "entryUrl": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "image": {
+        "wide": "images/busan-bukgu-news-374-quiz-2026-wide.webp",
+        "square": "images/busan-bukgu-news-374-quiz-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      },
+      "source": "public"
+    },
+    {
       "id": "gimpo-health-promotion-demand-2027",
       "title": "2027년 김포시 통합건강증진사업 설문조사",
       "organizer": "김포시보건소",
@@ -3057,6 +4078,58 @@
       "source": "public"
     },
     {
+      "id": "gwangju-vision-2026-12-crossword",
+      "title": "광주비전 2026년 12월 가로세로 낱말 풀기",
+      "organizer": "광주시",
+      "category": "quiz",
+      "prize": "선물 · 추첨(구체적인 종류·금액·인원 미기재)",
+      "startDate": null,
+      "deadline": "2026-12-15",
+      "announcementDate": null,
+      "announcementMethod": "발표 날짜와 방법은 공고에 안내되지 않았어요.",
+      "rules": "가로세로 문제의 정답을 조합해 빈칸 안의 낱말을 적어 보내요. 참여 둘 QR코드의 네이버폼 또는 지면에 안내된 전자우편 중에서 선택해 참여해요. 이름·주소·휴대전화 번호를 함께 기재해요. 독자 이벤트 참여자에게 추첨으로 선물을 드려요.",
+      "entryUrl": "https://m.site.naver.com/20ZOz",
+      "deadlineTime": null,
+      "referenceUrl": "https://www.gjcity.go.kr/gjvision/board/6/2950",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "image": {
+        "wide": "images/gwangju-vision-2026-12-crossword-wide.webp",
+        "square": "images/gwangju-vision-2026-12-crossword-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지"
+      },
+      "source": "public"
+    },
+    {
+      "id": "gyeyang-newsletter-2026-12-quiz",
+      "title": "계양산메아리 2026년 12월호 계양 퀴즈",
+      "organizer": "계양구",
+      "category": "quiz",
+      "prize": "커피 기프티콘 아메리카노 1잔 · 정답자 100명 추첨",
+      "startDate": null,
+      "deadline": "2026-12-15",
+      "announcementDate": "2027-01-04",
+      "announcementMethod": "2027년 1월 4일에 당첨 공지를 하며 공지 매체는 안내되지 않았어요.",
+      "rules": "지면 QR코드를 스캔한 뒤 퀴즈 정답을 제출해요. 정답자 중 100명을 추첨해 아메리카노 1잔 기프티콘을 드려요. 동일 휴대전화 번호로는 1회만 인정해요.",
+      "entryUrl": "https://m.site.naver.com/2lFQa",
+      "deadlineTime": null,
+      "referenceUrl": "https://www.gyeyang.go.kr/open_content/main/echo/echoFileDown.do?idx=207#page=16",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "image": {
+        "wide": "images/gyeyang-newsletter-2026-12-quiz-wide.webp",
+        "square": "images/gyeyang-newsletter-2026-12-quiz-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지"
+      },
+      "source": "public"
+    },
+    {
       "id": "arte-online-academy-newcourse-2026-11",
       "title": "온라인 아르떼 아카데미 11월 신규과정 오픈 이벤트",
       "organizer": "한국문화예술교육진흥원",
@@ -3081,6 +4154,32 @@
         "credit": "AI 이미지",
         "sourceUrl": null,
         "license": null
+      },
+      "source": "public"
+    },
+    {
+      "title": "BPA 웹진 2026년 11월호 해범이와 뿌뿌 찾기 이벤트",
+      "organizer": "부산항만공사",
+      "category": "quiz",
+      "prize": "소정의 경품(종류·금액 미기재) · 추첨 10명",
+      "startDate": "2026-11-30",
+      "deadline": "2026-12-16",
+      "deadlineTime": null,
+      "announcementDate": null,
+      "announcementMethod": "공식 안내에 발표 일정과 방법이 명시되지 않았어요.",
+      "rules": "BPA 웹진에 숨어 있는 해범이와 뿌뿌를 찾으면 퀴즈 아래에 응모하기 창이 열려요. 퀴즈 정답과 참여 정보를 남겨요. 웹진의 좋은 점·아이디어·개선 의견 등을 쓰면 당첨 확률이 올라간다고 안내돼 있어요. 경품 종류와 금액은 명시되지 않았어요.",
+      "referenceUrl": "https://www.bpawebzine.com/event_vol95",
+      "id": "bpa-webzine-2026-11-find-mascot",
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "entryUrl": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "image": {
+        "wide": "images/bpa-webzine-2026-11-find-mascot-wide.webp",
+        "square": "images/bpa-webzine-2026-11-find-mascot-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지"
       },
       "source": "public"
     },
@@ -3243,6 +4342,34 @@
       "source": "public"
     },
     {
+      "id": "danjong-culture-festival-60-slogan-2026",
+      "title": "제60회 단종문화제 슬로건 공모전",
+      "organizer": "영월문화관광재단",
+      "prize": "대상 100만 원 1명, 최우수상 50만 원 1명, 우수상 30만 원 1명, 장려상 10만 원 2명 · 심사 선정",
+      "startDate": "2026-11-18",
+      "deadline": "2026-12-17",
+      "deadlineTime": null,
+      "announcementDate": "2027-01-07",
+      "announcementMethod": "발표일이 기존 12월 24일에서 2027년 1월 7일로 변경됐어요. 수상자에게 개별 통보하고 단종문화제 홈페이지와 공식 SNS에 게시해요.",
+      "rules": "단종문화제에 관심 있는 국민이 네이버폼으로 슬로건과 의미를 제출해요. 슬로건은 띄어쓰기·문장부호를 제외한 10자 이내, 의미는 공백 포함 300자 이내이며 불필요한 외국어 사용은 지양해요. 1인 1건이고 중복 접수는 최초 접수작만 인정해요. 정보 수집·이용 및 공모 유의사항 동의가 필요해요. 본인이 직접 만든 미발표 문구여야 하며 기존 발표·사용 문구나 다른 공모전 수상작은 응모할 수 없어요. 전문가가 주제 적합성·지역성과 역사성·창의성·활용성과 대중성으로 심사하며 적격작이 없으면 선정하지 않거나 규모를 조정할 수 있어요. 표절·도용은 수상 취소와 상금 환수 대상이며 관련 분쟁 책임은 응모자에게 있어요. 수상자는 제세공과금을 부담해요. 선정 문구는 공식 홍보에 활용하고 구체적인 이용 범위와 방법은 수상자와 별도 협의해요. 제출 후 수정은 제한될 수 있고 허위 기재·필수서류 누락은 심사에서 제외될 수 있어요.",
+      "referenceUrl": "https://www.ywcf.or.kr/attachments/3547/0",
+      "entryUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "category": "event",
+      "source": "public",
+      "image": {
+        "wide": "images/danjong-culture-festival-60-slogan-2026-wide.webp",
+        "square": "images/danjong-culture-festival-60-slogan-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
+    },
+    {
       "id": "nabo-2026-reader-survey",
       "title": "2026 예산춘추 독자 만족도 조사",
       "organizer": "국회예산정책처",
@@ -3295,6 +4422,112 @@
       "source": "public"
     },
     {
+      "title": "음성소식 12월호 퀴즈가 좋아요",
+      "organizer": "음성군",
+      "category": "quiz",
+      "prize": "농협상품권 2만원 상당 · 추첨(당첨 인원 미기재)",
+      "startDate": null,
+      "deadline": "2026-12-20",
+      "deadlineTime": null,
+      "announcementDate": null,
+      "announcementMethod": "2027년 1월호 음성소식에 당첨자를 게재해요.",
+      "rules": "12월호 퀴즈 정답을 지면에 안내된 이메일 또는 우편으로 보내거나 음성군청 홍보실에 직접 제출해요. 성명·주소·연락처를 반드시 적어야 하며, 누락하면 추첨에서 제외돼요. 중복신청은 한 건만 인정해요. 당첨 인원은 안내되지 않았어요.",
+      "referenceUrl": "https://www.eumseong.go.kr/DATA/download/html5_ebook/2026/13/webview/epub/OEBPS/content/images/page00009/backgnd.png",
+      "id": "eumseong-news-2026-12-reader-quiz",
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "entryUrl": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "image": {
+        "wide": "images/eumseong-news-2026-12-reader-quiz-wide.webp",
+        "square": "images/eumseong-news-2026-12-reader-quiz-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지"
+      },
+      "source": "public"
+    },
+    {
+      "id": "jngj-semiconductor-megacluster-question-2026",
+      "title": "반도체 메가클러스터 무엇이든 물어보세요 이벤트",
+      "organizer": "전남광주통합특별시",
+      "startDate": "2026-11-20",
+      "deadline": "2026-12-20",
+      "deadlineTime": null,
+      "announcementDate": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "announcementMethod": "2026년 12월 말에 당첨자를 발표할 예정이며 정확한 날짜와 방법은 공고에 안내되지 않았어요.",
+      "prize": "디지털 온누리상품권 3만원권 · 100명",
+      "rules": "반도체 메가클러스터에 관심 있는 누구나 참여할 수 있어요. 블로그·인스타그램·페이스북 중 하나를 골라 옛 광주와 옛 전남 채널 모두를 팔로우하고 이벤트 게시물에 좋아요를 누른 화면을 캡처해요. 반도체 메가클러스터에 관해 궁금한 점을 네이버폼으로 제출한 뒤 이벤트 게시물에 참여완료 댓글을 남겨요. 공고에는 별도 선정 방식이 안내되지 않았어요.",
+      "referenceUrl": "https://www.jeonnam-gwangju.go.kr/boardView.do?pageId=jngj38&boardId=JG_0000000004&seq=70",
+      "entryUrl": "https://m.site.naver.com/2lm1M",
+      "category": "event",
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "image": {
+        "wide": "images/jngj-semiconductor-megacluster-question-2026-wide.webp",
+        "square": "images/jngj-semiconductor-megacluster-question-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      },
+      "source": "public"
+    },
+    {
+      "id": "junggu-acrostic-2026-12",
+      "title": "서울 중구 이순신 고복희 삼행시 짓기",
+      "organizer": "서울 중구",
+      "category": "event",
+      "prize": "투썸플레이스 아메리카노 기프티콘 500명 추첨",
+      "startDate": "2026-12-01",
+      "deadline": "2026-12-20",
+      "announcementDate": null,
+      "announcementMethod": "발표 일시·방법은 공식 공고에 나와 있지 않아요.",
+      "rules": "누구나 참여해요. 이순신 또는 고복희로 삼행시를 완성하고 공식 공고의 해당 코너 QR코드로 접속해 응모해요. 직접 접수주소는 확인되지 않아 공식 공고의 QR 안내를 확인해 주세요. 발표 일시·방법은 공고에 나와 있지 않아요.",
+      "entryUrl": null,
+      "deadlineTime": null,
+      "referenceUrl": "https://junggu.newstool.co.kr/view.php?eid=9073&aid=18670",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "image": {
+        "wide": "images/junggu-acrostic-2026-12-wide.webp",
+        "square": "images/junggu-acrostic-2026-12-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지"
+      },
+      "source": "public"
+    },
+    {
+      "id": "junggu-sunsin-speech-2026-12",
+      "title": "서울 중구 순신의 동작에 한마디 말풍선 채우기",
+      "organizer": "서울 중구",
+      "category": "event",
+      "prize": "투썸플레이스 아메리카노 기프티콘 500명 추첨",
+      "startDate": "2026-12-01",
+      "deadline": "2026-12-20",
+      "announcementDate": null,
+      "announcementMethod": "발표 일시·방법은 공식 공고에 나와 있지 않아요.",
+      "rules": "누구나 참여해요. 공식 공고에 제시된 순신의 6가지 동작 중 하나를 골라 자유롭게 한마디를 적고, 해당 코너 QR코드로 접속해 응모해요. 직접 접수주소는 확인되지 않아 공식 공고의 QR 안내를 확인해 주세요. 발표 일시·방법은 공고에 나와 있지 않아요.",
+      "entryUrl": null,
+      "deadlineTime": null,
+      "referenceUrl": "https://junggu.newstool.co.kr/view.php?eid=9073&aid=18670",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "image": {
+        "wide": "images/junggu-sunsin-speech-2026-12-wide.webp",
+        "square": "images/junggu-sunsin-speech-2026-12-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지"
+      },
+      "source": "public"
+    },
+    {
       "id": "krivet-website-mail-survey-2026",
       "title": "한국직업능력연구원 홈페이지·메일서비스 만족도 조사",
       "organizer": "한국직업능력연구원",
@@ -3315,6 +4548,34 @@
       "image": {
         "wide": "images/krivet-website-mail-survey-2026-wide.webp",
         "square": "images/krivet-website-mail-survey-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      },
+      "source": "public"
+    },
+    {
+      "id": "miryang-news-355-crossword-2026",
+      "title": "밀양시보 제355호 가로세로 퀴즈",
+      "organizer": "경상남도 밀양시",
+      "category": "quiz",
+      "prize": "밀양사랑상품권 2만 원 · 12명 추첨",
+      "startDate": null,
+      "deadline": "2026-12-20",
+      "deadlineTime": null,
+      "announcementDate": null,
+      "announcementMethod": "발표 날짜와 발표 방법은 안내되지 않았어요.",
+      "rules": "낱말퀴즈의 별표 자리에 들어가는 글자를 조합해 정답을 만들어요. 12월 20일까지 우편엽서 또는 밀양시청 홈페이지로 응모하면 정답자 중 12명을 추첨해요. 참여 자격 제한과 정확한 마감시각은 안내되지 않았어요.",
+      "referenceUrl": "https://www.miryang.go.kr/ebk/sibo/index.php?id=EBOK_000000000001351&tp=16&t=%EB%B0%80%EC%96%91%EC%8B%9C%EB%B3%B4+%EC%A0%9C+355%ED%98%B8",
+      "entryUrl": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "image": {
+        "wide": "images/miryang-news-355-crossword-2026-wide.webp",
+        "square": "images/miryang-news-355-crossword-2026-square.webp",
         "kind": "ai",
         "credit": "AI 이미지",
         "sourceUrl": null,
@@ -3459,6 +4720,168 @@
       "source": "public"
     },
     {
+      "title": "수소안전뮤지엄 포토리뷰 이벤트",
+      "organizer": "한국가스안전공사 수소안전뮤지엄",
+      "category": "event",
+      "prize": "2027 수소 달력 & 스티커 세트",
+      "startDate": "2026-11-18",
+      "deadline": "2026-12-26",
+      "deadlineTime": null,
+      "announcementDate": null,
+      "announcementMethod": "현장 안내데스크에 작성한 포토리뷰를 보여주고 경품을 받아요.",
+      "rules": "네이버 예약으로 방문한 개인 관람객이 대상이에요. 관람은 무료이며, 현장에서 도슨트 투어에 참여해야 해요. 네이버 플레이스에 텍스트 30자와 사진 3장 또는 영상 1개 이상의 포토리뷰를 작성한 뒤 안내데스크에 보여줘요. 경품은 참여한 인원에 맞춰 증정해요.",
+      "referenceUrl": "https://www.eumseong.go.kr/DATA/download/html5_ebook/2026/13/webview/epub/OEBPS/content/images/page00011/backgnd.png",
+      "id": "hydrogen-safety-museum-photo-review-2026",
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "entryUrl": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "image": {
+        "wide": "images/hydrogen-safety-museum-photo-review-2026-wide.webp",
+        "square": "images/hydrogen-safety-museum-photo-review-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지"
+      },
+      "source": "public"
+    },
+    {
+      "id": "ulsan-quarantine-influenza-quiz-q4-2026",
+      "title": "국립울산검역소 건강, 일거양득! 4분기 퀴즈 이벤트",
+      "organizer": "국립울산검역소",
+      "prize": "네이버페이 1만 원권 · 정답자 추첨 10명",
+      "startDate": "2026-10-06",
+      "deadline": "2026-12-28",
+      "deadlineTime": null,
+      "announcementDate": "2026-12-31",
+      "announcementMethod": "12월 31일 국립울산검역소 인스타그램 게시물에서 당첨자를 확인해요.",
+      "rules": "공고 포스터의 QR코드를 스마트폰으로 스캔해 인플루엔자 퀴즈를 풀고 제출해요. 정답자 중 10명을 추첨해요. 여행건강알림e의 건강한 여행준비·감염병별 정보에서 감염병포털로 이동한 뒤 4급 감염병의 인플루엔자 정보를 힌트로 참고할 수 있어요.",
+      "referenceUrl": "https://www.junggu.ulsan.kr/health/board/view.ulsan?boardId=BBS_0000072&contentsSid=28&dataSid=726697&menuCd=DOM_000000707002000000&paging=ok&startPage=1",
+      "entryUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "category": "quiz",
+      "source": "public",
+      "image": {
+        "wide": "images/ulsan-quarantine-influenza-quiz-q4-2026-wide.webp",
+        "square": "images/ulsan-quarantine-influenza-quiz-q4-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
+    },
+    {
+      "id": "marine-environment-platform-survey-2026",
+      "title": "국가해양환경 온라인 교육센터 플랫폼 만족도 설문 이벤트",
+      "organizer": "국가해양환경 온라인 교육센터",
+      "prize": "우수 의견 10명 투썸플레이스 케이크 4만 원 상당, 설문 참여자 추첨 90명 투썸플레이스 커피 5천 원 상당",
+      "startDate": "2026-11-25",
+      "deadline": "2026-12-29",
+      "deadlineTime": null,
+      "announcementDate": "2026-12-30",
+      "announcementMethod": "12월 30일 당첨자를 발표해요. 발표 채널은 안내 이미지에 적혀 있지 않아요.",
+      "rules": "국가해양환경 온라인 교육센터 이용자가 참여할 수 있어요. 공식 홈페이지의 해당 공지에서 플랫폼 만족도 네이버폼으로 접속해 이용 편의성과 2027년에 배우고 싶은 주제에 관한 설문을 제출하면 자동 응모돼요. 우수 의견 10명을 선정하고 설문 참여자 90명을 추첨해요. 같은 공고의 게임 2종 이벤트는 별도 참여 경로이며 이 항목은 플랫폼 만족도 설문 경로예요. 공고 전체의 경품 인원 300명 중 설문 경로의 인원은 100명이에요.",
+      "referenceUrl": "https://edu.merti.or.kr/user/Main.do",
+      "entryUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "category": "survey",
+      "source": "public",
+      "image": {
+        "wide": "images/marine-environment-platform-survey-2026-wide.webp",
+        "square": "images/marine-environment-platform-survey-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
+    },
+    {
+      "id": "ansan-newsletter-2026-12-wish",
+      "title": "안산톡톡 12월 독자참여 2027년 새해 바람",
+      "organizer": "안산시",
+      "category": "event",
+      "prize": "1만원 상당 모바일 상품권 · 100명 추첨",
+      "startDate": "2026-11-30",
+      "deadline": "2026-12-30",
+      "announcementDate": null,
+      "announcementMethod": "발표 날짜와 방법은 공고에 안내되지 않았어요.",
+      "rules": "공식 지면의 QR코드를 스캔한 뒤 안산시에 바라는 새해 소망을 작성해요. 참여자 중 100명을 추첨해 모바일 상품권을 보내요.",
+      "entryUrl": "https://m.site.naver.com/2loSi",
+      "deadlineTime": null,
+      "referenceUrl": "https://ansan.go.kr/ansantalktalk/content/participation/event.html?pg=vv&page=1&fidx=26637&opt=&sword=",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "image": {
+        "wide": "images/ansan-newsletter-2026-12-wish-wide.webp",
+        "square": "images/ansan-newsletter-2026-12-wish-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지"
+      },
+      "source": "public"
+    },
+    {
+      "id": "hello-ulsan-webzine-subscribe-2026-12",
+      "title": "헬로울산 12월 신규 구독 커피 이벤트",
+      "organizer": "울산광역시",
+      "category": "event",
+      "prize": "아메리카노 쿠폰 · 매달 30명 랜덤 지급",
+      "startDate": "2026-12-07",
+      "deadline": "2026-12-31",
+      "deadlineTime": null,
+      "announcementDate": null,
+      "announcementMethod": "채널홈에서 쿠폰받기를 눌렀을 때 발급 성공 화면으로 확인해요. 별도 발표일은 안내되지 않았어요.",
+      "rules": "헬로울산 카카오톡 채널 신규 구독자가 대상이에요. 채널을 추가한 뒤 채널홈 쿠폰 메뉴에서 쿠폰받기를 눌러요. 매달 첫째 주 월요일부터 말일까지 운영하고 30명에게 랜덤으로 아메리카노 쿠폰을 지급해요. 공식 월별 운영 규칙에 따른 2026년 12월 기간은 12월 7일부터 31일까지예요. 쿠폰이 소진되면 일찍 끝날 수 있어요.",
+      "referenceUrl": "https://webzine.ulsan.go.kr/event/now-event.do?nttNo=4",
+      "entryUrl": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "image": {
+        "wide": "images/hello-ulsan-webzine-subscribe-2026-12-wide.webp",
+        "square": "images/hello-ulsan-webzine-subscribe-2026-12-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      },
+      "source": "public"
+    },
+    {
+      "id": "junggu-vr-invitation-quiz-2026-12",
+      "title": "서울 중구민 초대 퀴즈 VR 전시 에베레스트 최초의 등정 1953",
+      "organizer": "서울 중구",
+      "category": "quiz",
+      "prize": "VR 전시 에베레스트: 최초의 등정, 1953 초대권 2매 · 정답자 5명(선정방식 미기재)",
+      "startDate": null,
+      "deadline": "2026-12-31",
+      "announcementDate": null,
+      "announcementMethod": "발표 날짜와 방법은 공고에 안내되지 않았어요.",
+      "rules": "중구민 초대 퀴즈의 정답을 공식 공고에 안내된 문자전용 수신번호로 보내요. 정답자 5명에게 1인 2매의 초대권을 드리며 선정 방식은 안내되지 않았어요. 초대권 이용 회차는 2027년 1월22일 오전10시30분이에요.",
+      "entryUrl": null,
+      "deadlineTime": null,
+      "referenceUrl": "https://junggu.newstool.co.kr/pdf/junggu_202612.pdf#page=17",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "image": {
+        "wide": "images/junggu-vr-invitation-quiz-2026-12-wide.webp",
+        "square": "images/junggu-vr-invitation-quiz-2026-12-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지"
+      },
+      "source": "public"
+    },
+    {
       "id": "kr-webzine-131-ox-quiz-2026",
       "title": "철길로 미래로 11·12월호 OX 퀴즈",
       "organizer": "국가철도공단",
@@ -3515,6 +4938,32 @@
       "source": "public"
     },
     {
+      "id": "paju-newsletter-2026-12-survey",
+      "title": "월간파주 2026년 12월호 만족도 조사 참여 이벤트",
+      "organizer": "파주시",
+      "category": "survey",
+      "prize": "2만원권 기프티콘 · 90명(선정 방식 미기재)",
+      "startDate": null,
+      "deadline": "2026-12-31",
+      "announcementDate": null,
+      "announcementMethod": "매월 초 파주시 블로그에 당첨자를 공지해요. 정확한 발표 날짜는 안내되지 않았어요.",
+      "rules": "월간파주 독자가 지면 QR코드로 만족도 조사에 참여해요. 의견은 시정소식지 제작에 반영돼요. 경품은 90명에게 제공하며 구체적인 선정 방식은 안내되지 않았어요.",
+      "entryUrl": "https://moaform.com/q/D7hNxg",
+      "deadlineTime": null,
+      "referenceUrl": "https://www.paju.go.kr/component/file/ND_fileDownload.do?id=3343a8c6-b8a4-4e3c-b11c-d171ec18e009#page=18",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "image": {
+        "wide": "images/paju-newsletter-2026-12-survey-wide.webp",
+        "square": "images/paju-newsletter-2026-12-survey-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지"
+      },
+      "source": "public"
+    },
+    {
       "id": "public-rejudge-831-2026",
       "title": "국민추천제 홍보 문구 공모 2026",
       "organizer": "인사혁신처",
@@ -3535,6 +4984,60 @@
       "image": {
         "wide": "images/public-rejudge-831-2026-wide.webp",
         "square": "images/public-rejudge-831-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지"
+      },
+      "source": "public"
+    },
+    {
+      "id": "yecheon-newsletter-reader-survey-2026",
+      "title": "2026 예천별별소식 독자 만족도 조사",
+      "organizer": "예천군",
+      "category": "survey",
+      "prize": "커피쿠폰(브랜드·금액·선정 인원 미기재)",
+      "startDate": "2026-12-01",
+      "deadline": "2026-12-31",
+      "deadlineTime": null,
+      "announcementDate": null,
+      "announcementMethod": "발표일과 발표 방법은 공고에 안내되지 않았어요.",
+      "rules": "예천별별소식 구독자 또는 예천군민이 참여할 수 있어요. 공식 소식지 12월호의 만족도 조사 QR코드로 접속해 온라인 설문에 응답해요. 참여자 중 추첨으로 커피쿠폰을 보내요.",
+      "referenceUrl": "https://www.ycg.kr/assets/download/file.open/?i=2534|31|%e2%98%85%ec%98%88%ec%b2%9c%ea%b5%b0_%eb%b3%84%eb%b3%84%ec%86%8c%ec%8b%9d%ec%a7%80_12%ec%9b%94%ed%98%b8.pdf#page=8",
+      "entryUrl": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "image": {
+        "wide": "images/yecheon-newsletter-reader-survey-2026-wide.webp",
+        "square": "images/yecheon-newsletter-reader-survey-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      },
+      "source": "public"
+    },
+    {
+      "id": "icouncil-journal-166-quiz",
+      "title": "인천의정소식 166호 의회 속 숨은 공간 찾기",
+      "organizer": "인천광역시의회",
+      "category": "quiz",
+      "prize": "소정의 상품 · 정답자 6명 추첨(종류·금액 미기재)",
+      "startDate": "2026-12-04",
+      "deadline": "2027-01-30",
+      "announcementDate": null,
+      "announcementMethod": "인천의정소식 제167호(1·2월호) 발간 시 당첨자에게 개별 안내해요. 정확한 발표 날짜는 안내되지 않았어요.",
+      "rules": "접수는 2026년 12월 4일부터 시작해요. 인천의정소식 제166호(11·12월호)를 읽고 사진 속 공간의 이름과 역할을 작성해 공식 퀴즈 페이지에 응모해요. 정답자 중 추첨으로 소정의 상품을 드려요. 공고에는 ‘이벤트 참여 시 다음 호에 게재됩니다’라고 안내돼 있어요.",
+      "entryUrl": "https://www.icouncil.go.kr/quiz/quizMastDetail.do?quiz_seq=80",
+      "deadlineTime": "23:59",
+      "referenceUrl": "https://www.icouncil.go.kr/quiz/quizMastDetail.do?quiz_seq=80",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "image": {
+        "wide": "images/icouncil-journal-166-quiz-wide.webp",
+        "square": "images/icouncil-journal-166-quiz-square.webp",
         "kind": "ai",
         "credit": "AI 이미지"
       },
@@ -3567,6 +5070,62 @@
       "source": "public"
     },
     {
+      "id": "ktcloud-observability-webinar-gifts-2026",
+      "title": "kt cloud 클라우드 운영 웨비나 참석·설문 이벤트",
+      "organizer": "kt cloud",
+      "startDate": null,
+      "deadline": "2026-12-02",
+      "deadlineTime": "13:00",
+      "announcementDate": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "announcementMethod": "당첨자 발표 일정과 방법은 공고에 안내되지 않았어요.",
+      "prize": "스타벅스 카페 아메리카노 Tall 선착순 50명 · 록시땅 시어 버터 핸드크림 75ml 추첨 10명",
+      "rules": "2026년 12월 2일 오후 1시까지 사전등록하고 당일 오후 2시 온라인 웨비나를 시청해요. 사전등록과 웨비나 시청을 모두 완료한 참여자 중 선착순 50명에게 커피를 제공해요. 웨비나 시청 후 설문조사에 참여한 사람 중 10명을 추첨해 핸드크림을 제공해요.",
+      "referenceUrl": "https://tech.ktcloud.com/532",
+      "entryUrl": "https://ktcloud.webinow.kr/observability/registration",
+      "category": "event",
+      "source": "company",
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "image": {
+        "wide": "images/ktcloud-observability-webinar-gifts-2026-wide.webp",
+        "square": "images/ktcloud-observability-webinar-gifts-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
+    },
+    {
+      "id": "minsim-tinywonder-quiz-2026",
+      "title": "민심마켓 타이니원더 립 틴트 2종 무료 퀴즈",
+      "organizer": "민심마켓",
+      "startDate": "2026-11-26",
+      "deadline": "2026-12-03",
+      "deadlineTime": "17:00",
+      "announcementDate": "2026-12-03",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "announcementMethod": "2026년 12월 3일 19시에 앱 퀴즈 결과 화면과 앱 알림으로 발표 예정이에요.",
+      "prize": "타이니원더 립 틴트 2종(4호 핑크 실루엣·6호 모브 다이브) · 정답자 중 10명 추첨",
+      "rules": "만 14세 이상 민심마켓 회원이 참여할 수 있어요. 민심마켓 앱 설치·회원가입 후 돈버는예측의 타이니원더 퀴즈 정답을 입력해요. 참여는 무료이고 코인이 차감되지 않아요. 계정당 1회 응모하며 마감 전 답을 바꿀 수 있어요. 최종 정답자 중 응모권 수를 반영해 10명을 추첨하고 1인 1회 당첨돼요. 정답자가 10명보다 적으면 전원 당첨이고 정답자가 없으면 당첨자가 없어요. 친구 초대는 선택이며, 초대 링크로 가입·로그인한 친구가 마감 전 같은 퀴즈에 답하면 양쪽에 추가 응모권 100장을 줘요. 초대한 사람은 최대 3명·300장을 추가로 받을 수 있고, 이미 응모한 친구·동일인은 제외돼요. 발표 때 탈퇴·이용정지·중복·부정 참여 계정은 제외돼요. 당첨 닉네임·프로필 이미지는 30일 공개되고 실명·연락처는 공개하지 않아요. 당첨 후 12월 10일 19시까지 경품 발송 정보를 비공개로 입력하고 제공에 동의해야 해요. 경품은 발표일로부터 14일 안에 제공사가 배송해요.",
+      "referenceUrl": "https://minsim.io/sponsored-quizzes/cmw332cxk007w4f01kzzq29us",
+      "entryUrl": null,
+      "category": "quiz",
+      "source": "company",
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "image": {
+        "wide": "images/minsim-tinywonder-quiz-2026-wide.webp",
+        "square": "images/minsim-tinywonder-quiz-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
+    },
+    {
       "id": "moonhwa-story-vote-2026",
       "title": "좋은문화병원 2026년 최고의 미담 투표",
       "organizer": "좋은문화병원",
@@ -3588,6 +5147,90 @@
       "image": {
         "wide": "images/moonhwa-story-vote-2026-wide.webp",
         "square": "images/moonhwa-story-vote-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
+    },
+    {
+      "id": "sople-news-infographic-best-comments-2026-nov",
+      "title": "소플 보도자료 인포그래픽 우수댓글 이벤트",
+      "organizer": "대한상공회의소 소플",
+      "startDate": "2026-11-26",
+      "deadline": "2026-12-04",
+      "deadlineTime": null,
+      "announcementDate": "2026-12-23",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "announcementMethod": "12월 23일 당첨자를 발표해요. 발표 방법은 공고에 안내되지 않았어요.",
+      "prize": "네이버페이 5천원 · 우수댓글 30명",
+      "rules": "소플 이벤트 안내에 연결된 최신 대한상의 보도자료 인포그래픽 세 편 모두에 댓글을 남겨요. 대상은 미국 중간선거 이후 통상정책 전망, 벤처기업 자금조달 실태와 정책과제 조사, 중소기업 청년 조기퇴사 및 정착 실태조사예요. 우수댓글 30명을 선정해 네이버페이 5천원을 지급해요.",
+      "referenceUrl": "https://sople.me/event/349963",
+      "entryUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "category": "event",
+      "source": "company",
+      "image": {
+        "wide": "images/sople-news-infographic-best-comments-2026-nov-wide.webp",
+        "square": "images/sople-news-infographic-best-comments-2026-nov-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
+    },
+    {
+      "id": "harpers-bazaar-korea-30th-quiz-2026",
+      "title": "하퍼스 바자 코리아 바자 덕력고사 이벤트",
+      "organizer": "하퍼스 바자 코리아",
+      "startDate": "2026-11-16",
+      "deadline": "2026-12-06",
+      "deadlineTime": null,
+      "announcementDate": "2026-12-14",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "announcementMethod": "12월 14일 개별 문자로 당첨자를 안내할 예정이에요.",
+      "prize": "리코 GR4 카메라 1명, 뷰티기기·화장품 등 포함 총 1,000명 · 전체 경품 규모 5,000만원 상당",
+      "rules": "하퍼스 바자 홈페이지에 회원가입·로그인한 뒤 바자 덕력고사 문제를 읽고 정답을 체크해 제출해요. 성적통지표를 캡처한 이미지와 바자를 향한 응원 한마디를 댓글로 남기면 고가 경품 당첨 확률이 올라가요. 1인 1회만 참여할 수 있으며 경품 발송에 쓸 회원정보를 마이페이지에서 확인해요. 선정 방식은 공고에 안내되지 않았어요.",
+      "referenceUrl": "https://www.harpersbazaar.co.kr/event/detail/242",
+      "entryUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "category": "event",
+      "source": "company",
+      "image": {
+        "wide": "images/harpers-bazaar-korea-30th-quiz-2026-wide.webp",
+        "square": "images/harpers-bazaar-korea-30th-quiz-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
+    },
+    {
+      "startDate": "2026-11-23",
+      "deadlineTime": null,
+      "announcementDate": "2026-12-18",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "announcementMethod": "2026년 12월 18일 NH-Amundi자산운용 공식 블로그에서 발표해요.",
+      "entryUrl": "https://form.naver.com/response/30iNptS9tsR",
+      "category": "event",
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "id": "nhamundi-pension-blog-2026",
+      "title": "NH-Amundi 내 연금 CHECK 블로그 이웃추가 이벤트",
+      "organizer": "NH-Amundi자산운용",
+      "deadline": "2026-12-06",
+      "prize": "또래오래 오곡후라이드치킨+콜라 1.25L · 추첨 30명 / CU 모바일상품권 3천원 · 추첨 50명",
+      "rules": "NH-Amundi자산운용 공식 블로그를 이웃 추가하고 연금 세액공제 콘텐츠에 좋아요를 눌러요. 콘텐츠를 읽고 연금 투자 계획 또는 연금 투자와 관련해 궁금한 점을 댓글로 남긴 뒤, 네이버폼에 이웃 추가·좋아요·댓글 인증 캡처를 제출해요. 카카오톡 채널 친구 추가는 당첨 확률을 높이는 선택 조건이에요. 중복 참여는 불가하고, 정보 오입력으로 인한 경품은 재발송하지 않아요. 경품 배송·제세공과금 처리를 위한 성함·연락처·주민등록번호·신분증 사본 등의 개인정보 및 제3자 제공에 동의하지 않으면 당첨이 취소될 수 있어요.",
+      "referenceUrl": "https://www.nh-amundi.com/customer/notice/f226cb0742a455fa2fd3",
+      "source": "company",
+      "image": {
+        "wide": "images/nhamundi-pension-blog-2026-wide.webp",
+        "square": "images/nhamundi-pension-blog-2026-square.webp",
         "kind": "ai",
         "credit": "AI 이미지",
         "sourceUrl": null,
@@ -3623,6 +5266,60 @@
       }
     },
     {
+      "deadlineTime": "23:59",
+      "entryUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "id": "time-etf-pension-question-event-2026",
+      "title": "TIME 액티브 ETF 연금 고민·질문 이벤트",
+      "organizer": "타임폴리오자산운용(TIME 액티브 ETF)",
+      "prize": "투썸플레이스 따뜻한 아메리카노 R · 추첨 200명",
+      "startDate": "2026-11-16",
+      "deadline": "2026-12-15",
+      "announcementDate": "2026-12-28",
+      "announcementMethod": "행사 공통 발표 예정일은 12월 28일이며 홈페이지 공지사항과 개별 안내를 예정하고 있어요. 모바일 기프티콘은 별도 명단 발표 없이 추첨 후 기입한 연락처로 일괄 발송하며, 발표일로부터 2~3주 이내 발송 예정이에요. 일정은 바뀔 수 있어요.",
+      "rules": "첫 번째 질문 이벤트용 구글폼에서 가장 공감되는 연금 투자 고민 유형을 선택하고 연금 투자 관련 질문을 작성해 정상 제출하면 추첨 대상이 돼요. 중복 참여할 수 있어요. 경품 발송을 위한 정보 수집·이용과 제3자 제공 동의가 필요하며 동의하지 않거나 연락이 닿지 않으면 당첨이 취소될 수 있어요. 모바일 쿠폰의 유효기간은 발송일부터 60일이고 연장·환불은 불가해요. 정보 오입력·미입력이나 SMS 수신 거부로 인한 오발송·미수령은 재발송하지 않아요. 경품은 같은 가치의 상품으로 바뀔 수 있으며 부정 참여는 무효, 당첨 혜택 양도는 불가해요.",
+      "referenceUrl": "https://timeetf.co.kr/board/board.php?bbsid=event&idx=5",
+      "category": "survey",
+      "source": "company",
+      "image": {
+        "wide": "images/time-etf-pension-question-event-2026-wide.webp",
+        "square": "images/time-etf-pension-question-event-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
+    },
+    {
+      "id": "bongee-gold-day-2026-12",
+      "title": "봉이 골드데이",
+      "organizer": "봉이",
+      "prize": "순금 골드바 18.75g 1명 등 총 1,098명",
+      "startDate": "2026-11-19",
+      "deadline": "2026-12-18",
+      "deadlineTime": "23:59",
+      "announcementDate": null,
+      "announcementMethod": "발표 일정은 공식 안내에서 확인하지 못했어요.",
+      "rules": "카카오 회원가입이 필요해요. PASS 본인인증과 마케팅 수신동의를 마치고 응모하기를 눌러 기본 응모권 1장을 받아요. 친구가 가입과 PASS 인증을 완료하면 추가 응모권을 받아요.",
+      "firstPublishedOn": "2026-12-01",
+      "referenceUrl": "https://bongee.ai/answers/events",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "verifiedAt": "2026-12-01",
+      "source": "company",
+      "entryUrl": null,
+      "category": "event",
+      "image": {
+        "wide": "images/bongee-gold-day-2026-12-wide.webp",
+        "square": "images/bongee-gold-day-2026-12-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지"
+      }
+    },
+    {
       "id": "hyundai-chacha-roulette-2026",
       "title": "현대자동차 차차 알아보기 룰렛 이벤트",
       "organizer": "현대자동차",
@@ -3647,6 +5344,62 @@
         "credit": "AI 이미지"
       },
       "source": "company"
+    },
+    {
+      "id": "qooqoo-find-pokemon-sns-2026",
+      "title": "쿠우쿠우에서 포켓몬을 찾아라!",
+      "organizer": "쿠우쿠우",
+      "prize": "쿠우쿠우 5만 원 식사권 · 회차별 추첨 10명, 전체 3회 운영",
+      "startDate": "2026-10-28",
+      "deadline": "2026-12-31",
+      "deadlineTime": null,
+      "announcementDate": "2027-01-18",
+      "announcementMethod": "2차는 12월 17일 마감·12월 18일 발표, 3차는 12월 31일 마감·2027년 1월 18일 발표예요. 각 회차 당첨자에게 문자·개별 DM으로 안내할 예정이에요. 1차는 이미 종료됐어요.",
+      "rules": "쿠우쿠우 공식 SNS를 팔로우하고 매장 내 포켓몬 신메뉴나 굿즈, 홍보물 등을 자유롭게 촬영해요. 필수 해시태그 #쿠우쿠우 #포켓몬 과 공식 계정 인물 태그를 넣어 SNS 피드에 업로드하면 참여 완료예요. 스토리는 인정되지 않고 해시태그·공식 계정 태그가 누락되면 인정되지 않을 수 있어요. 비공개 계정, 이벤트 참여 목적 계정, 중복 계정은 당첨 대상에서 제외돼요. 여러 게시물로 중복 참여할 수 있으나 중복 당첨은 불가해요. 회차별 참여 기간은 2차 11월 18일~12월 17일, 3차 12월 18일~12월 31일이며 회차마다 10명을 추첨해요.",
+      "referenceUrl": "https://www.qooqoo.co.kr/bbs/board.php?bo_table=promotion&wr_id=148",
+      "entryUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "category": "event",
+      "source": "company",
+      "image": {
+        "wide": "images/qooqoo-find-pokemon-sns-2026-wide.webp",
+        "square": "images/qooqoo-find-pokemon-sns-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
+    },
+    {
+      "id": "gitan-class-name-comment-2026",
+      "title": "기탄사고력교실 나만의 기탄 교실 이름 댓글 이벤트",
+      "organizer": "기탄사고력교실",
+      "startDate": "2026-10-29",
+      "deadline": "2027-01-18",
+      "deadlineTime": null,
+      "announcementDate": "2027-01-27",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "announcementMethod": "2027년 1월 27일 발표 예정이며 발표 방법은 공고 본문에 안내되지 않았어요.",
+      "prize": "편의점 상품권 5천원 · 이름 댓글 이벤트 추첨 202명",
+      "rules": "사진 인증과 별개인 이름 댓글 이벤트 안내예요. 기탄사고력교실의 사고력 대신 넣을 재미있는 단어를 생각해 공식 공고의 이벤트 신청폼 또는 공식 인스타그램 행사 글 댓글에 남겨요. 참여 전에 공식 인스타그램 팔로우와 공식 블로그 서로 이웃 추가를 모두 완료하고 계정을 공개로 유지해야 해요. 중복·반복 참여할 수 있지만 같은 단어를 반복하면 한 번만 인정하고 이벤트별 당첨은 1인 1회예요. 이름 댓글 이벤트에서는 202명을 무작위 추첨해요.",
+      "referenceUrl": "https://gtclass.co.kr/cs-event/?bmode=view&idx=175319805",
+      "entryUrl": "https://docs.google.com/forms/d/e/1FAIpQLSc6Wu7GEhXxIynumcegGbxzHaKxfJ2y_534sg23U8CKlojMcg/viewform",
+      "category": "event",
+      "source": "company",
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "image": {
+        "wide": "images/gitan-class-name-comment-2026-wide.webp",
+        "square": "images/gitan-class-name-comment-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
     },
     {
       "id": "blackmango-december-free-draw-2026",
@@ -3725,6 +5478,47 @@
         "square": "images/slei-brand-survey-2026-square.webp"
       },
       "entryUrl": "https://forms.gle/CMsc5N5bDYujhcnP6"
+    },
+    {
+      "id": "daesang-dtogether-comment-2026",
+      "title": "대상 발효팀 거꾸로 면접 EP.5 시청 소감·응원 댓글 이벤트",
+      "organizer": "대상그룹",
+      "startDate": "2026-11-24",
+      "deadline": "2026-12-01",
+      "deadlineTime": null,
+      "announcementDate": "2026-12-03",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "announcementMethod": "2026년 12월 3일 발표 예정이며, 발표 방법은 공고에 안내되지 않았어요.",
+      "prize": "배달의민족 1만원권 · 추첨 10명",
+      "rules": "공식 유튜브의 거꾸로 면접 EP.5 영상을 시청하고 대상 발효팀에 대해 새롭게 알게 된 점과 응원 메시지를 함께 댓글로 남겨요. 참여자 중 10명을 추첨해요.",
+      "referenceUrl": "https://www.youtube.com/watch?v=3wd4olF74ws",
+      "entryUrl": null,
+      "category": "event",
+      "source": "sns",
+      "sns": {
+        "platform": "youtube",
+        "accountName": "대상그룹 DAESANG 디튜브",
+        "accountUrl": "https://www.youtube.com/channel/UCfv1dkNKCFUtZouvp3DhS3g",
+        "evidenceKind": "official-site",
+        "evidenceUrl": "https://www.daesang.com/kr/",
+        "methods": [
+          "watch",
+          "comment"
+        ],
+        "commentTopic": "대상 발효팀에 대해 새롭게 알게 된 점과 응원 메시지",
+        "winnerCount": 10
+      },
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "image": {
+        "wide": "images/daesang-dtogether-comment-2026-wide.webp",
+        "square": "images/daesang-dtogether-comment-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
     },
     {
       "id": "debc-ceo-season3-ep4-comment-2026",
@@ -3809,6 +5603,48 @@
       }
     },
     {
+      "id": "emart24-winter-hoppang-comment-2026",
+      "title": "이마트24 호빵 꿀조합 댓글 이벤트",
+      "organizer": "이마트24",
+      "prize": "이마트24 모바일상품권 3,000원권 · 5명",
+      "startDate": "2026-11-25",
+      "deadline": "2026-12-01",
+      "deadlineTime": null,
+      "announcementDate": "2026-12-04",
+      "announcementMethod": "12월 4일 발표 예정이며 발표 방법은 공고에 안내되지 않았어요.",
+      "rules": "이마트24 유튜브를 구독하고 해당 영상에 좋아요를 누른 뒤, 화끈호빵과 앙버터소금호빵 중 선택한 레시피와 그 이유를 댓글로 남겨요. 선정 방식은 공고에 안내되지 않았어요.",
+      "firstPublishedOn": "2026-12-01",
+      "referenceUrl": "https://www.youtube.com/watch?v=D2fNbfn_zs4",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "verifiedAt": "2026-12-01",
+      "category": "event",
+      "entryUrl": null,
+      "source": "sns",
+      "sns": {
+        "platform": "youtube",
+        "accountName": "이마트24",
+        "accountUrl": "https://www.youtube.com/channel/UCSQ0lVqv57JVw1lOdJ2vTVA",
+        "evidenceKind": "official-site",
+        "evidenceUrl": "https://emart24.co.kr/",
+        "methods": [
+          "subscribe",
+          "like",
+          "comment"
+        ],
+        "commentTopic": "화끈호빵과 앙버터소금호빵 중 선택한 레시피와 그 이유",
+        "winnerCount": 5
+      },
+      "image": {
+        "wide": "images/emart24-winter-hoppang-comment-2026-wide.webp",
+        "square": "images/emart24-winter-hoppang-comment-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
+    },
+    {
       "id": "hira-youtube-survey-2026-second-half",
       "title": "HIRA 2026년 하반기 유튜브 채널 만족도 조사 이벤트",
       "organizer": "건강보험심사평가원",
@@ -3844,6 +5680,89 @@
         ],
         "commentTopic": null,
         "winnerCount": 100
+      }
+    },
+    {
+      "id": "lguplus-team-simply-ep3-comment-2026",
+      "title": "AI·상담사 협업 U+ 고객센터 기대점 댓글 이벤트",
+      "organizer": "LG유플러스",
+      "prize": "아이오랩 케어미스트 복합식 가습기 1명, 도미노피자 베스트 콰트로 L+콜라 1.25L 5명, 투썸플레이스 떠먹는 스트로베리 초콜릿 생크림+아메리카노 R 10명",
+      "startDate": "2026-11-24",
+      "deadline": "2026-12-01",
+      "deadlineTime": null,
+      "announcementDate": "2026-12-08",
+      "announcementMethod": "12월 8일 당첨자를 발표할 예정이에요. 발표 채널은 안내되지 않았으며 일정은 바뀔 수 있어요.",
+      "rules": "AI와 상담사가 함께하는 U+ 고객센터에 기대되는 점을 공식 유튜브 영상 댓글로 남겨요. 선정 방식은 공고에 적혀 있지 않아요. 경품은 재고 상황에 따라 같은 금액대의 상품으로 바뀔 수 있어요.",
+      "referenceUrl": "https://www.youtube.com/watch?v=PuJPQSGx2Sc",
+      "entryUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "category": "event",
+      "source": "sns",
+      "sns": {
+        "platform": "youtube",
+        "accountName": "LG유플러스 (LG Uplus)",
+        "accountUrl": "https://www.youtube.com/channel/UCp3BSINVC7Ggj4kChEUiy7Q",
+        "evidenceKind": "official-site",
+        "evidenceUrl": "https://news.lguplus.com/",
+        "methods": [
+          "comment"
+        ],
+        "commentTopic": "AI와 상담사가 함께하는 U+ 고객센터에 기대되는 점",
+        "winnerCount": 16
+      },
+      "image": {
+        "wide": "images/lguplus-team-simply-ep3-comment-2026-wide.webp",
+        "square": "images/lguplus-team-simply-ep3-comment-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
+    },
+    {
+      "id": "olivialauren-alldaylookbook-100-comment-2026",
+      "title": "올리비아로렌 올데이룩북 100회 기념 댓글 이벤트",
+      "organizer": "올리비아로렌",
+      "startDate": "2026-11-25",
+      "deadline": "2026-12-01",
+      "deadlineTime": null,
+      "announcementDate": "2026-12-07",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "announcementMethod": "12월 7일 올리비아로렌 유튜브 커뮤니티와 해당 영상의 고정 댓글에서 당첨자를 발표해요.",
+      "prize": "공식몰 10% 추가 할인 쿠폰 10명, 온라인익스클루시브 TOP 제품 3명, 올리브영 1만원 상품권 3명, 메가커피 아메리카노 기프티콘 10명 · 총 26명 추첨",
+      "rules": "올리비아로렌 유튜브를 무료 구독하고 영상에 좋아요를 누른 뒤, 올데이룩북 100회 축하 메시지와 영상 속 가장 입고 싶은 퍼 아이템 및 이유를 댓글로 남겨요. 총 26명을 추첨해요. 경품 중 10명에게 주는 공식몰 할인 쿠폰은 상품을 살 때 사용하는 쿠폰이에요.",
+      "referenceUrl": "https://www.youtube.com/watch?v=iexXWmvUd_E",
+      "entryUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "category": "event",
+      "source": "sns",
+      "sns": {
+        "platform": "youtube",
+        "accountName": "올리비아로렌 Olivia Lauren",
+        "accountUrl": "https://www.youtube.com/@OliviaLauren",
+        "evidenceKind": "official-site",
+        "evidenceUrl": "https://ovlr.kr/",
+        "methods": [
+          "subscribe",
+          "watch",
+          "like",
+          "comment"
+        ],
+        "commentTopic": "올데이룩북 100회 축하 메시지와 영상 속 가장 입고 싶은 퍼 아이템 및 그 이유",
+        "winnerCount": 26
+      },
+      "image": {
+        "wide": "images/olivialauren-alldaylookbook-100-comment-2026-wide.webp",
+        "square": "images/olivialauren-alldaylookbook-100-comment-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
       }
     },
     {
@@ -3885,6 +5804,90 @@
         ],
         "commentTopic": "기관털기 한국동서발전편 감상평",
         "winnerCount": 15
+      }
+    },
+    {
+      "id": "coway-terrasol-p-comment-2026",
+      "title": "테라솔 P 영상 감상 댓글 이벤트",
+      "organizer": "코웨이",
+      "prize": "투썸플레이스 아메리카노 R · 추첨 10명",
+      "startDate": "2026-11-24",
+      "deadline": "2026-12-02",
+      "deadlineTime": null,
+      "announcementDate": "2026-12-09",
+      "announcementMethod": "12월 9일 당첨자를 발표할 예정이에요. 발표 채널은 안내되지 않았으며 일정은 바뀔 수 있어요.",
+      "rules": "코웨이 유튜브 채널을 구독하고 해당 영상에 좋아요를 눌러요. 영상을 감상한 뒤 테라솔 P를 가장 사용하고 싶은 부위와 이유를 댓글로 남기고 영상 설명의 구글폼까지 제출해야 참여가 완료돼요. 조건에 맞게 참여한 사람 중 10명을 추첨하며 중복 당첨은 인정하지 않고 1인 1번만 당첨될 수 있어요. 경품과 일정은 주최 사정에 따라 바뀔 수 있어요.",
+      "referenceUrl": "https://www.youtube.com/watch?v=NlblVpvK8Z8",
+      "entryUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "category": "event",
+      "source": "sns",
+      "sns": {
+        "platform": "youtube",
+        "accountName": "COWAY",
+        "accountUrl": "https://www.youtube.com/channel/UC6fKqYWsBvP6yxmTrhjOB_Q",
+        "evidenceKind": "platform-verification",
+        "evidenceUrl": "https://mrsunday5912-blip.github.io/eungmo-feed/images/coway-terrasol-p-comment-2026-verification.webp",
+        "methods": [
+          "subscribe",
+          "watch",
+          "like",
+          "comment"
+        ],
+        "commentTopic": "테라솔 P를 가장 사용하고 싶은 부위와 이유",
+        "winnerCount": 10
+      },
+      "image": {
+        "wide": "images/coway-terrasol-p-comment-2026-wide.webp",
+        "square": "images/coway-terrasol-p-comment-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
+    },
+    {
+      "id": "dongwon-dormitory-comment-2026",
+      "title": "동원TV 세필답사 EP.21 기숙사 에피소드 댓글 이벤트",
+      "organizer": "동원그룹",
+      "startDate": null,
+      "deadline": "2026-12-02",
+      "deadlineTime": null,
+      "announcementDate": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "announcementMethod": "12월 4일 이후 발표 예정이에요. 정확한 발표일과 발표 방법은 공고에 안내되지 않았어요.",
+      "prize": "커피 기프티콘 10명 · 치킨 기프티콘 1명 추첨",
+      "rules": "동원TV 세필답사 EP.21 부경대 행복기숙사 편을 시청하고 나만의 기숙사 시절 재미있는 에피소드를 영상 댓글로 남겨요. 댓글 작성 후 영상 설명의 이벤트 참여 구글폼도 작성해야 해요. 참여자 중 커피 기프티콘 10명과 치킨 기프티콘 1명을 추첨해요.",
+      "referenceUrl": "https://www.youtube.com/watch?v=B0wOoh7_r5k",
+      "entryUrl": null,
+      "category": "event",
+      "source": "sns",
+      "sns": {
+        "platform": "youtube",
+        "accountName": "동원TV",
+        "accountUrl": "https://www.youtube.com/channel/UCC3eqZIo6lqZQQAN9MO0LQA",
+        "evidenceKind": "official-site",
+        "evidenceUrl": "https://www.dongwon.com/kr",
+        "methods": [
+          "watch",
+          "comment"
+        ],
+        "commentTopic": "나의 기숙사 시절 재미있는 에피소드",
+        "winnerCount": 11
+      },
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "image": {
+        "wide": "images/dongwon-dormitory-comment-2026-wide.webp",
+        "square": "images/dongwon-dormitory-comment-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
       }
     },
     {
@@ -4041,6 +6044,47 @@
         ],
         "commentTopic": "조선왕릉축전에서 참여하고 싶은 프로그램이나 기대되는 점",
         "winnerCount": 110
+      }
+    },
+    {
+      "id": "kma-weatheron-winter-subscribe-quiz-2026",
+      "title": "기상청 옙TV 기상이와 겨울나기 대작전 구독자 퀴즈",
+      "organizer": "기상청",
+      "startDate": "2026-11-18",
+      "deadline": "2026-12-02",
+      "deadlineTime": null,
+      "announcementDate": "2026-12-04",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "announcementMethod": "2026년 12월 4일 당첨자를 발표하며 경품은 12월 7일 일괄 발송할 예정이에요. 발표 방법은 게시물에 안내되지 않았어요.",
+      "prize": "배달 상품권 1만원 · 추첨 50명",
+      "rules": "기상청 예보유튜브 옙TV 채널을 구독하고 구독 인증 화면을 캡처해요. 기상이와 겨울나기 대작전 영상을 시청한 뒤 공식 게시물의 구글폼에 구독 인증 화면과 영상 속 퀴즈 정답을 제출해요. 참여자 중 50명을 추첨해요.",
+      "referenceUrl": "https://www.youtube.com/post/UgkxuzinxcRQ8xrsNTiqQow6locuhS0KyA9B",
+      "entryUrl": null,
+      "category": "event",
+      "source": "sns",
+      "sns": {
+        "platform": "youtube",
+        "accountName": "옙TV(기상청 예보TV)",
+        "accountUrl": "https://www.youtube.com/@weatheron1",
+        "evidenceKind": "official-site",
+        "evidenceUrl": "https://www.weather.go.kr/w/repositary/xml/wrn/pdf/fax_wcmt_202611201030_108_98.pdf",
+        "methods": [
+          "subscribe",
+          "watch"
+        ],
+        "commentTopic": null,
+        "winnerCount": 50
+      },
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "image": {
+        "wide": "images/kma-weatheron-winter-subscribe-quiz-2026-wide.webp",
+        "square": "images/kma-weatheron-winter-subscribe-quiz-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
       }
     },
     {
@@ -4408,6 +6452,132 @@
       }
     },
     {
+      "id": "geochang-introduction-comment-2026",
+      "title": "친구에게 소개하고 싶은 거창의 매력 댓글 이벤트",
+      "organizer": "거창군",
+      "startDate": "2026-11-18",
+      "deadline": "2026-12-03",
+      "deadlineTime": null,
+      "announcementDate": "2026-12-05",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "announcementMethod": "2026년 12월 5일 거창군 유튜브 커뮤니티 탭에서 당첨자를 발표해요.",
+      "prize": "네이버페이 포인트 1만원권 · 추첨 50명",
+      "rules": "거창군 유튜브 채널을 구독하고 안내 영상에 좋아요를 누른 뒤 친구나 친지에게 거창군을 소개하는 댓글을 남겨요. 명소·맛집·거창군의 매력 등을 자유롭게 소개할 수 있어요. 총 50명을 추첨하며 정성과 매력을 담은 소개 댓글은 당첨 확률이 높아질 수 있어요. 당첨 후 안내된 기간 내 회신하지 않으면 당첨이 취소될 수 있어요.",
+      "referenceUrl": "https://www.youtube.com/post/Ugkxcrt6vBUfBiSLIKsERW4TrEFYStdpRykZ",
+      "entryUrl": null,
+      "category": "event",
+      "source": "sns",
+      "sns": {
+        "platform": "youtube",
+        "accountName": "거창군",
+        "accountUrl": "https://www.youtube.com/channel/UCcfq4k8VqaP25RkVVoAo4FQ",
+        "evidenceKind": "official-site",
+        "evidenceUrl": "https://www.geochang.go.kr/main.web",
+        "methods": [
+          "subscribe",
+          "like",
+          "comment"
+        ],
+        "commentTopic": "친구나 친지에게 소개하고 싶은 거창군의 명소·맛집·매력",
+        "winnerCount": 50
+      },
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "image": {
+        "wide": "images/geochang-introduction-comment-2026-wide.webp",
+        "square": "images/geochang-introduction-comment-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
+    },
+    {
+      "id": "haccp-sungsinbnf-watch-comment-event-2026",
+      "title": "한국식품안전관리인증원 성신비엔에프 영상 응원 댓글 이벤트",
+      "organizer": "한국식품안전관리인증원",
+      "startDate": "2026-11-19",
+      "deadline": "2026-12-03",
+      "deadlineTime": null,
+      "announcementDate": "2026-12-07",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "announcementMethod": "12월 7일 당첨자를 발표해요. 발표 방법은 공고에 안내되지 않았어요.",
+      "prize": "메가MGC커피 아메리카노 · 추첨 100명",
+      "rules": "한국식품안전관리인증원 유튜브의 똑똑! 방문해썹 성신비엔에프 편을 시청하고 좋아요를 누른 뒤 영상에 응원 댓글을 남겨요. 참여 화면을 캡처해 공식 게시물의 네이버폼으로 인증해요. 참여자 중 100명을 추첨해요. 채널 구독은 당첨 확률을 높이는 방법으로 안내되어 있어요.",
+      "referenceUrl": "https://www.youtube.com/post/UgkxT5rk1nv7rFVLsFSMTQlk0ewBkePfhQo2",
+      "entryUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "category": "event",
+      "source": "sns",
+      "sns": {
+        "platform": "youtube",
+        "accountName": "한국식품안전관리인증원",
+        "accountUrl": "https://www.youtube.com/@koreahaccp",
+        "evidenceKind": "official-site",
+        "evidenceUrl": "https://www.mfds.go.kr/brd/m_765/view.do?page=1&seq=45807",
+        "methods": [
+          "watch",
+          "like",
+          "comment"
+        ],
+        "commentTopic": "똑똑! 방문해썹 성신비엔에프 편 영상을 보고 남기는 응원 댓글",
+        "winnerCount": 100
+      },
+      "image": {
+        "wide": "images/haccp-sungsinbnf-watch-comment-event-2026-wide.webp",
+        "square": "images/haccp-sungsinbnf-watch-comment-event-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
+    },
+    {
+      "id": "hanwha-researcher-comment-2026",
+      "title": "한화솔루션 연구원에게 필요한 능력 댓글 이벤트",
+      "organizer": "한화솔루션 케미칼 부문",
+      "startDate": "2026-11-19",
+      "deadline": "2026-12-03",
+      "deadlineTime": null,
+      "announcementDate": "2026-12-08",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "announcementMethod": "2026년 12월 8일 발표 예정이며, 발표 방법은 공고에 안내되지 않았어요.",
+      "prize": "아이스 아메리카노 · 구독자 중 추첨 10명",
+      "rules": "한화솔루션 케미칼 부문 유튜브 채널을 구독하고 기술마스터 : Geni/US 영상을 시청한 뒤, 연구원에게 가장 필요한 능력에 관한 생각을 영상 댓글로 남겨요. 구독자 중 총 10명을 추첨해요.",
+      "referenceUrl": "https://www.youtube.com/watch?v=kykHvlGtY98",
+      "entryUrl": null,
+      "category": "event",
+      "source": "sns",
+      "sns": {
+        "platform": "youtube",
+        "accountName": "한화솔루션 케미칼 부문",
+        "accountUrl": "https://www.youtube.com/channel/UCsUMN5MYZr2YgD7APm8UIiw",
+        "evidenceKind": "official-site",
+        "evidenceUrl": "https://hcc.hanwha.co.kr/ko/",
+        "methods": [
+          "subscribe",
+          "watch",
+          "comment"
+        ],
+        "commentTopic": "연구원에게 가장 필요한 능력에 관한 생각",
+        "winnerCount": 10
+      },
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "image": {
+        "wide": "images/hanwha-researcher-comment-2026-wide.webp",
+        "square": "images/hanwha-researcher-comment-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
+    },
+    {
       "id": "jeonbuk-subscribe-comment-2026",
       "title": "전북특별자치도 구독·댓글 이벤트",
       "organizer": "전북특별자치도",
@@ -4650,6 +6820,87 @@
       }
     },
     {
+      "id": "skt-soomgo-benefit-comment-2026",
+      "title": "SK텔레콤 숨고 SKT관 밸런스게임 댓글 이벤트",
+      "organizer": "SK텔레콤",
+      "prize": "네이버페이 포인트 1만원권 · 추첨 45명",
+      "startDate": "2026-11-27",
+      "deadline": "2026-12-03",
+      "deadlineTime": null,
+      "announcementDate": "2026-12-10",
+      "announcementMethod": "12월 10일 SK텔레콤 유튜브 커뮤니티 탭에서 발표해요.",
+      "rules": "SK텔레콤 유튜브 채널을 구독하고 영상 좋아요를 눌러요. 영상을 시청한 뒤 공통지원금과 선택약정 중 받고 싶은 할인 혜택과 그 이유를 해당 영상 댓글로 남겨요. 영상 속 유행어를 활용하면 당첨 확률이 높아질 수 있어요.",
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "referenceUrl": "https://www.youtube.com/watch?v=yIV7W-W1EBk",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "entryUrl": null,
+      "category": "event",
+      "source": "sns",
+      "image": {
+        "wide": "images/skt-soomgo-benefit-comment-2026-wide.webp",
+        "square": "images/skt-soomgo-benefit-comment-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지"
+      },
+      "sns": {
+        "platform": "youtube",
+        "accountName": "SK telecom",
+        "accountUrl": "https://www.youtube.com/@SKtelecom",
+        "evidenceKind": "platform-verification",
+        "evidenceUrl": "https://mrsunday5912-blip.github.io/eungmo-feed/images/skt-soomgo-benefit-comment-2026-verification.webp",
+        "methods": [
+          "subscribe",
+          "like",
+          "watch",
+          "comment"
+        ],
+        "commentTopic": "공통지원금과 선택약정 중 원하는 할인 혜택과 그 이유",
+        "winnerCount": 45
+      }
+    },
+    {
+      "startDate": "2026-11-23",
+      "deadlineTime": null,
+      "announcementDate": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "announcementMethod": "설문에 입력한 연락처로 경품을 발송하며 발표 일자는 안내되지 않았어요.",
+      "entryUrl": null,
+      "category": "event",
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "id": "baemin-video-comment-2026",
+      "title": "배민 파트너 대상 배민쪽집게 EP.2 시청 설문 이벤트",
+      "organizer": "배민외식업광장",
+      "deadline": "2026-12-04",
+      "prize": "커피 상품권 · 추첨 100명",
+      "rules": "배민 파트너만 참여할 수 있고 일반 구독자는 참여할 수 없어요. 배민쪽집게 EP.2 영상을 시청한 뒤 영상 설명의 설문조사에 응답해요. 설문 참여자 100명을 추첨해 입력한 연락처로 커피 쿠폰을 발송해요.",
+      "referenceUrl": "https://www.youtube.com/watch?v=gPq1K4Tu-9k",
+      "source": "sns",
+      "sns": {
+        "platform": "youtube",
+        "accountName": "배민외식업광장",
+        "accountUrl": "https://www.youtube.com/channel/UCixQ1UCmPoS2IEyJ4GeHjRA",
+        "evidenceKind": "platform-verification",
+        "evidenceUrl": "https://mrsunday5912-blip.github.io/eungmo-feed/images/baemin-video-comment-2026-verification.webp",
+        "methods": [
+          "watch"
+        ],
+        "commentTopic": null,
+        "winnerCount": 100
+      },
+      "image": {
+        "wide": "images/baemin-video-comment-2026-wide.webp",
+        "square": "images/baemin-video-comment-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
+    },
+    {
       "title": "신협 초겨울 유튜브 구독·시청 소감 이벤트",
       "organizer": "신협중앙회",
       "prize": "치킨세트 모바일 교환권 · 추첨 15명",
@@ -4687,6 +6938,91 @@
         "square": "images/cu-eobuba-winter-comment-2026-square.webp",
         "kind": "ai",
         "credit": "AI 이미지"
+      }
+    },
+    {
+      "id": "gwacheon-science-art-ep3-comment-2026",
+      "title": "명화 속 과학 EP.03 시청소감 댓글 이벤트",
+      "organizer": "국립과천과학관",
+      "prize": "따뜻한 아메리카노 기프티콘 · 추첨 10명",
+      "startDate": "2026-11-20",
+      "deadline": "2026-12-04",
+      "deadlineTime": null,
+      "announcementDate": "2026-12-11",
+      "announcementMethod": "12월 11일 국립과천과학관 유튜브 게시물 탭에서 당첨자를 발표해요.",
+      "rules": "심심할 땐 과학 시즌8 명화 속 과학 EP.03 영상을 보고 가장 인상 깊었던 장면이나 소감을 해당 영상 댓글로 남겨요. 이 영상의 댓글로만 참여할 수 있으며 유튜브 구독 정보가 공개 상태여야 당첨을 인정해요. 참여자 중 10명을 추첨해요.",
+      "referenceUrl": "https://www.youtube.com/watch?v=rNTCljdeR74",
+      "entryUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "category": "event",
+      "source": "sns",
+      "sns": {
+        "platform": "youtube",
+        "accountName": "국립과천과학관",
+        "accountUrl": "https://www.youtube.com/channel/UCWnC1rQyetvJ29Qjt2mQpoA",
+        "evidenceKind": "platform-verification",
+        "evidenceUrl": "https://mrsunday5912-blip.github.io/eungmo-feed/images/gwacheon-science-art-ep3-comment-2026-verification.webp",
+        "methods": [
+          "subscribe",
+          "watch",
+          "comment"
+        ],
+        "commentTopic": "명화 속 과학 EP.03 영상의 인상 깊었던 장면이나 시청 소감",
+        "winnerCount": 10
+      },
+      "image": {
+        "wide": "images/gwacheon-science-art-ep3-comment-2026-wide.webp",
+        "square": "images/gwacheon-science-art-ep3-comment-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
+    },
+    {
+      "id": "kdb-issue-touch15-smr-quiz-2026",
+      "title": "한국산업은행 KDB이슈터치 15편 퀴즈 이벤트",
+      "organizer": "한국산업은행",
+      "startDate": "2026-11-30",
+      "deadline": "2026-12-04",
+      "deadlineTime": null,
+      "announcementDate": "2026-12-09",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "announcementMethod": "12월 9일 한국산업은행 유튜브 커뮤니티에 공지해요.",
+      "prize": "네이버페이 포인트 5천원 · 추첨 20명",
+      "rules": "한국산업은행 유튜브 채널을 구독하고 이벤트 게시물에 좋아요를 눌러요. KDB이슈터치 15편 전기 먹는 AI, SMR을 깨우다 영상을 시청한 뒤 간단한 시청소감을 댓글로 남겨요. 작성한 댓글과 퀴즈 정답을 공식 게시물에 안내된 네이버폼에 제출하면 응모가 완료돼요. 참여자 중 20명을 추첨해요.",
+      "referenceUrl": "https://www.youtube.com/post/Ugkx9acSKtalPYF5J5M3qNV6irg7ZfamvHI7",
+      "entryUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "category": "event",
+      "source": "sns",
+      "sns": {
+        "platform": "youtube",
+        "accountName": "한국산업은행",
+        "accountUrl": "https://www.youtube.com/@kdb3719",
+        "evidenceKind": "official-site",
+        "evidenceUrl": "https://www.kdb.co.kr/CHHMMA00N00.act?kdbLangCd=",
+        "methods": [
+          "subscribe",
+          "like",
+          "watch",
+          "comment"
+        ],
+        "commentTopic": "KDB이슈터치 15편을 본 간단한 시청소감",
+        "winnerCount": 20
+      },
+      "image": {
+        "wide": "images/kdb-issue-touch15-smr-quiz-2026-wide.webp",
+        "square": "images/kdb-issue-touch15-smr-quiz-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
       }
     },
     {
@@ -4811,6 +7147,258 @@
       }
     },
     {
+      "id": "mpva-patriotism-gratitude-comment-2026",
+      "title": "나라사랑의 정신 순국선열 감사 댓글 이벤트",
+      "organizer": "국가보훈부",
+      "startDate": "2026-11-17",
+      "deadline": "2026-12-04",
+      "deadlineTime": null,
+      "announcementDate": "2026-12-11",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "announcementMethod": "2026년 12월 11일 당첨자를 발표해요. 발표 방법은 게시물에 안내되지 않았어요.",
+      "prize": "커피 쿠폰 · 추첨 50명",
+      "rules": "공식 게시물에 연결된 나라사랑의 정신 영상을 시청하고, 순국선열께 존경과 감사의 한마디를 댓글로 남겨요. 참여자 중 추첨으로 50명을 선정해요.",
+      "referenceUrl": "https://www.youtube.com/post/UgkxxHqw5my0r7TwpW--n7lqdLGncEu762rH",
+      "entryUrl": null,
+      "category": "event",
+      "source": "sns",
+      "sns": {
+        "platform": "youtube",
+        "accountName": "국가보훈부",
+        "accountUrl": "https://www.youtube.com/channel/UClvT0GWxHHznabonSbWf7cg",
+        "evidenceKind": "platform-verification",
+        "evidenceUrl": "https://mrsunday5912-blip.github.io/eungmo-feed/images/mpva-patriotism-gratitude-comment-2026-verification.webp",
+        "methods": [
+          "watch",
+          "comment"
+        ],
+        "commentTopic": "나라사랑의 정신 영상을 보고 순국선열께 전하는 존경과 감사의 한마디",
+        "winnerCount": 50
+      },
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "image": {
+        "wide": "images/mpva-patriotism-gratitude-comment-2026-wide.webp",
+        "square": "images/mpva-patriotism-gratitude-comment-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
+    },
+    {
+      "id": "playlife-sincerity-balance-ep9-comment-2026",
+      "title": "그럴수도 EP.09 솔직함 밸런스 댓글 이벤트",
+      "organizer": "플레이라이프",
+      "prize": "배달의민족 1만 원권 · 추첨 10명",
+      "startDate": "2026-11-27",
+      "deadline": "2026-12-04",
+      "deadlineTime": null,
+      "announcementDate": "2026-12-08",
+      "announcementMethod": "12월 8일 해당 영상 고정 댓글로 당첨자를 공지해요.",
+      "rules": "플레이라이프 채널을 구독하고 그럴수도 EP.09 영상에 좋아요를 눌러요. 영상을 시청한 뒤 가장 공감되는 선택지와 이유를 해당 영상 댓글로 남기면 참여자 중 10명을 추첨해요.",
+      "referenceUrl": "https://www.youtube.com/watch?v=GFyJOtF9VeY",
+      "entryUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "category": "event",
+      "source": "sns",
+      "sns": {
+        "platform": "youtube",
+        "accountName": "playlife",
+        "accountUrl": "https://www.youtube.com/channel/UCyjU1VVnwVTnz4O1B2eHMsw",
+        "evidenceKind": "official-site",
+        "evidenceUrl": "https://playlife.kr/",
+        "methods": [
+          "subscribe",
+          "watch",
+          "like",
+          "comment"
+        ],
+        "commentTopic": "가장 공감되는 솔직함 밸런스 게임 선택지와 이유",
+        "winnerCount": 10
+      },
+      "image": {
+        "wide": "images/playlife-sincerity-balance-ep9-comment-2026-wide.webp",
+        "square": "images/playlife-sincerity-balance-ep9-comment-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
+    },
+    {
+      "startDate": "2026-11-20",
+      "deadlineTime": null,
+      "announcementDate": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "announcementMethod": "발표 일자와 방법은 공고에 안내되지 않았어요.",
+      "entryUrl": null,
+      "category": "event",
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "id": "seoultech-autumn-comment-2026",
+      "title": "서울과학기술대학교 가을愛 클립 영상 감상평 이벤트",
+      "organizer": "서울과학기술대학교",
+      "deadline": "2026-12-04",
+      "prize": "투썸플레이스 1만원권 · 댓글 작성자 중 추첨 30명",
+      "rules": "서울과학기술대학교 공식 유튜브 채널을 구독하고 가을愛 문을 열다의 유령서점·정예원·고희안트리오 클립 중 1편 이상을 시청해요. 해당 영상에 좋아요와 감상평 댓글을 남긴 뒤 공고의 구글폼에 댓글 인증 캡처와 참여 정보를 제출해야 응모가 완료돼요. 중복 참여는 불가하고 정보가 잘못되면 당첨이 취소될 수 있어요. 댓글 작성자 중 30명을 추첨해요.",
+      "referenceUrl": "https://www.youtube.com/post/UgkxzsXndBhSf-wWtVPjyPDyNui_vwgejNZp",
+      "source": "sns",
+      "sns": {
+        "platform": "youtube",
+        "accountName": "서울과학기술대학교",
+        "accountUrl": "https://www.youtube.com/@seoultech486",
+        "evidenceKind": "official-site",
+        "evidenceUrl": "https://www.seoultech.ac.kr/",
+        "methods": [
+          "subscribe",
+          "watch",
+          "like",
+          "comment"
+        ],
+        "commentTopic": "가을愛 문을 열다 클립 영상 감상평",
+        "winnerCount": 30
+      },
+      "image": {
+        "wide": "images/seoultech-autumn-comment-2026-wide.webp",
+        "square": "images/seoultech-autumn-comment-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
+    },
+    {
+      "id": "acrc-level-crossword-comment-2026",
+      "title": "LV.3 십자말풀이 정답 댓글 이벤트",
+      "organizer": "국민권익위원회",
+      "prize": "이디야커피 (EX) HOT 초콜릿 교환권 · 추첨 10명",
+      "startDate": "2026-11-30",
+      "deadline": "2026-12-06",
+      "deadlineTime": null,
+      "announcementDate": "2026-12-08",
+      "announcementMethod": "12월 8일 당첨자 발표 게시물에서 확인해요.",
+      "rules": "국민권익위원회 채널을 구독하거나 팔로우하고 이벤트 게시물에 좋아요를 눌러요. 영상의 세로 단어와 힌트를 보고 LV.1·LV.2·LV.3 가로 정답을 각각 완성된 단어로 댓글에 적으면 참여자 중 10명을 추첨해요.",
+      "referenceUrl": "https://www.youtube.com/watch?v=Utw9ym0Orm0",
+      "entryUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "category": "event",
+      "source": "sns",
+      "sns": {
+        "platform": "youtube",
+        "accountName": "국민권익위원회 권익비전",
+        "accountUrl": "https://www.youtube.com/channel/UCUAYkowhhWi7W5EPHpSO_gg",
+        "evidenceKind": "platform-verification",
+        "evidenceUrl": "https://mrsunday5912-blip.github.io/eungmo-feed/images/acrc-level-crossword-comment-2026-verification.webp",
+        "methods": [
+          "subscribe",
+          "follow",
+          "like",
+          "comment"
+        ],
+        "commentTopic": "LV.1·LV.2·LV.3 각 가로 정답의 전체 이름",
+        "winnerCount": 10
+      },
+      "image": {
+        "wide": "images/acrc-level-crossword-comment-2026-wide.webp",
+        "square": "images/acrc-level-crossword-comment-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
+    },
+    {
+      "id": "baemin-order-reception-ep3-subscriber-comment-2026",
+      "title": "배민쪽집게 3편 일반 구독자 댓글 이벤트",
+      "organizer": "배민외식업광장",
+      "startDate": "2026-11-27",
+      "deadline": "2026-12-06",
+      "deadlineTime": null,
+      "announcementDate": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "announcementMethod": "당첨자는 대댓글로 개별 안내해요. 정확한 날짜는 공고에 안내되지 않았어요.",
+      "prize": "커피 상품권 1만원권 · 추첨 10명",
+      "rules": "배민외식업광장 유튜브를 구독하고 배민쪽집게3편 주문접수 영상을 시청한 뒤 시청 소감을 영상 댓글로 남겨요. 일반 구독자 대상 댓글 행사예요. 같은 영상의 배민 파트너 전용 설문 행사는 이 댓글 행사와 별도로 진행해요.",
+      "referenceUrl": "https://www.youtube.com/watch?v=eHgU6smRoQ4",
+      "entryUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "category": "event",
+      "source": "sns",
+      "sns": {
+        "platform": "youtube",
+        "accountName": "배민외식업광장",
+        "accountUrl": "https://www.youtube.com/@baeminsquare",
+        "evidenceKind": "platform-verification",
+        "evidenceUrl": "https://mrsunday5912-blip.github.io/eungmo-feed/images/baemin-order-reception-ep3-subscriber-comment-2026-verification.webp",
+        "methods": [
+          "subscribe",
+          "comment"
+        ],
+        "commentTopic": "배민쪽집게3편 주문접수 영상 시청 소감",
+        "winnerCount": 10
+      },
+      "image": {
+        "wide": "images/baemin-order-reception-ep3-subscriber-comment-2026-wide.webp",
+        "square": "images/baemin-order-reception-ep3-subscriber-comment-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
+    },
+    {
+      "startDate": "2026-11-09",
+      "deadlineTime": null,
+      "announcementDate": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "announcementMethod": "경품은 2026년 12월 8일 이후 발송하며 당첨자 발표 일자와 선정 방식은 공고에 안내되지 않았어요.",
+      "entryUrl": null,
+      "category": "event",
+      "source": "sns",
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "id": "expo-preregister-2026",
+      "title": "지방시대 엑스포 사전등록 인증 이벤트",
+      "organizer": "지방시대위원회",
+      "deadline": "2026-12-06",
+      "prize": "네이버페이 3천원 · 50명",
+      "rules": "지방시대위원회 인스타그램 또는 지방시대TV 유튜브 중 하나를 팔로우·구독해요. 2026 대한민국 지방시대 엑스포 홈페이지에서 사전등록한 뒤 완료 화면을 캡처하고, 공식 공고의 이벤트 네이버폼에 인증 화면을 제출해요. 선정 방식은 공고에 안내되지 않았어요.",
+      "referenceUrl": "https://www.youtube.com/post/Ugkxd_zg7B59Nhpyt4d-R2WvoPSkua1l0CWj",
+      "sns": {
+        "platform": "youtube",
+        "accountName": "지방시대TV",
+        "accountUrl": "https://www.youtube.com/channel/UCdgLeMqCZ78ox1XDPNOVSEw",
+        "evidenceKind": "official-site",
+        "evidenceUrl": "https://www.balance.go.kr/base/main/view",
+        "methods": [
+          "follow",
+          "subscribe"
+        ],
+        "commentTopic": null,
+        "winnerCount": 50
+      },
+      "image": {
+        "wide": "images/expo-preregister-2026-wide.webp",
+        "square": "images/expo-preregister-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
+    },
+    {
       "id": "fipa-two-quiz-kakao-2026",
       "title": "알쏭달쏭 FiPA 퀴즈 이벤트",
       "organizer": "한국어촌어항공단",
@@ -4929,6 +7517,86 @@
       }
     },
     {
+      "id": "innogov-youtube-10000-subscriber-challenge-2026",
+      "title": "정부혁신 유튜브 1만 명 도전 구독 이벤트",
+      "organizer": "행정안전부 정부혁신",
+      "startDate": "2026-11-12",
+      "deadline": "2026-12-06",
+      "deadlineTime": "23:59",
+      "announcementDate": "2026-12-15",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "announcementMethod": "12월 15일 당첨자를 발표해요. 발표 방법은 공고에 안내되지 않았어요.",
+      "prize": "종료 시 구독자 달성 단계별 경품 · 9,300명 비타500 10명부터 1만 명 달성 시 최대 80명",
+      "rules": "정부혁신 유튜브 채널을 구독한 화면을 캡처해 공식 영상 설명에 안내된 네이버폼으로 제출해요. 구독자 9,300명 달성 시 비타500 10명, 9,400명 컴포즈커피 아이스 아메리카노 10명 추가, 9,500명 배스킨라빈스 싱글레귤러 10명 추가, 9,600명 스타벅스 5천원권 10명 추가, 9,700명 네이버페이 1만원권 10명 추가, 9,800명 배달의민족 2만원권 10명 추가, 9,900명 굽네치킨·시카고피자·콜라 세트 10명 추가, 1만 명 올리브영 5만원권 10명 추가예요. 행사 기간에 달성한 단계의 경품을 종료 후 추첨하고 첫 단계에 미달하면 경품을 지급하지 않아요. 한 번 응모하면 달성한 모든 단계의 추첨 대상에 포함돼요. 1인 1회 응모하며 중복 당첨은 제외해요.",
+      "referenceUrl": "https://www.youtube.com/watch?v=vuYGm7xTlIs",
+      "entryUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "category": "event",
+      "source": "sns",
+      "sns": {
+        "platform": "youtube",
+        "accountName": "정부혁신",
+        "accountUrl": "https://www.youtube.com/@innogov",
+        "evidenceKind": "official-site",
+        "evidenceUrl": "https://modu.go.kr/front/main/inno_index.do",
+        "methods": [
+          "subscribe"
+        ],
+        "commentTopic": null,
+        "winnerCount": null
+      },
+      "image": {
+        "wide": "images/innogov-youtube-10000-subscriber-challenge-2026-wide.webp",
+        "square": "images/innogov-youtube-10000-subscriber-challenge-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
+    },
+    {
+      "id": "k-seowon-november-subscribe-quiz-2026",
+      "title": "한국의 서원 11월 유튜브 구독·퀴즈 이벤트",
+      "organizer": "세계유산 한국의 서원 통합관리센터",
+      "startDate": "2026-11-26",
+      "deadline": "2026-12-06",
+      "deadlineTime": null,
+      "announcementDate": "2026-12-11",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "announcementMethod": "12월11일 당첨자에게 개별 연락해요.",
+      "prize": "네이버페이 포인트 2천원 모바일쿠폰 · 정답자 중 추첨 200명",
+      "rules": "세계유산 한국의 서원 통합관리센터 유튜브 채널을 구독하고 퀴즈를 푼 뒤, 공식 게시글의 구글폼으로 구독 인증 화면과 정답을 제출해요. 중복 참여는 불가하며 비공개 계정·부정 참여·중복 계정은 선정이 제한될 수 있어요. 당첨자에게 경품 발송용 개인정보 수집·활용 동의를 요청할 수 있어요.",
+      "referenceUrl": "https://www.youtube.com/post/Ugkx8G4-FodbDx6-3TKMMwJNNakyrBuRzqus",
+      "entryUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "category": "event",
+      "source": "sns",
+      "sns": {
+        "platform": "youtube",
+        "accountName": "세계유산 한국의 서원 통합관리센터",
+        "accountUrl": "https://www.youtube.com/channel/UCfSDCwbDKIVpXQ3vUIz1P7w",
+        "evidenceKind": "official-site",
+        "evidenceUrl": "https://k-seowon.or.kr/?act=main",
+        "methods": [
+          "subscribe"
+        ],
+        "commentTopic": null,
+        "winnerCount": 200
+      },
+      "image": {
+        "wide": "images/k-seowon-november-subscribe-quiz-2026-wide.webp",
+        "square": "images/k-seowon-november-subscribe-quiz-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
+    },
+    {
       "id": "kdca-golden-time-quiz-2026",
       "title": "내맘내런 골든타임 퀴즈 이벤트",
       "organizer": "질병관리청",
@@ -4965,6 +7633,47 @@
         ],
         "commentTopic": "캠페인 이름 퀴즈 정답과 심폐소생술 실천 다짐",
         "winnerCount": 60
+      }
+    },
+    {
+      "deadlineTime": null,
+      "entryUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "id": "knoc-social-media-survey-h2-2026",
+      "title": "2026 하반기 소셜미디어 만족도 조사",
+      "organizer": "한국석유공사",
+      "prize": "GS25 모바일 5천 원권 · 추첨 150명",
+      "startDate": "2026-11-24",
+      "deadline": "2026-12-06",
+      "announcementDate": "2026-12-11",
+      "announcementMethod": "12월 11일 당첨자를 발표하며 경품은 12월 15일 발송할 예정이에요. 발표 채널은 공고에 안내되지 않았어요.",
+      "rules": "한국석유공사 유튜브·블로그·인스타그램 중 1개 이상을 구독·이웃추가·팔로우한 뒤 공고에 연결된 네이버 설문을 작성해요. 참여자 중 150명을 추첨해요.",
+      "referenceUrl": "https://www.youtube.com/post/Ugkx1_G4mTytV5D7b00WVciEC897eeHj3OYP",
+      "category": "event",
+      "source": "sns",
+      "sns": {
+        "platform": "youtube",
+        "accountName": "한국석유공사 Korea National Oil Corporation",
+        "accountUrl": "https://www.youtube.com/channel/UCzte3fAK5m-9KswRH3SPNuA",
+        "evidenceKind": "official-site",
+        "evidenceUrl": "https://www.knoc.co.kr/",
+        "methods": [
+          "subscribe",
+          "follow"
+        ],
+        "commentTopic": null,
+        "winnerCount": 150
+      },
+      "image": {
+        "wide": "images/knoc-social-media-survey-h2-2026-wide.webp",
+        "square": "images/knoc-social-media-survey-h2-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
       }
     },
     {
@@ -5006,6 +7715,48 @@
         ],
         "commentTopic": "11월 오디오북의 시 세 편 중 마음에 드는 시 한 편의 번호와 그 이유",
         "winnerCount": 20
+      }
+    },
+    {
+      "id": "mfds-haccp-mini-forest-comment-2026",
+      "title": "HACCP X 미니포레스트 영상 감상평 이벤트",
+      "organizer": "식품의약품안전처",
+      "prize": "투썸플레이스 디저트 세트 기프티콘 · 총 50명",
+      "startDate": "2026-11-24",
+      "deadline": "2026-12-06",
+      "deadlineTime": null,
+      "announcementDate": "2026-12-09",
+      "announcementMethod": "12월 9일 당첨자를 발표할 예정이에요. 발표 채널은 공고에 안내되지 않았어요.",
+      "rules": "공고에 연결된 식약처 X 미니포레스트 HACCP 미니어처 분식 세트 영상을 시청하고 해당 영상에 좋아요와 감상평 댓글을 남겨요. 영상·좋아요·작성 댓글이 한 번에 보이도록 캡처한 뒤 공고의 구글폼으로 인증 화면과 경품 발송 정보를 제출해야 참여로 인정해요. 중복 참여와 중복 경품 지급은 불가해요. 경품 교환·환불·유효기간 연장은 불가하며, 잘못 입력한 발송 정보로 오배송되면 재발송하지 않아요. 선정 방식은 안내되지 않았어요.",
+      "referenceUrl": "https://www.youtube.com/post/Ugkx-i1nKdiMv2IL-9qTaJS5TVsEf-0Peggp",
+      "entryUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "category": "event",
+      "source": "sns",
+      "sns": {
+        "platform": "youtube",
+        "accountName": "식품의약품안전처",
+        "accountUrl": "https://www.youtube.com/channel/UCtftOV8ehYjzkIYwlok-exw",
+        "evidenceKind": "platform-verification",
+        "evidenceUrl": "https://mrsunday5912-blip.github.io/eungmo-feed/images/mfds-haccp-mini-forest-comment-2026-verification.webp",
+        "methods": [
+          "watch",
+          "like",
+          "comment"
+        ],
+        "commentTopic": "HACCP X 미니포레스트 미니어처 분식 세트 영상 감상평",
+        "winnerCount": 50
+      },
+      "image": {
+        "wide": "images/mfds-haccp-mini-forest-comment-2026-wide.webp",
+        "square": "images/mfds-haccp-mini-forest-comment-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
       }
     },
     {
@@ -5051,6 +7802,47 @@
       }
     },
     {
+      "id": "kdca-growth-diary-9-quiz-comment-2026",
+      "title": "질병관리청 성장일기9부 시청·퀴즈 댓글 이벤트",
+      "organizer": "질병관리청",
+      "startDate": "2026-11-30",
+      "deadline": "2026-12-07",
+      "deadlineTime": null,
+      "announcementDate": "2026-12-14",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "announcementMethod": "12월14일 질병관리청 아프지마TV 커뮤니티에서 발표해요.",
+      "prize": "투썸플레이스 떠먹는 스트로베리 초콜릿 생크림 모바일쿠폰 · 추첨 20명",
+      "rules": "질병관리청 아프지마TV를 구독하고 공식 이벤트 게시글에 연결된 화영이의 성장일기9부 영상을 시청해요. 기침예절·손씻기 O/X퀴즈의 정답을 해당 영상 댓글로 남겨요. 커뮤니티 이벤트 글의 댓글은 응모로 인정되지 않고 안내된 영상에서만 참여할 수 있어요.",
+      "referenceUrl": "https://www.youtube.com/post/UgkxFUrp0dFrcdugTqCVrGg3qSp4NBoidkTR",
+      "entryUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "category": "event",
+      "source": "sns",
+      "sns": {
+        "platform": "youtube",
+        "accountName": "질병관리청 아프지마TV",
+        "accountUrl": "https://www.youtube.com/@KDCAkorea",
+        "evidenceKind": "official-site",
+        "evidenceUrl": "https://www.kdca.go.kr/kdca/index.do",
+        "methods": [
+          "subscribe",
+          "comment"
+        ],
+        "commentTopic": "안내된 성장일기9부 영상의 기침예절·손씻기 O/X퀴즈 정답",
+        "winnerCount": 20
+      },
+      "image": {
+        "wide": "images/kdca-growth-diary-9-quiz-comment-2026-wide.webp",
+        "square": "images/kdca-growth-diary-9-quiz-comment-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
+    },
+    {
       "title": "과정평가형 국가기술자격 SNS 만족도 조사",
       "organizer": "한국산업인력공단",
       "prize": "CU 편의점 모바일상품권 3천원권 · 추첨 100명",
@@ -5086,6 +7878,132 @@
         "square": "images/cbeq-sns-survey-2026-square.webp",
         "kind": "ai",
         "credit": "AI 이미지"
+      }
+    },
+    {
+      "deadlineTime": null,
+      "entryUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "category": "event",
+      "id": "korea-armed-forces-support-comment-2026",
+      "title": "국군 장병 응원 메시지 댓글 이벤트",
+      "organizer": "대한민국정부",
+      "prize": "치킨 교환권 15명, 온누리상품권 1만 원권 25명, 커피 교환권 60명 · 추첨 총 100명",
+      "startDate": "2026-11-24",
+      "deadline": "2026-12-08",
+      "announcementDate": "2026-12-10",
+      "announcementMethod": "12월 10일 유튜브 커뮤니티와 해당 영상 고정 댓글로 당첨자를 발표해요.",
+      "rules": "연평부대 위문열차 영상을 시청하고 영상 소감과 함께 국군 장병에게 전하는 따뜻한 응원 메시지를 해당 영상 댓글로 남겨요. 참여자 중 총 100명을 추첨해요.",
+      "referenceUrl": "https://www.youtube.com/watch?v=Yi4g2QFa730",
+      "source": "sns",
+      "sns": {
+        "platform": "youtube",
+        "accountName": "대한민국정부",
+        "accountUrl": "https://www.youtube.com/channel/UCev47mZSefA6nM--tDxcxVA",
+        "evidenceKind": "platform-verification",
+        "evidenceUrl": "https://mrsunday5912-blip.github.io/eungmo-feed/images/korea-armed-forces-support-comment-2026-verification.webp",
+        "methods": [
+          "watch",
+          "comment"
+        ],
+        "commentTopic": "영상 소감과 국군 장병에게 전하는 응원 메시지",
+        "winnerCount": 100
+      },
+      "image": {
+        "wide": "images/korea-armed-forces-support-comment-2026-wide.webp",
+        "square": "images/korea-armed-forces-support-comment-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
+    },
+    {
+      "startDate": "2026-11-25",
+      "deadlineTime": null,
+      "announcementDate": "2026-12-14",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "announcementMethod": "2026년 12월 14일 NH농협카드 유튜브 커뮤니티에 당첨자 명단을 발표하고, 당첨자 정보 폼으로 받은 연락처로 경품 안내해요.",
+      "entryUrl": null,
+      "category": "event",
+      "source": "sns",
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "id": "nhcard-travel-comment-2026",
+      "title": "NH농협카드 해외여행 소비 스타일 댓글 이벤트",
+      "organizer": "NH농협카드",
+      "deadline": "2026-12-08",
+      "prize": "스타벅스 아이스 아메리카노 R · 추첨 100명",
+      "rules": "NH농협카드 유튜브 채널을 구독하고 세대소비차이 EP.02 영상을 시청한 뒤 좋아요를 눌러요. 해외여행에서 가장 많이 소비하는 항목과 그 이유를 댓글로 남겨요. 참여자 중 100명을 추첨해요. 여러 아이디로 참여하더라도 경품 수령자 정보가 같으면 한 번만 지급하고, 당첨자 본인 이외 타인의 개인정보를 입력하면 당첨이 취소돼요. 당첨 후 안내된 정보 폼을 통해 연락처를 제출해요.",
+      "referenceUrl": "https://www.youtube.com/watch?v=PwBKmxlo1q8",
+      "sns": {
+        "platform": "youtube",
+        "accountName": "NH농협카드",
+        "accountUrl": "https://www.youtube.com/channel/UCcZ-MRFRVEw71b8ycg8Szxg",
+        "evidenceKind": "platform-verification",
+        "evidenceUrl": "https://mrsunday5912-blip.github.io/eungmo-feed/images/nhcard-travel-comment-2026-verification.webp",
+        "methods": [
+          "subscribe",
+          "watch",
+          "like",
+          "comment"
+        ],
+        "commentTopic": "해외여행에서 가장 많이 소비하는 항목과 이유",
+        "winnerCount": 100
+      },
+      "image": {
+        "wide": "images/nhcard-travel-comment-2026-wide.webp",
+        "square": "images/nhcard-travel-comment-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
+    },
+    {
+      "id": "balanced-development-local-expo-share-2026",
+      "title": "2026 대한민국 지방시대 엑스포 소문내기 이벤트",
+      "organizer": "지방시대위원회",
+      "startDate": "2026-11-18",
+      "deadline": "2026-12-09",
+      "deadlineTime": null,
+      "announcementDate": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "announcementMethod": "경품은12월14일 이후 발송해요. 당첨 발표 날짜와 방법은 공고에 안내되지 않았어요.",
+      "prize": "네이버페이 5천원 · 40명",
+      "rules": "지방시대위원회 인스타그램 팔로우 또는 지방시대TV 유튜브 구독 중 하나를 하고, 이벤트 댓글에 친구를 태그해2026 대한민국 지방시대 엑스포 개최 소식을 알려요. 공식 게시글에 안내된 네이버폼도 작성해야 참여를 마쳐요. 선정 방식은 공고에 안내되지 않았어요.",
+      "referenceUrl": "https://www.youtube.com/post/UgkxxUmFgR1iK2VvqauS7EQ5KSnfKaeHfgVH",
+      "entryUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "category": "event",
+      "source": "sns",
+      "sns": {
+        "platform": "youtube",
+        "accountName": "지방시대TV",
+        "accountUrl": "https://www.youtube.com/@Balanced.Development",
+        "evidenceKind": "official-site",
+        "evidenceUrl": "https://www.balance.go.kr/base/main/view",
+        "methods": [
+          "subscribe",
+          "comment",
+          "tag"
+        ],
+        "commentTopic": "친구 태그와2026 대한민국 지방시대 엑스포 개최 소식 알리기",
+        "winnerCount": 40
+      },
+      "image": {
+        "wide": "images/balanced-development-local-expo-share-2026-wide.webp",
+        "square": "images/balanced-development-local-expo-share-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
       }
     },
     {
@@ -5167,6 +8085,88 @@
       }
     },
     {
+      "deadlineTime": null,
+      "entryUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "category": "event",
+      "id": "sacheon-promotion-video-quiz-2026",
+      "title": "사천TV 종합 홍보영상 시청·퀴즈 이벤트",
+      "organizer": "경상남도 사천시",
+      "prize": "교촌 허니콤보+콜라 1.25L 10명, 배스킨라빈스 파인트 20명, 롯데리아 리아불고기 세트 30명, 스타벅스 아메리카노 100명 · 총 160명",
+      "startDate": "2026-11-26",
+      "deadline": "2026-12-09",
+      "announcementDate": "2026-12-11",
+      "announcementMethod": "12월 11일 당첨자에게 개별 통보할 예정이며 발표일 기준 2주 이내에 경품을 발송해요.",
+      "rules": "사천시 종합 홍보영상을 시청한 뒤 응원 메시지 댓글을 남겨요. 공고에 연결된 이벤트 페이지에서 영상 각 챕터의 제목과 핵심 키워드를 보고 네 빈칸에 들어갈 단어를 순서대로 선택하고 유튜브 핸들 등 접수 항목을 제출해요. 사천TV 구독은 당첨 확률을 높이는 선택 조건이에요. 선정 방식은 안내되지 않았어요.",
+      "referenceUrl": "https://www.youtube.com/post/Ugkx4oHoAJiwISNGuhO2nlxpIMsR5p5w0lmW",
+      "source": "sns",
+      "sns": {
+        "platform": "youtube",
+        "accountName": "사천TV",
+        "accountUrl": "https://www.youtube.com/channel/UCVpIZO1dixqhecUsze51Zlg",
+        "evidenceKind": "official-site",
+        "evidenceUrl": "https://www.sacheon.go.kr/main.web",
+        "methods": [
+          "watch",
+          "comment",
+          "subscribe"
+        ],
+        "commentTopic": "사천시 종합 홍보영상 응원 메시지",
+        "winnerCount": 160
+      },
+      "image": {
+        "wide": "images/sacheon-promotion-video-quiz-2026-wide.webp",
+        "square": "images/sacheon-promotion-video-quiz-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
+    },
+    {
+      "id": "hanwha-youth-orchestra-comment-2026",
+      "title": "한화청소년오케스트라 응원 댓글 이벤트",
+      "organizer": "한화그룹",
+      "category": "event",
+      "startDate": "2026-11-23",
+      "deadline": "2026-12-10",
+      "deadlineTime": null,
+      "prize": "BBQ 황금올리브치킨·콜라 1.25L 10명 · 메가커피 아이스 아메리카노 20명",
+      "rules": "한화TV를 구독하고 한화청소년오케스트라 영상을 시청한 뒤 단원들의 연주를 격려하고 소방공무원·의료진에게 응원 댓글을 남겨요. 참여자 중 추첨해요. 아이디와 댓글은 발표일까지 유지해야 해요. 당첨자는 12월 18일 23:59까지 안내에 따라 정보를 제출해야 하며, 기한 내 회신하지 않으면 당첨이 취소될 수 있어요.",
+      "referenceUrl": "https://www.youtube.com/watch?v=QrkuwJCgSD4",
+      "entryUrl": null,
+      "announcementDate": "2026-12-14",
+      "announcementMethod": "12월 14일 개별 답글로 안내해요.",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "image": {
+        "wide": "images/hanwha-youth-orchestra-comment-2026-wide.webp",
+        "square": "images/hanwha-youth-orchestra-comment-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지"
+      },
+      "source": "sns",
+      "sns": {
+        "platform": "youtube",
+        "accountName": "한화TV (Hanwha TV)",
+        "accountUrl": "https://www.youtube.com/channel/UCknQvaabNkT5opYRY8Vn1cg",
+        "evidenceKind": "official-site",
+        "evidenceUrl": "https://www.hanwha.co.kr/newsroom/index.do",
+        "methods": [
+          "subscribe",
+          "watch",
+          "comment"
+        ],
+        "commentTopic": "한화청소년오케스트라 단원 격려와 소방공무원·의료진 응원",
+        "winnerCount": 30
+      }
+    },
+    {
       "id": "songpa-tv-viewer-survey-2026",
       "title": "2026 송파TV 시청자 만족도 조사",
       "organizer": "서울특별시 송파구",
@@ -5200,6 +8200,46 @@
       "image": {
         "wide": "images/songpa-tv-viewer-survey-2026-wide.webp",
         "square": "images/songpa-tv-viewer-survey-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
+    },
+    {
+      "id": "gimje-digital-citizen-youtube-subscription-event-2026",
+      "title": "김제 디지털 시민 2만명 기념 유튜브 구독 인증 이벤트",
+      "organizer": "김제시",
+      "startDate": "2026-11-23",
+      "deadline": "2026-12-11",
+      "deadlineTime": null,
+      "announcementDate": "2026-12-16",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "announcementMethod": "12월16일 발표 예정이며 당첨자는 문자로 개별 안내해요.",
+      "prize": "네이버페이 포인트 1만원 · 추첨 200명",
+      "rules": "지평선생명도시 김제시민제도 홈페이지에서 김제 디지털 시민증을 발급받고 내려받아요. 김제시 공식 유튜브를 구독한 뒤, 공식 유튜브 공고에 연결된 네이버폼에 시민증과 구독 인증 화면을 업로드해요. 유튜브 구독 인증 행사이며 다른SNS행사의 경품·참여조건과 구분해 확인해요.",
+      "referenceUrl": "https://www.youtube.com/post/UgkxEWaUdVfKsfIx6ruwjKf7zF0xlEy_0jGR",
+      "entryUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "category": "event",
+      "source": "sns",
+      "sns": {
+        "platform": "youtube",
+        "accountName": "김제시 공식 유튜브",
+        "accountUrl": "https://www.youtube.com/channel/UC2d79S4T-z8gTY2ceICWhMg",
+        "evidenceKind": "official-site",
+        "evidenceUrl": "https://www.gimje.go.kr/index.gimje",
+        "methods": [
+          "subscribe"
+        ],
+        "commentTopic": null,
+        "winnerCount": 200
+      },
+      "image": {
+        "wide": "images/gimje-digital-citizen-youtube-subscription-event-2026-wide.webp",
+        "square": "images/gimje-digital-citizen-youtube-subscription-event-2026-square.webp",
         "kind": "ai",
         "credit": "AI 이미지",
         "sourceUrl": null,
@@ -5247,6 +8287,47 @@
         "commentTopic": "영상 감상평, 청렴 실천 다짐 또는 제주상하수도본부 응원",
         "winnerCount": 40
       }
+    },
+    {
+      "id": "korea-youth-culture-pass-tips-comment-2026",
+      "title": "청년문화예술패스 활용 꿀팁 댓글 이벤트",
+      "organizer": "대한민국정부",
+      "prize": "치킨세트 교환권 50명, 문화상품권 2만 원권 100명",
+      "startDate": "2026-11-23",
+      "deadline": "2026-12-13",
+      "deadlineTime": null,
+      "announcementDate": "2026-12-21",
+      "announcementMethod": "12월 21일 유튜브 커뮤니티와 해당 영상 고정 댓글에서 당첨자를 확인해요.",
+      "rules": "청년문화예술패스 사용 마감 소식을 주변에 알리고 알차게 쓸 수 있는 활용 팁을 해당 영상 댓글로 남겨요. 선정 방식은 안내되지 않았어요. 영상에서 안내하는 패스 신청·사용 기한과 댓글 이벤트의 마감일은 서로 달라요.",
+      "referenceUrl": "https://www.youtube.com/watch?v=cg68DIB-Rzw",
+      "entryUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "category": "event",
+      "source": "sns",
+      "sns": {
+        "platform": "youtube",
+        "accountName": "대한민국정부",
+        "accountUrl": "https://www.youtube.com/channel/UCev47mZSefA6nM--tDxcxVA",
+        "evidenceKind": "platform-verification",
+        "evidenceUrl": "https://mrsunday5912-blip.github.io/eungmo-feed/images/korea-youth-culture-pass-tips-comment-2026-verification.webp",
+        "methods": [
+          "share",
+          "comment"
+        ],
+        "commentTopic": "청년문화예술패스를 알차게 활용하는 팁",
+        "winnerCount": 150
+      },
+      "image": {
+        "wide": "images/korea-youth-culture-pass-tips-comment-2026-wide.webp",
+        "square": "images/korea-youth-culture-pass-tips-comment-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
     }
   ],
   "companyHosts": {
@@ -5261,6 +8342,35 @@
     ],
     "검은망고": [
       "mangomarket.ai.kr"
+    ],
+    "kt cloud": [
+      "tech.ktcloud.com",
+      "ktcloud.webinow.kr"
+    ],
+    "민심마켓": [
+      "minsim.io",
+      "blog.minsim.io"
+    ],
+    "대한상공회의소 소플": [
+      "sople.me"
+    ],
+    "하퍼스 바자 코리아": [
+      "www.harpersbazaar.co.kr"
+    ],
+    "NH-Amundi자산운용": [
+      "www.nh-amundi.com"
+    ],
+    "타임폴리오자산운용(TIME 액티브 ETF)": [
+      "timeetf.co.kr"
+    ],
+    "봉이": [
+      "bongee.ai"
+    ],
+    "쿠우쿠우": [
+      "www.qooqoo.co.kr"
+    ],
+    "기탄사고력교실": [
+      "gtclass.co.kr"
     ]
   },
   "officialSocial": [
