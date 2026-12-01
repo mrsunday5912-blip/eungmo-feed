@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import './agent-feed.test.mjs';
 import { mkdtempSync, mkdirSync, rmdirSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
