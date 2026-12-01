@@ -1,7 +1,7 @@
 {
   "format": "eungmo-toss-v1",
   "review": "ai-double-checked",
-  "updatedAt": "2026-12-01T10:58:50+09:00",
+  "updatedAt": "2026-12-01T16:15:34+09:00",
   "officialHosts": [
     "kosis.kr",
     "www.ganghwa.go.kr",
@@ -170,7 +170,13 @@
     "edu.merti.or.kr",
     "ansan.go.kr",
     "webzine.ulsan.go.kr",
-    "www.paju.go.kr"
+    "www.paju.go.kr",
+    "www.cpoint.or.kr",
+    "smartopen.gimhae.go.kr",
+    "touredu.visitkorea.or.kr",
+    "www.kicj.re.kr",
+    "ebookcontents.geoje.go.kr",
+    "www.gp.go.kr"
   ],
   "events": [
     {
