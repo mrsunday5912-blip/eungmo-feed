@@ -1,7 +1,7 @@
 {
   "format": "eungmo-toss-v4",
   "review": "ai-double-checked",
-  "updatedAt": "2026-12-02T08:28:22+09:00",
+  "updatedAt": "2026-12-02T14:31:33+09:00",
   "officialHosts": [
     "kosis.kr",
     "www.ganghwa.go.kr",
@@ -176,7 +176,13 @@
     "touredu.visitkorea.or.kr",
     "www.kicj.re.kr",
     "ebookcontents.geoje.go.kr",
-    "www.gp.go.kr"
+    "www.gp.go.kr",
+    "www.jemulpo.go.kr",
+    "www.kwdi.re.kr",
+    "m.inje.go.kr",
+    "www.bsgangseo.go.kr",
+    "www.seocho.go.kr",
+    "www.ieum.or.kr"
   ],
   "events": [
     {
@@ -1248,32 +1254,30 @@
       "source": "public"
     },
     {
-      "id": "ktcloud-observability-webinar-gifts-2026",
-      "title": "kt cloud 클라우드 운영 웨비나 참석·설문 이벤트",
-      "organizer": "kt cloud",
-      "startDate": null,
-      "deadline": "2026-12-02",
-      "deadlineTime": "13:00",
+      "deadlineTime": null,
       "announcementDate": null,
       "announcementUrl": null,
       "resultUrl": null,
-      "announcementMethod": "당첨자 발표 일정과 방법은 공고에 안내되지 않았어요.",
-      "prize": "스타벅스 카페 아메리카노 Tall 선착순 50명 · 록시땅 시어 버터 핸드크림 75ml 추첨 10명",
-      "rules": "2026년 12월 2일 오후 1시까지 사전등록하고 당일 오후 2시 온라인 웨비나를 시청해요. 사전등록과 웨비나 시청을 모두 완료한 참여자 중 선착순 50명에게 커피를 제공해요. 웨비나 시청 후 설문조사에 참여한 사람 중 10명을 추첨해 핸드크림을 제공해요.",
-      "referenceUrl": "https://tech.ktcloud.com/532",
-      "entryUrl": "https://ktcloud.webinow.kr/observability/registration",
-      "category": "event",
-      "source": "company",
-      "firstPublishedOn": "2026-12-01",
-      "verifiedAt": "2026-12-01",
+      "firstPublishedOn": "2026-11-28",
+      "verifiedAt": "2026-11-28",
+      "category": "survey",
+      "id": "nkinfo-service-survey-2026",
+      "title": "북한정보포털 서비스 개선을 위한 설문조사",
+      "organizer": "통일부",
+      "prize": "모바일 상품권 1만 5천 원 · 추첨 300명",
+      "startDate": "2026-11-25",
+      "deadline": "2026-12-04",
+      "announcementMethod": "당첨자에게 개별 통지해요. 발표 날짜는 공고에 공개되지 않았어요.",
+      "rules": "북한정보포털 서비스 개선 설문에 참여해요. 충실히 응답한 참여자 중 추첨해요.",
+      "referenceUrl": "https://nkinfo.unikorea.go.kr/nkp/main/portalMain.do",
+      "entryUrl": null,
       "image": {
-        "wide": "images/ktcloud-observability-webinar-gifts-2026-wide.webp",
-        "square": "images/ktcloud-observability-webinar-gifts-2026-square.webp",
         "kind": "ai",
         "credit": "AI 이미지",
-        "sourceUrl": null,
-        "license": null
-      }
+        "wide": "images/nkinfo-service-survey-2026-wide.webp",
+        "square": "images/nkinfo-service-survey-2026-square.webp"
+      },
+      "source": "public"
     },
     {
       "id": "minsim-tinywonder-quiz-2026",
@@ -2853,6 +2857,9 @@
     ],
     "윤선생": [
       "www.yoons.com"
+    ],
+    "교원구몬": [
+      "www.kumon.co.kr"
     ]
   },
   "officialSocial": [

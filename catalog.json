@@ -1,7 +1,7 @@
 {
   "format": "eungmo-toss-v1",
   "review": "ai-double-checked",
-  "updatedAt": "2026-12-02T08:28:22+09:00",
+  "updatedAt": "2026-12-02T14:31:33+09:00",
   "officialHosts": [
     "kosis.kr",
     "www.ganghwa.go.kr",
@@ -176,7 +176,13 @@
     "touredu.visitkorea.or.kr",
     "www.kicj.re.kr",
     "ebookcontents.geoje.go.kr",
-    "www.gp.go.kr"
+    "www.gp.go.kr",
+    "www.jemulpo.go.kr",
+    "www.kwdi.re.kr",
+    "m.inje.go.kr",
+    "www.bsgangseo.go.kr",
+    "www.seocho.go.kr",
+    "www.ieum.or.kr"
   ],
   "events": [
     {
@@ -1205,6 +1211,31 @@
         "credit": "AI 이미지",
         "sourceUrl": null,
         "license": null
+      }
+    },
+    {
+      "deadlineTime": null,
+      "announcementDate": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-11-28",
+      "verifiedAt": "2026-11-28",
+      "category": "survey",
+      "id": "nkinfo-service-survey-2026",
+      "title": "북한정보포털 서비스 개선을 위한 설문조사",
+      "organizer": "통일부",
+      "prize": "모바일 상품권 1만 5천 원 · 추첨 300명",
+      "startDate": "2026-11-25",
+      "deadline": "2026-12-04",
+      "announcementMethod": "당첨자에게 개별 통지해요. 발표 날짜는 공고에 공개되지 않았어요.",
+      "rules": "북한정보포털 서비스 개선 설문에 참여해요. 충실히 응답한 참여자 중 추첨해요.",
+      "referenceUrl": "https://nkinfo.unikorea.go.kr/nkp/main/portalMain.do",
+      "entryUrl": null,
+      "image": {
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "wide": "images/nkinfo-service-survey-2026-wide.webp",
+        "square": "images/nkinfo-service-survey-2026-square.webp"
       }
     }
   ]
