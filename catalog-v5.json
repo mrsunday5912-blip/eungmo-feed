@@ -1,7 +1,7 @@
 {
   "format": "eungmo-toss-v5",
   "review": "ai-double-checked",
-  "updatedAt": "2026-12-03T08:17:30+09:00",
+  "updatedAt": "2026-12-03T14:22:30+09:00",
   "officialHosts": [
     "kosis.kr",
     "www.ganghwa.go.kr",
@@ -186,7 +186,8 @@
     "swmedia.or.kr",
     "ltikorea.or.kr",
     "www.scienceall.com",
-    "www.yeonsu.go.kr"
+    "www.yeonsu.go.kr",
+    "www.childcare.go.kr"
   ],
   "events": [
     {
@@ -2418,6 +2419,62 @@
       "source": "public"
     },
     {
+      "id": "ssis-callcenter-satisfaction-2026-h2",
+      "title": "한국사회보장정보원 고객상담센터 하반기 상담만족도 조사",
+      "organizer": "한국사회보장정보원",
+      "source": "public",
+      "category": "survey",
+      "prize": "5천원 모바일 상품권 · 추첨 100명",
+      "startDate": "2026-12-01",
+      "deadline": "2026-12-07",
+      "deadlineTime": null,
+      "announcementDate": "2026-12-14",
+      "announcementMethod": "12월 14일 한국사회보장정보원 홈페이지 공지사항에서 발표해요.",
+      "rules": "2026년 하반기 한국사회보장정보원 고객상담센터를 이용한 고객이 대상이에요. 공식 공고에 연결된 온라인 설문에 참여하면 100명을 추첨해 5천원 모바일 상품권을 드려요.",
+      "referenceUrl": "https://www.childcare.go.kr/index.html?menuno=326&flag=Sl&bgb=1&bid=2203374&cb_sido_code=&cb_sigun_code=&searchType=&searchStr=&BVIEWGB=2&programId=",
+      "entryUrl": "https://naver.me/xLNbZ0MM",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-03",
+      "verifiedAt": "2026-12-03",
+      "image": {
+        "wide": "images/ssis-callcenter-satisfaction-2026-h2-wide.webp",
+        "square": "images/ssis-callcenter-satisfaction-2026-h2-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
+    },
+    {
+      "id": "uiwang-best-proposal-vote-2026-h2",
+      "title": "의왕시 하반기 우수 제안 선정 투표",
+      "organizer": "경기도 의왕시",
+      "source": "public",
+      "category": "event",
+      "prize": "5천원 상당 모바일 상품권 · 추첨 10명",
+      "startDate": "2026-12-03",
+      "deadline": "2026-12-07",
+      "deadlineTime": null,
+      "announcementDate": null,
+      "announcementMethod": "별도 발표 날짜와 방법은 공고에 안내되지 않았어요.",
+      "rules": "국민생각함 로그인 후 의왕시가 채택한 제안 10건을 읽고 우수하다고 생각하는 제안에 투표해요. 투표 참여자 중 10명을 추첨해 1인당 5천원 상당의 모바일 상품권을 드려요. 직접 제안서를 만들어 제출하는 행사가 아니에요.",
+      "referenceUrl": "https://www.epeople.go.kr/api/thk/vote/selectVoteDetail.npaid?ideaRegNo=1AE-2612-0000156",
+      "entryUrl": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-03",
+      "verifiedAt": "2026-12-03",
+      "image": {
+        "wide": "images/uiwang-best-proposal-vote-2026-h2-wide.webp",
+        "square": "images/uiwang-best-proposal-vote-2026-h2-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
+    },
+    {
       "id": "at-strategy-survey-2026",
       "title": "한국농수산식품유통공사 중장기경영전략 설문",
       "organizer": "한국농수산식품유통공사",
@@ -4194,6 +4251,34 @@
       "source": "public"
     },
     {
+      "id": "culture-invitation-2032-2026",
+      "title": "병맛코믹 로맨스연극 <어쩌다 보니> 초대 이벤트",
+      "organizer": "한국문화정보원(문화포털)",
+      "source": "public",
+      "category": "event",
+      "prize": "12월 24일(목) 16:30 샤봉디씨어터 공연 초대권 · 5쌍(1인 2매)",
+      "startDate": "2026-12-02",
+      "deadline": "2026-12-16",
+      "deadlineTime": null,
+      "announcementDate": "2026-12-17",
+      "announcementMethod": "2026-12-17 당첨자 발표 예정이에요. 발표 장소는 공고에 안내되지 않았어요.",
+      "rules": "문화포털에 로그인한 뒤 기대평을 남기고 희망 공연일을 선택해 응모해요. 만 13세 이상(중학생부터 관람 가능) 관람 가능해요. 경품은 안내된 날짜와 장소의 공연 초대권이며, 선정 방식은 공고에 안내되지 않았어요.",
+      "referenceUrl": "https://culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?menuNo=200010&pblprfrSn=388545",
+      "entryUrl": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-03",
+      "verifiedAt": "2026-12-03",
+      "image": {
+        "wide": "images/culture-invitation-2032-2026-wide.webp",
+        "square": "images/culture-invitation-2032-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
+    },
+    {
       "id": "dreammaru-search-certification-2026",
       "title": "꿈마루 홈페이지 검색 인증 이벤트",
       "organizer": "경기도일자리재단 꿈마루",
@@ -4352,6 +4437,34 @@
       "source": "public"
     },
     {
+      "id": "culture-invitation-2030-2026",
+      "title": "문화초대이벤트 연극 <마트로시카> 12월",
+      "organizer": "한국문화정보원(문화포털)",
+      "source": "public",
+      "category": "event",
+      "prize": "12월 28일(월) 19:30·12월 29일(화) 19:30 명보아트홀 공연 초대권 · 각 5쌍(1인 2매)",
+      "startDate": "2026-12-01",
+      "deadline": "2026-12-17",
+      "deadlineTime": null,
+      "announcementDate": "2026-12-18",
+      "announcementMethod": "2026-12-18 당첨자 발표 예정이에요. 발표 장소는 공고에 안내되지 않았어요.",
+      "rules": "문화포털에 로그인한 뒤 기대평을 남기고 희망 공연일을 선택해 응모해요. 만 13세 이상 관람 가능해요. 경품은 안내된 날짜와 장소의 공연 초대권이며, 선정 방식은 공고에 안내되지 않았어요.",
+      "referenceUrl": "https://culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?menuNo=200010&pblprfrSn=375884",
+      "entryUrl": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-03",
+      "verifiedAt": "2026-12-03",
+      "image": {
+        "wide": "images/culture-invitation-2030-2026-wide.webp",
+        "square": "images/culture-invitation-2030-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
+    },
+    {
       "id": "danjong-culture-festival-60-slogan-2026",
       "title": "제60회 단종문화제 슬로건 공모전",
       "organizer": "영월문화관광재단",
@@ -4430,6 +4543,34 @@
         "credit": "AI 이미지"
       },
       "source": "public"
+    },
+    {
+      "id": "culture-invitation-2033-2026",
+      "title": "문화초대이벤트 클래식 공연 <유예린 피아노 독주회>",
+      "organizer": "한국문화정보원(문화포털)",
+      "source": "public",
+      "category": "event",
+      "prize": "12월 29일(화) 19:30 일신홀 공연 초대권 · 10쌍(1인 2매)",
+      "startDate": "2026-12-03",
+      "deadline": "2026-12-20",
+      "deadlineTime": null,
+      "announcementDate": "2026-12-21",
+      "announcementMethod": "2026-12-21 당첨자 발표 예정이에요. 발표 장소는 공고에 안내되지 않았어요.",
+      "rules": "문화포털에 로그인한 뒤 기대평을 남기고 희망 공연일을 선택해 응모해요. 초등학생 이상 관람 가능해요. 경품은 안내된 날짜와 장소의 공연 초대권이며, 선정 방식은 공고에 안내되지 않았어요.",
+      "referenceUrl": "https://culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?menuNo=200010&pblprfrSn=409452",
+      "entryUrl": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-03",
+      "verifiedAt": "2026-12-03",
+      "image": {
+        "wide": "images/culture-invitation-2033-2026-wide.webp",
+        "square": "images/culture-invitation-2033-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
     },
     {
       "title": "음성소식 12월호 퀴즈가 좋아요",
@@ -4918,6 +5059,34 @@
         "credit": "AI 이미지"
       },
       "source": "public"
+    },
+    {
+      "id": "culture-invitation-2031-2026",
+      "title": "문화초대이벤트 공연 <최예인 피아노 독주회>",
+      "organizer": "한국문화정보원(문화포털)",
+      "source": "public",
+      "category": "event",
+      "prize": "2027년 1월 6일(수) 19:30 금호아트홀 연세 공연 초대권 · 10쌍(1인 2매)",
+      "startDate": "2026-12-01",
+      "deadline": "2026-12-27",
+      "deadlineTime": null,
+      "announcementDate": "2026-12-28",
+      "announcementMethod": "2026-12-28 당첨자 발표 예정이에요. 발표 장소는 공고에 안내되지 않았어요.",
+      "rules": "문화포털에 로그인한 뒤 기대평을 남기고 희망 공연일을 선택해 응모해요. 초등학생 이상 관람 가능해요. 경품은 안내된 날짜와 장소의 공연 초대권이며, 선정 방식은 공고에 안내되지 않았어요.",
+      "referenceUrl": "https://culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?menuNo=200010&pblprfrSn=409285",
+      "entryUrl": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-03",
+      "verifiedAt": "2026-12-03",
+      "image": {
+        "wide": "images/culture-invitation-2031-2026-wide.webp",
+        "square": "images/culture-invitation-2031-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
     },
     {
       "id": "ysfac-customer-survey-2026",

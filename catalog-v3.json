@@ -1,7 +1,7 @@
 {
   "format": "eungmo-toss-v3",
   "review": "ai-double-checked",
-  "updatedAt": "2026-12-03T08:17:30+09:00",
+  "updatedAt": "2026-12-03T14:22:30+09:00",
   "officialHosts": [
     "kosis.kr",
     "www.ganghwa.go.kr",
@@ -186,7 +186,8 @@
     "swmedia.or.kr",
     "ltikorea.or.kr",
     "www.scienceall.com",
-    "www.yeonsu.go.kr"
+    "www.yeonsu.go.kr",
+    "www.childcare.go.kr"
   ],
   "events": [
     {
