@@ -1,7 +1,7 @@
 {
   "format": "eungmo-toss-v4",
   "review": "ai-double-checked",
-  "updatedAt": "2026-12-08T08:25:54+09:00",
+  "updatedAt": "2026-12-08T14:20:12+09:00",
   "officialHosts": [
     "kosis.kr",
     "www.ganghwa.go.kr",
@@ -248,7 +248,8 @@
     "seochoequality.org",
     "www.wonju.go.kr",
     "happyedu.moe.go.kr",
-    "kepcoquiz.kr"
+    "kepcoquiz.kr",
+    "webzine.smc.seoul.kr"
   ],
   "events": [
     {
@@ -2715,6 +2716,9 @@
     ],
     "SK텔레콤": [
       "www.skt-100day.com"
+    ],
+    "다유": [
+      "dayu.kr"
     ]
   },
   "officialSocial": []

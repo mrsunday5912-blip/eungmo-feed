@@ -1,7 +1,7 @@
 {
   "format": "eungmo-toss-v5",
   "review": "ai-double-checked",
-  "updatedAt": "2026-12-08T08:25:54+09:00",
+  "updatedAt": "2026-12-08T14:20:12+09:00",
   "officialHosts": [
     "kosis.kr",
     "www.ganghwa.go.kr",
@@ -248,7 +248,8 @@
     "seochoequality.org",
     "www.wonju.go.kr",
     "happyedu.moe.go.kr",
-    "kepcoquiz.kr"
+    "kepcoquiz.kr",
+    "webzine.smc.seoul.kr"
   ],
   "events": [
     {
@@ -8620,6 +8621,34 @@
       }
     },
     {
+      "id": "kdca-onair-newyear-greeting-2026",
+      "title": "질병관리청 승관 오네요 새해 덕담 이벤트",
+      "organizer": "질병관리청",
+      "category": "event",
+      "source": "public",
+      "prize": "상세 경품은 주최 안내에서 확인해요.",
+      "startDate": null,
+      "deadline": "2026-12-14",
+      "deadlineTime": null,
+      "announcementDate": null,
+      "announcementMethod": "당첨자 발표 일정과 방법은 주최 안내에서 확인해요.",
+      "rules": "질병관리청 아프지마TV의 새해 덕담 이벤트예요. 연결된 공식 영상에서 행사 안내와 참여 조건을 확인해요.",
+      "referenceUrl": null,
+      "entryUrl": "https://www.youtube.com/watch?v=rwVW2w7QMDg",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "image": {
+        "wide": "images/kdca-onair-newyear-greeting-2026-wide.webp",
+        "square": "images/kdca-onair-newyear-greeting-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
+    },
+    {
       "id": "nie-youtube-subscribe-2612",
       "title": "국립생태원 유튜브 구독 인증 이벤트",
       "organizer": "국립생태원",
@@ -14126,6 +14155,34 @@
       }
     },
     {
+      "id": "seoun-library-stamp-gift-2026",
+      "title": "서운도서관 도장 콕 선물 콕",
+      "organizer": "계양구 서운도서관",
+      "category": "event",
+      "source": "public",
+      "prize": "상세 경품은 주최 안내에서 확인해요.",
+      "startDate": "2026-11-24",
+      "deadline": "2026-12-27",
+      "deadlineTime": null,
+      "announcementDate": null,
+      "announcementMethod": "당첨자 발표 일정과 방법은 주최 안내에서 확인해요.",
+      "rules": "서운도서관에서 무료 도서 대출과 단계별 스탬프 행사에 참여해요. 방문이 필요한 행사이며, 선물과 상세 조건은 도서관 안내에서 확인해요.",
+      "referenceUrl": "https://www.gyeyang.go.kr/open_content/main/echo/echoFileDown.do?idx=207#page=7",
+      "entryUrl": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "image": {
+        "wide": "images/seoun-library-stamp-gift-2026-wide.webp",
+        "square": "images/seoun-library-stamp-gift-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
+    },
+    {
       "id": "ysfac-customer-survey-2026",
       "title": "연수문화재단 고객만족도 조사",
       "organizer": "연수문화재단",
@@ -14862,6 +14919,34 @@
       "source": "public"
     },
     {
+      "id": "gyeyang-echo-2026-12-cup-challenge",
+      "title": "계양산메아리 2026년 12월호 양치컵 사용 챌린지",
+      "organizer": "계양구",
+      "category": "event",
+      "source": "public",
+      "prize": "상세 경품은 주최 안내에서 확인해요.",
+      "startDate": null,
+      "deadline": null,
+      "deadlineTime": null,
+      "announcementDate": null,
+      "announcementMethod": "당첨자 발표 일정과 방법은 주최 안내에서 확인해요.",
+      "rules": "양치컵을 사용하는 모습을 인증사진과 짧은 글로 남겨 공식 지면에 안내된 이메일로 보내요. 응모 기간과 상세 조건은 주최 안내를 확인해요.",
+      "referenceUrl": "https://www.gyeyang.go.kr/open_content/main/echo/echoFileDown.do?idx=207#page=14",
+      "entryUrl": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "image": {
+        "wide": "images/gyeyang-echo-2026-12-cup-challenge-wide.webp",
+        "square": "images/gyeyang-echo-2026-12-cup-challenge-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
+    },
+    {
       "id": "hwaseong-library-chocolate-2026-12",
       "title": "병점도서관 올해도 잘 읽었상 독서 응원 이벤트",
       "organizer": "화성특례시 병점도서관",
@@ -15049,6 +15134,34 @@
       "image": {
         "wide": "images/s1096-769-wide.webp",
         "square": "images/s1096-769-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
+    },
+    {
+      "id": "smc-webzine-2026-12-reader-event",
+      "title": "서울의회 2026년 12월호 독자 이벤트",
+      "organizer": "서울특별시의회",
+      "category": "event",
+      "source": "public",
+      "prize": "상세 경품은 주최 안내에서 확인해요.",
+      "startDate": null,
+      "deadline": null,
+      "deadlineTime": null,
+      "announcementDate": null,
+      "announcementMethod": "당첨자 발표 일정과 방법은 주최 안내에서 확인해요.",
+      "rules": "월간 서울의회 2026년 12월호 독자 이벤트예요. 공식 웹진에서 참여 방법과 조건을 확인해요.",
+      "referenceUrl": "https://webzine.smc.seoul.kr/2026/12/event.html",
+      "entryUrl": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "image": {
+        "wide": "images/smc-webzine-2026-12-reader-event-wide.webp",
+        "square": "images/smc-webzine-2026-12-reader-event-square.webp",
         "kind": "ai",
         "credit": "AI 이미지",
         "sourceUrl": null,
@@ -15269,6 +15382,34 @@
       "image": {
         "wide": "images/kumon-workman-free-trial-2026-wide.webp",
         "square": "images/kumon-workman-free-trial-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
+    },
+    {
+      "id": "dayu-instagram-follow-friends-2026",
+      "title": "다유 올해 가기 전에 우리 친구해유 이벤트",
+      "organizer": "다유",
+      "category": "event",
+      "source": "company",
+      "prize": "신세계 상품권 5만원권 3명 · GS25 모바일 상품권 5천원권 50명",
+      "startDate": "2026-12-01",
+      "deadline": "2026-12-27",
+      "deadlineTime": null,
+      "announcementDate": "2026-12-30",
+      "announcementMethod": "12월 30일 당첨자를 추첨해 다유 알림함으로 안내해요.",
+      "rules": "다유에 로그인하고 안내된 인스타그램 계정을 팔로우해요. 계정명과 팔로잉 표시가 보이는 화면을 캡처한 뒤 다유 행사 페이지에 인스타그램 아이디와 캡처를 제출해요. 한 사람 한 번 참여하며 기존 회원과 팔로워도 참여할 수 있어요.",
+      "referenceUrl": "https://dayu.kr/events/insta-follow",
+      "entryUrl": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "image": {
+        "wide": "images/dayu-instagram-follow-friends-2026-wide.webp",
+        "square": "images/dayu-instagram-follow-friends-2026-square.webp",
         "kind": "ai",
         "credit": "AI 이미지",
         "sourceUrl": null,
@@ -18341,6 +18482,9 @@
     ],
     "SK텔레콤": [
       "www.skt-100day.com"
+    ],
+    "다유": [
+      "dayu.kr"
     ]
   },
   "officialSocial": []
