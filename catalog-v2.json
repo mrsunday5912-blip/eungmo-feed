@@ -1,7 +1,7 @@
 {
   "format": "eungmo-toss-v2",
   "review": "ai-double-checked",
-  "updatedAt": "2026-12-11T14:41:55+09:00",
+  "updatedAt": "2026-12-11T14:43:45+09:00",
   "officialHosts": [
     "kosis.kr",
     "www.ganghwa.go.kr",
@@ -2034,6 +2034,34 @@
       "source": "public"
     },
     {
+      "id": "eungmo-20261211-pc4077",
+      "title": "KSPO 경영가치체계 진단을 위한 2차 국민설문",
+      "organizer": "서울올림픽기념국민체육진흥공단",
+      "source": "public",
+      "category": "survey",
+      "prize": "5천원 상당 커피 쿠폰 · 추첨 200명",
+      "startDate": "2026-12-03",
+      "deadline": "2026-12-16",
+      "deadlineTime": null,
+      "announcementDate": null,
+      "announcementMethod": "발표 일정과 방법은 주최 안내를 확인해 주세요.",
+      "rules": "대한민국 국민 누구나 참여할 수 있어요. 국민체육진흥공단 경영가치체계 진단 2차 국민설문에 답해 제출해요. 약 3분이 걸려요.",
+      "referenceUrl": "https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=19a743dfccbb4e379b49ee225d36f56a",
+      "entryUrl": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-11",
+      "verifiedAt": "2026-12-11",
+      "image": {
+        "wide": "images/eungmo-20261211-pc4077-wide.webp",
+        "square": "images/eungmo-20261211-pc4077-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
+    },
+    {
       "id": "incheon-ansimin-user-survey-2026",
       "title": "안심in 앱 사용자 만족도 조사",
       "organizer": "인천광역시",
@@ -2217,34 +2245,6 @@
       "image": {
         "wide": "images/s1091-834-wide.webp",
         "square": "images/s1091-834-square.webp",
-        "kind": "ai",
-        "credit": "AI 이미지",
-        "sourceUrl": null,
-        "license": null
-      }
-    },
-    {
-      "id": "s1096-914",
-      "title": "2026년 11월 AI이솦 신규 회원 가입 이벤트",
-      "organizer": "EBS AI이솦",
-      "source": "public",
-      "category": "event",
-      "prize": "네이버페이 포인트 1만 원권 · 100명",
-      "startDate": "2026-11-26",
-      "deadline": "2026-12-16",
-      "deadlineTime": null,
-      "announcementDate": "2026-12-21",
-      "announcementMethod": "12월 21일 공식 이벤트 화면에서 당첨 여부를 확인해요.",
-      "rules": "이벤트 기간에 새로 가입한 회원이 AI이솦을 체험하고 가입 날짜와 첫인상 또는 기대평을 댓글로 남겨요. 응모하기 버튼과 개인정보 이용 동의까지 완료해야 인정돼요. 기존 회원은 참여 대상에서 제외되며 정성스러운 댓글일수록 당첨 확률이 높아진다고 안내돼 있어요. 당첨자는 발표 후 10일 안에 경품 수령 정보를 입력해야 해요.",
-      "referenceUrl": "https://www.ebsai.co.kr/site/cstmrcnter/cstmrEventDetailView.do?bbsId=BBSID_9960&bbscttSn=78559",
-      "entryUrl": null,
-      "announcementUrl": null,
-      "resultUrl": null,
-      "firstPublishedOn": "2026-12-04",
-      "verifiedAt": "2026-12-04",
-      "image": {
-        "wide": "images/s1096-914-wide.webp",
-        "square": "images/s1096-914-square.webp",
         "kind": "ai",
         "credit": "AI 이미지",
         "sourceUrl": null,
