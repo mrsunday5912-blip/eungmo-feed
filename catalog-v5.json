@@ -1,7 +1,7 @@
 {
   "format": "eungmo-toss-v5",
   "review": "ai-double-checked",
-  "updatedAt": "2026-12-11T14:43:45+09:00",
+  "updatedAt": "2026-12-11T16:28:34+09:00",
   "officialHosts": [
     "kosis.kr",
     "www.ganghwa.go.kr",
@@ -250,7 +250,8 @@
     "happyedu.moe.go.kr",
     "kepcoquiz.kr",
     "webzine.smc.seoul.kr",
-    "www.xn--k-9x4fi1oswe54h.com"
+    "www.xn--k-9x4fi1oswe54h.com",
+    "news.jeonnam-gwangju.go.kr"
   ],
   "events": [
     {
@@ -497,6 +498,34 @@
       "image": {
         "wide": "images/eungmo-20261211-pc4046-wide.webp",
         "square": "images/eungmo-20261211-pc4046-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
+    },
+    {
+      "id": "eungmo-20261211-pc4092",
+      "title": "환경교육 구석구석! 환경교육통장 미션투어 이벤트",
+      "organizer": "전남광주통합특별시",
+      "source": "public",
+      "category": "quiz",
+      "prize": "참여하는 이벤트에 따라 경품이 달라요. 세부 내용은 주최 참여 방법 안내를 확인해 주세요.",
+      "startDate": "2026-11-23",
+      "deadline": "2026-12-11",
+      "deadlineTime": null,
+      "announcementDate": "2026-12-16",
+      "announcementMethod": "12월 16일에 발표할 예정이에요.",
+      "rules": "전남광주통합특별시민이 환경교육 통합시스템에서 본인확인 후 회원가입하고 미션투어에 참여해요. 환경교육 거점의 QR코드를 스캔하고 환경 퀴즈에 도전한 뒤 참여폼을 제출해요. 기관 방문이 어려우면 통합시스템의 환경교육 미션으로 참여할 수 있어요. 지도 위에 그림을 표현하는 별도 이벤트와 중복 참여할 수 없어요.",
+      "referenceUrl": "https://news.jeonnam-gwangju.go.kr/gallery.es?mid=a50404010000&bid=0006&b_list=6&act=view&list_no=7144&nPage=1&vlist_no_npage=0&keyField=&orderby=",
+      "entryUrl": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-11",
+      "verifiedAt": "2026-12-11",
+      "image": {
+        "wide": "images/eungmo-20261211-pc4092-wide.webp",
+        "square": "images/eungmo-20261211-pc4092-square.webp",
         "kind": "ai",
         "credit": "AI 이미지",
         "sourceUrl": null,
@@ -1719,34 +1748,6 @@
       "image": {
         "wide": "images/s1152-pc3059-wide.webp",
         "square": "images/s1152-pc3059-square.webp",
-        "kind": "ai",
-        "credit": "AI 이미지",
-        "sourceUrl": null,
-        "license": null
-      }
-    },
-    {
-      "id": "tp-magazine-instagram-follow-2612",
-      "title": "사학연금 매거진 인스타그램 팔로우 이벤트",
-      "organizer": "사학연금공단",
-      "source": "public",
-      "category": "event",
-      "prize": "경품과 당첨 인원은 공식 응모 페이지에서 확인해요.",
-      "startDate": null,
-      "deadline": "2026-12-11",
-      "deadlineTime": null,
-      "announcementDate": null,
-      "announcementMethod": "당첨자 발표 일정과 방법은 공식 응모 페이지 안내를 확인해요.",
-      "rules": "공식 네이버폼에서 참여 방법과 조건을 확인한 뒤 응답을 제출해요.",
-      "referenceUrl": null,
-      "entryUrl": "https://form.naver.com/response/Em6Xr3NvcgY",
-      "announcementUrl": null,
-      "resultUrl": null,
-      "firstPublishedOn": "2026-12-08",
-      "verifiedAt": "2026-12-08",
-      "image": {
-        "wide": "images/tp-magazine-instagram-follow-2612-wide.webp",
-        "square": "images/tp-magazine-instagram-follow-2612-square.webp",
         "kind": "ai",
         "credit": "AI 이미지",
         "sourceUrl": null,
@@ -11340,6 +11341,34 @@
         "square": "images/incheon-2045-plan-survey-square.webp"
       },
       "source": "public"
+    },
+    {
+      "id": "eungmo-20261211-pc4091",
+      "title": "신청주의개선 복지 골든벨 퀴즈 이벤트",
+      "organizer": "한국사회보장정보원",
+      "source": "public",
+      "category": "quiz",
+      "prize": "경품과 당첨 인원은 주최 공지에서 확인해 주세요.",
+      "startDate": null,
+      "deadline": null,
+      "deadlineTime": null,
+      "announcementDate": null,
+      "announcementMethod": "당첨자 발표 일정과 방법은 주최 공지에서 확인해 주세요.",
+      "rules": "주최 공지에서 퀴즈 참여 방법과 참여 조건을 확인해 주세요.",
+      "referenceUrl": "https://www.mohw.go.kr/gallery.es?mid=a10314000000&bid=0015&b_list=12&act=view&list_no=380748&nPage=1&vlist_no_npage=1&keyField=&orderby=&cg_code=",
+      "entryUrl": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-11",
+      "verifiedAt": "2026-12-11",
+      "image": {
+        "wide": "images/eungmo-20261211-pc4091-wide.webp",
+        "square": "images/eungmo-20261211-pc4091-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
     },
     {
       "id": "gyeyang-echo-2026-12-cup-challenge",

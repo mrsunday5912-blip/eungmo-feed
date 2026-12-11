@@ -1,7 +1,7 @@
 {
   "format": "eungmo-toss-v2",
   "review": "ai-double-checked",
-  "updatedAt": "2026-12-11T14:43:45+09:00",
+  "updatedAt": "2026-12-11T16:28:34+09:00",
   "officialHosts": [
     "kosis.kr",
     "www.ganghwa.go.kr",
@@ -250,7 +250,8 @@
     "happyedu.moe.go.kr",
     "kepcoquiz.kr",
     "webzine.smc.seoul.kr",
-    "www.xn--k-9x4fi1oswe54h.com"
+    "www.xn--k-9x4fi1oswe54h.com",
+    "news.jeonnam-gwangju.go.kr"
   ],
   "events": [
     {
@@ -334,6 +335,34 @@
         "credit": "AI 이미지"
       },
       "source": "public"
+    },
+    {
+      "id": "eungmo-20261211-pc4092",
+      "title": "환경교육 구석구석! 환경교육통장 미션투어 이벤트",
+      "organizer": "전남광주통합특별시",
+      "source": "public",
+      "category": "quiz",
+      "prize": "참여하는 이벤트에 따라 경품이 달라요. 세부 내용은 주최 참여 방법 안내를 확인해 주세요.",
+      "startDate": "2026-11-23",
+      "deadline": "2026-12-11",
+      "deadlineTime": null,
+      "announcementDate": "2026-12-16",
+      "announcementMethod": "12월 16일에 발표할 예정이에요.",
+      "rules": "전남광주통합특별시민이 환경교육 통합시스템에서 본인확인 후 회원가입하고 미션투어에 참여해요. 환경교육 거점의 QR코드를 스캔하고 환경 퀴즈에 도전한 뒤 참여폼을 제출해요. 기관 방문이 어려우면 통합시스템의 환경교육 미션으로 참여할 수 있어요. 지도 위에 그림을 표현하는 별도 이벤트와 중복 참여할 수 없어요.",
+      "referenceUrl": "https://news.jeonnam-gwangju.go.kr/gallery.es?mid=a50404010000&bid=0006&b_list=6&act=view&list_no=7144&nPage=1&vlist_no_npage=0&keyField=&orderby=",
+      "entryUrl": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-11",
+      "verifiedAt": "2026-12-11",
+      "image": {
+        "wide": "images/eungmo-20261211-pc4092-wide.webp",
+        "square": "images/eungmo-20261211-pc4092-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
     },
     {
       "id": "gangdong-family-christmas-quiz-2026",
@@ -2217,34 +2246,6 @@
       "image": {
         "wide": "images/s1091-2203-wide.webp",
         "square": "images/s1091-2203-square.webp",
-        "kind": "ai",
-        "credit": "AI 이미지",
-        "sourceUrl": null,
-        "license": null
-      }
-    },
-    {
-      "id": "s1091-834",
-      "title": "EBS 도전 AI이솦 퀴즈쇼 이벤트",
-      "organizer": "EBS",
-      "source": "public",
-      "category": "quiz",
-      "prize": "CU 모바일 상품권 5천원권 + AI이솦 NFC 키링 · 정답자 추첨 100명",
-      "startDate": null,
-      "deadline": "2026-12-16",
-      "deadlineTime": null,
-      "announcementDate": "2026-12-21",
-      "announcementMethod": "12월 21일 이벤트 상세 화면에서 당첨 결과를 확인해요. 개별 공지는 하지 않으며 당첨자는 발표 후 10일 안에 경품 수령 정보를 입력해야 해요.",
-      "rules": "EBS AI이솦에 로그인하고 플랫폼을 둘러본 뒤 퀴즈의 정답을 모두 선택해 제출해요. 참여는 1회이며 제출하기 후 개인정보 이용 동의까지 완료해야 최종 응모돼요. 당첨자는 발표 후 10일 안에 경품 수령 정보를 입력해야 해요.",
-      "referenceUrl": "https://www.ebsai.co.kr/site/cstmrcnter/cstmrEventDetailView.do?bbsId=BBSID_9960&bbscttSn=78560",
-      "entryUrl": "https://www.ebsai.co.kr/site/cstmrcnter/cstmrEventDetailView.do?bbsId=BBSID_9960&bbscttSn=78560",
-      "announcementUrl": null,
-      "resultUrl": null,
-      "firstPublishedOn": "2026-12-04",
-      "verifiedAt": "2026-12-04",
-      "image": {
-        "wide": "images/s1091-834-wide.webp",
-        "square": "images/s1091-834-square.webp",
         "kind": "ai",
         "credit": "AI 이미지",
         "sourceUrl": null,
