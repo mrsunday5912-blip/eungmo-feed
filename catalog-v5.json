@@ -1,7 +1,7 @@
 {
   "format": "eungmo-toss-v5",
   "review": "ai-double-checked",
-  "updatedAt": "2026-12-11T14:22:21+09:00",
+  "updatedAt": "2026-12-11T14:41:55+09:00",
   "officialHosts": [
     "kosis.kr",
     "www.ganghwa.go.kr",
@@ -6921,34 +6921,6 @@
       "image": {
         "wide": "images/s1091-834-wide.webp",
         "square": "images/s1091-834-square.webp",
-        "kind": "ai",
-        "credit": "AI 이미지",
-        "sourceUrl": null,
-        "license": null
-      }
-    },
-    {
-      "id": "s1096-2443",
-      "title": "KSPO 경영가치체계 진단을 위한 2차 국민설문",
-      "organizer": "서울올림픽기념국민체육진흥공단",
-      "source": "public",
-      "category": "survey",
-      "prize": "5천원 상당 커피 쿠폰 · 추첨 200명",
-      "startDate": "2026-12-03",
-      "deadline": "2026-12-16",
-      "deadlineTime": null,
-      "announcementDate": null,
-      "announcementMethod": "발표 일정과 방법은 주최 안내를 확인해 주세요.",
-      "rules": "대한민국 국민 누구나 참여할 수 있어요. 국민체육진흥공단 경영가치체계 진단 2차 국민설문에 답해 제출해요. 약 3분이 걸려요.",
-      "referenceUrl": "https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=19a743dfccbb4e379b49ee225d36f56a",
-      "entryUrl": null,
-      "announcementUrl": null,
-      "resultUrl": null,
-      "firstPublishedOn": "2026-12-11",
-      "verifiedAt": "2026-12-11",
-      "image": {
-        "wide": "images/s1096-2443-wide.webp",
-        "square": "images/s1096-2443-square.webp",
         "kind": "ai",
         "credit": "AI 이미지",
         "sourceUrl": null,
