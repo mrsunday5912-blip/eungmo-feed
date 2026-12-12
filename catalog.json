@@ -1,7 +1,7 @@
 {
   "format": "eungmo-toss-v1",
   "review": "ai-double-checked",
-  "updatedAt": "2026-12-12T13:59:14+09:00",
+  "updatedAt": "2026-12-12T15:12:56+09:00",
   "officialHosts": [
     "kosis.kr",
     "www.ganghwa.go.kr",
@@ -304,6 +304,33 @@
         "square": "images/culture-invitation-716-2026-square.webp",
         "kind": "ai",
         "credit": "AI 이미지"
+      }
+    },
+    {
+      "id": "eungmo-20261212-pc4152",
+      "title": "2026년 고속도로혁신대상 국민심사",
+      "organizer": "한국도로공사",
+      "category": "event",
+      "prize": "모바일 쿠폰 · 추첨 20명",
+      "startDate": "2026-12-07",
+      "deadline": "2026-12-13",
+      "deadlineTime": null,
+      "announcementDate": null,
+      "announcementMethod": "발표 일정과 방법은 주최 안내를 확인해 주세요.",
+      "rules": "국민 누구나 소통24에서 고속도로혁신대상 우수사례를 읽고 세 건을 골라 투표해요.",
+      "referenceUrl": "https://modu.go.kr/fron/jdgmn/jdgmnView.do?menu_id=392&qustnr_id=bdf8e937ee0a40eabb604046e39ccd28",
+      "entryUrl": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-12",
+      "verifiedAt": "2026-12-12",
+      "image": {
+        "wide": "images/eungmo-20261212-pc4152-wide.webp",
+        "square": "images/eungmo-20261212-pc4152-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
       }
     },
     {
@@ -2127,33 +2154,6 @@
       "image": {
         "wide": "images/s1091-907-wide.webp",
         "square": "images/s1091-907-square.webp",
-        "kind": "ai",
-        "credit": "AI 이미지",
-        "sourceUrl": null,
-        "license": null
-      }
-    },
-    {
-      "id": "s1149-seoul-tongkwaehan-hankki-2026",
-      "title": "통쾌한 한끼 식당을 찾아라 시민 참여 이벤트",
-      "organizer": "서울특별시",
-      "category": "event",
-      "prize": "손목닥터9988 포인트(세부 포인트와 지급 기준은 공식 안내 확인)",
-      "startDate": "2026-11-04",
-      "deadline": "2026-12-18",
-      "deadlineTime": "23:59",
-      "announcementDate": null,
-      "announcementMethod": "손목닥터9988 앱에서 2주 이내 확인할 수 있어요.",
-      "rules": "손목닥터9988을 사용하는 서울시민 대상이에요. 손목닥터9988 앱에서 잡곡밥 제공 인증식당을 방문하거나 새로운 식당을 추천해 참여해요. 손목닥터9988 앱 설치가 필요해요.",
-      "referenceUrl": "https://mediahub.seoul.go.kr/missions/2000322",
-      "entryUrl": null,
-      "announcementUrl": null,
-      "resultUrl": null,
-      "firstPublishedOn": "2026-12-08",
-      "verifiedAt": "2026-12-08",
-      "image": {
-        "wide": "images/s1149-seoul-tongkwaehan-hankki-2026-wide.webp",
-        "square": "images/s1149-seoul-tongkwaehan-hankki-2026-square.webp",
         "kind": "ai",
         "credit": "AI 이미지",
         "sourceUrl": null,
