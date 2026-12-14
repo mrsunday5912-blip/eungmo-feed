@@ -1,7 +1,7 @@
 {
   "format": "eungmo-toss-v2",
   "review": "ai-double-checked",
-  "updatedAt": "2026-12-14T08:27:01+09:00",
+  "updatedAt": "2026-12-14T14:27:00+09:00",
   "officialHosts": [
     "kosis.kr",
     "www.ganghwa.go.kr",
@@ -260,35 +260,11 @@
     "busanpa.com",
     "sll.seoul.go.kr",
     "history.seoul.go.kr",
-    "www.thesool.com"
+    "www.thesool.com",
+    "cda.or.kr",
+    "www.kps.co.kr"
   ],
   "events": [
-    {
-      "id": "gangnam-family-survey-2026",
-      "title": "강남구가족센터 다문화가족 프로그램 만족도 및 의견조사",
-      "organizer": "강남구가족센터",
-      "prize": "다이소 모바일 상품권 1만 원 · 추첨 20명",
-      "startDate": null,
-      "deadline": "2026-12-14",
-      "deadlineTime": "10:00",
-      "announcementDate": null,
-      "announcementMethod": "당첨자 발표 일정과 방법은 공고에 공개되지 않았어요.",
-      "rules": "강남구에 거주하는 다문화가족이 대상이에요. 2026년 프로그램 만족도와 2027년 프로그램에 대한 의견을 온라인 설문으로 제출하면 추첨에 응모할 수 있어요. 여러 번 응답해도 추첨에는 한 번만 포함돼요.",
-      "firstPublishedOn": "2026-11-27",
-      "referenceUrl": "https://www.gangnam.go.kr/office/gngfamily/board/gngfamily_program/1491/view.do?mid=gngfamily_program",
-      "announcementUrl": null,
-      "resultUrl": null,
-      "verifiedAt": "2026-11-27",
-      "category": "survey",
-      "entryUrl": "https://forms.gle/8oQT9BjS284SUToPA",
-      "image": {
-        "wide": "images/gangnam-family-survey-2026-wide.webp",
-        "square": "images/gangnam-family-survey-2026-square.webp",
-        "kind": "ai",
-        "credit": "AI 이미지"
-      },
-      "source": "public"
-    },
     {
       "id": "s1096-2411",
       "title": "국립경국대학교 의과대학 설립 확정 축하 퀴즈 이벤트",
@@ -1008,6 +984,34 @@
       }
     },
     {
+      "id": "seoul-history-modern-vol10-quiz-2026",
+      "title": "서울근현대사자료집 제10권 E북 발간 기념 역사 퀴즈 이벤트",
+      "organizer": "서울역사편찬원",
+      "source": "public",
+      "category": "quiz",
+      "prize": "네이버페이 포인트 쿠폰 30,000원 (20명) · 메가MGC커피 음료 (60명)",
+      "startDate": "2026-12-10",
+      "deadline": "2026-12-15",
+      "deadlineTime": null,
+      "announcementDate": "2026-12-17",
+      "announcementMethod": "2026-12-17(목) 서울역사편찬원 인스타그램 계정에서 당첨자를 발표해요.",
+      "rules": "서울역사편찬원 홈페이지에서 서울근현대사자료집 제10권 E북을 읽고 퀴즈의 정답과 정답이 적힌 E북 페이지를 찾아 연결된 네이버폼에 적어 제출하면 추첨에 참여해요. 한 개의 전화번호를 기준으로 당첨자를 추첨해요.",
+      "referenceUrl": "https://history.seoul.go.kr/bbsctt/view.do?bbscttSn=2612100003&key=2210200045",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "entryUrl": "https://form.naver.com/response/kT4wPbhdXG",
+      "firstPublishedOn": "2026-12-14",
+      "verifiedAt": "2026-12-14",
+      "image": {
+        "wide": "images/seoul-history-modern-vol10-quiz-2026-wide.webp",
+        "square": "images/seoul-history-modern-vol10-quiz-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
+    },
+    {
       "id": "siheung-ssoc-winter-friend-follow-2026",
       "title": "[12월] 시흥 쏙(SSOC)과 겨울 찐친 맺기 SNS 팔로우 이벤트",
       "organizer": "시흥시 평생교육원",
@@ -1172,6 +1176,34 @@
         "credit": "AI 이미지"
       },
       "source": "public"
+    },
+    {
+      "id": "cda-2026-website-satisfaction-survey",
+      "title": "2026년도 문화다양성 아카이브 만족도 조사 이벤트",
+      "organizer": "문화다양성아카이브",
+      "source": "public",
+      "category": "survey",
+      "prize": "편의점 기프티콘 1만 원권 (추첨 50명)",
+      "startDate": "2026-12-10",
+      "deadline": "2026-12-16",
+      "deadlineTime": null,
+      "announcementDate": null,
+      "announcementMethod": "당첨자 발표 일정과 방법은 공식 공고 및 설문 폼에 안내되지 않았어요.",
+      "rules": "2026년 문화다양성아카이브 이용자를 대상으로 하며, 공식 공고에 연결된 구글폼에서 누리집 만족도 설문조사를 완료하면 추첨에 응모해요.",
+      "referenceUrl": "https://cda.or.kr/Notice/read/1571",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "entryUrl": "https://docs.google.com/forms/d/e/1FAIpQLSerLAEyACZmmQCwsL4UU8k0Bq9qTXIYQCOuhHRX2GhXT4dVnA/viewform",
+      "firstPublishedOn": "2026-12-14",
+      "verifiedAt": "2026-12-14",
+      "image": {
+        "wide": "images/cda-2026-website-satisfaction-survey-wide.webp",
+        "square": "images/cda-2026-website-satisfaction-survey-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
     },
     {
       "id": "culture-invitation-2032-2026",
@@ -1780,6 +1812,34 @@
       }
     },
     {
+      "id": "kps-shareholder-value-survey-2026",
+      "title": "한전KPS 주주가치 제고를 위한 주주 및 투자자 대상 설문조사",
+      "organizer": "한전KPS",
+      "source": "public",
+      "category": "survey",
+      "prize": "치킨 기프티콘 (무작위 추첨 5명)",
+      "startDate": "2026-12-10",
+      "deadline": "2026-12-17",
+      "deadlineTime": null,
+      "announcementDate": null,
+      "announcementMethod": "당첨자 발표 일정과 방법은 공식 공고에 안내되지 않았어요.",
+      "rules": "한전KPS 주주 및 투자자를 대상으로 진행하며, 공식 공고에 안내된 설문 링크로 접속해 주주가치 제고 활동 만족도 설문에 응답하면 무작위 추첨 대상이 돼요.",
+      "referenceUrl": "https://www.kps.co.kr/web/Board/49404/detailView.do?pageIndex=1&menu=2467",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "entryUrl": "https://datain.co.kr/reply/survey.html?idx=9536",
+      "firstPublishedOn": "2026-12-14",
+      "verifiedAt": "2026-12-14",
+      "image": {
+        "wide": "images/kps-shareholder-value-survey-2026-wide.webp",
+        "square": "images/kps-shareholder-value-survey-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
+    },
+    {
       "id": "s1151c-pc3211",
       "title": "2026년 LGE.COM 가전 트렌드 QUIZ",
       "organizer": "LG전자",
@@ -1801,6 +1861,34 @@
       "image": {
         "wide": "images/s1151c-pc3211-wide.webp",
         "square": "images/s1151c-pc3211-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
+    },
+    {
+      "id": "seoul-2026-best-content-citizen-vote",
+      "title": "시민이 직접 뽑는 SEOUL 2026년 최고의 콘텐츠 온라인 시민투표",
+      "organizer": "서울특별시",
+      "source": "public",
+      "category": "event",
+      "prize": "모바일 커피쿠폰 (추첨 50명)",
+      "startDate": "2026-12-14",
+      "deadline": "2026-12-18",
+      "deadlineTime": "12:00",
+      "announcementDate": null,
+      "announcementMethod": "당첨자 발표 일정과 방법은 공식 공고에 안내되지 않았어요.",
+      "rules": "서울시 정책에 관심 있는 서울시민 누구나 참여할 수 있으며, 2026-12-14 09:00부터 2026-12-18 12:00까지 서울시 엠보팅에서 서울시 공무원이 제작한 올해의 콘텐츠 후보 10건 중 최대 3건에 투표하면 추첨 대상이 돼요.",
+      "referenceUrl": "https://news.seoul.go.kr/gov/archives/582448",
+      "announcementUrl": null,
+      "resultUrl": null,
+      "entryUrl": "https://mvoting.seoul.go.kr/100044",
+      "firstPublishedOn": "2026-12-14",
+      "verifiedAt": "2026-12-14",
+      "image": {
+        "wide": "images/seoul-2026-best-content-citizen-vote-wide.webp",
+        "square": "images/seoul-2026-best-content-citizen-vote-square.webp",
         "kind": "ai",
         "credit": "AI 이미지",
         "sourceUrl": null,
@@ -2140,114 +2228,32 @@
       }
     },
     {
-      "id": "culture-invitation-2033-2026",
-      "title": "문화초대이벤트 클래식 공연 <유예린 피아노 독주회>",
-      "organizer": "한국문화정보원(문화포털)",
-      "source": "public",
+      "id": "sbsplus-solo2-ep2-live-watch-event-2026",
+      "title": "SBS Plus <솔로라서2> 2회 본방송 시청 인증 이벤트",
+      "organizer": "SBS Plus",
+      "source": "company",
       "category": "event",
-      "prize": "12월 29일(화) 19:30 일신홀 공연 초대권 · 10쌍(1인 2매)",
-      "startDate": "2026-12-03",
-      "deadline": "2026-12-20",
+      "prize": "애플 아이폰 18 프로 (1명) · 세포랩 에센스 (10명)",
+      "startDate": "2026-12-14",
+      "deadline": "2026-12-14",
       "deadlineTime": null,
-      "announcementDate": "2026-12-21",
-      "announcementMethod": "2026-12-21 당첨자 발표 예정이에요. 발표 장소는 공고에 안내되지 않았어요.",
-      "rules": "문화포털에 로그인한 뒤 기대평을 남기고 희망 공연일을 선택해 응모해요. 초등학생 이상 관람 가능해요. 경품은 안내된 날짜와 장소의 공연 초대권이며, 선정 방식은 공고에 안내되지 않았어요.",
-      "referenceUrl": "https://culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?menuNo=200010&pblprfrSn=409452",
-      "entryUrl": null,
+      "announcementDate": "2026-12-18",
+      "announcementMethod": "2026-12-18(금) 공식 유튜브 및 SNS에 공지해요.",
+      "rules": "12월 14일(월) 밤 8시 40분부터 본방송 종료 시까지 SBS Plus <솔로라서2> 2회 본방송을 시청하고 게시물의 QR코드 또는 응모 네이버폼을 통해 참여해요. 아이폰 경품의 제세공과금(22%)은 당첨자 본인 부담이며, 선정 방식은 공고에 안내되지 않았어요.",
+      "referenceUrl": "https://programs.sbs.co.kr/plus/solo2/basicinfo/91134",
       "announcementUrl": null,
       "resultUrl": null,
-      "firstPublishedOn": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "entryUrl": "https://form.naver.com/response/JGt4SFpbOj0",
+      "firstPublishedOn": "2026-12-14",
+      "verifiedAt": "2026-12-14",
       "image": {
-        "wide": "images/culture-invitation-2033-2026-wide.webp",
-        "square": "images/culture-invitation-2033-2026-square.webp",
+        "wide": "images/sbsplus-solo2-ep2-live-watch-event-2026-wide.webp",
+        "square": "images/sbsplus-solo2-ep2-live-watch-event-2026-square.webp",
         "kind": "ai",
         "credit": "AI 이미지",
         "sourceUrl": null,
         "license": null
       }
-    },
-    {
-      "title": "음성소식 12월호 퀴즈가 좋아요",
-      "organizer": "음성군",
-      "category": "quiz",
-      "prize": "농협상품권 2만원 상당 · 추첨(당첨 인원 미기재)",
-      "startDate": null,
-      "deadline": "2026-12-20",
-      "deadlineTime": null,
-      "announcementDate": null,
-      "announcementMethod": "2027년 1월호 음성소식에 당첨자를 게재해요.",
-      "rules": "12월호 퀴즈 정답을 지면에 안내된 이메일 또는 우편으로 보내거나 음성군청 홍보실에 직접 제출해요. 성명·주소·연락처를 반드시 적어야 하며, 누락하면 추첨에서 제외돼요. 중복신청은 한 건만 인정해요. 당첨 인원은 안내되지 않았어요.",
-      "referenceUrl": "https://www.eumseong.go.kr/DATA/download/html5_ebook/2026/13/webview/epub/OEBPS/content/images/page00009/backgnd.png",
-      "id": "eumseong-news-2026-12-reader-quiz",
-      "firstPublishedOn": "2026-12-01",
-      "verifiedAt": "2026-12-01",
-      "entryUrl": null,
-      "announcementUrl": null,
-      "resultUrl": null,
-      "image": {
-        "wide": "images/eumseong-news-2026-12-reader-quiz-wide.webp",
-        "square": "images/eumseong-news-2026-12-reader-quiz-square.webp",
-        "kind": "ai",
-        "credit": "AI 이미지"
-      },
-      "source": "public"
-    },
-    {
-      "id": "eungmo-20261212-pc4125",
-      "title": "우체국쇼핑 40주년 SNS 이벤트 축하파티의 비밀퀴즈",
-      "organizer": "한국우편사업진흥원",
-      "source": "public",
-      "category": "quiz",
-      "prize": "답례 온라인상품권 3천원권 · 40명",
-      "startDate": "2026-12-07",
-      "deadline": "2026-12-20",
-      "deadlineTime": null,
-      "announcementDate": "2026-12-23",
-      "announcementMethod": "당첨자에게 개별 안내할 예정이에요.",
-      "rules": "우체국쇼핑 40주년 비밀 퀴즈 두 문제에 참여해요. 공식 소통24 공지에서 안내하는 참여 방법에 따라 정답을 제출해요.",
-      "referenceUrl": "https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=a8d4cb77f0d147daa1d104cc8f253916",
-      "entryUrl": null,
-      "announcementUrl": null,
-      "resultUrl": null,
-      "firstPublishedOn": "2026-12-12",
-      "verifiedAt": "2026-12-12",
-      "image": {
-        "wide": "images/eungmo-20261212-pc4125-wide.webp",
-        "square": "images/eungmo-20261212-pc4125-square.webp",
-        "kind": "ai",
-        "credit": "AI 이미지",
-        "sourceUrl": null,
-        "license": null
-      }
-    },
-    {
-      "id": "geoje-together-223-2026-12-feedback",
-      "title": "함께거제 223호(2026년 12월호) 독자의견",
-      "organizer": "경상남도 거제시",
-      "category": "survey",
-      "prize": "치킨+콜라세트 교환권 · 추첨 5명",
-      "startDate": null,
-      "deadline": "2026-12-20",
-      "deadlineTime": null,
-      "announcementDate": null,
-      "announcementMethod": "정확한 발표일과 발표 방법은 공식 참여 안내에 기재되지 않았어요.",
-      "rules": "이번 호를 보고 좋았던 점·아쉬웠던 점·앞으로 다뤘으면 하는 내용을 자유롭게 적어요. 우편·지면에 안내된 이메일 또는 QR코드 온라인으로 참여해요. 이름·주소·연락처(또는 메일주소)와 개인정보수집동의서를 작성해요. 매월 20일 마감이며 소인·도착 기준과 마감시각은 안내되지 않았어요. 독자의견 참여자 중 5명을 추첨해 치킨+콜라세트 교환권을 줘요. 경품 브랜드와 금액은 안내되지 않았어요.",
-      "referenceUrl": "https://ebookcontents.geoje.go.kr/contents/0/0VN/0VNNM0QRM0QJ/raw/%EA%B1%B0%EC%A0%9C%EC%8B%9C_%EC%8B%9C%EC%A0%95%EC%86%8C%EC%8B%9D%EC%A7%80_2026%EB%85%84%2012%EC%9B%94%ED%98%B8_web.pdf#page=57&corner=feedback",
-      "entryUrl": null,
-      "announcementUrl": null,
-      "resultUrl": null,
-      "firstPublishedOn": "2026-12-02",
-      "verifiedAt": "2026-12-02",
-      "image": {
-        "wide": "images/geoje-together-223-2026-12-feedback-wide.webp",
-        "square": "images/geoje-together-223-2026-12-feedback-square.webp",
-        "kind": "ai",
-        "credit": "AI 이미지",
-        "sourceUrl": null,
-        "license": null
-      },
-      "source": "public"
     },
     {
       "id": "sople-gyoyangi-lab-best-comment-2026",
@@ -2489,6 +2495,9 @@
     ],
     "동서식품": [
       "www.happymaxim.com"
+    ],
+    "SBS Plus": [
+      "programs.sbs.co.kr"
     ]
   }
 }
