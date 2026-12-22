@@ -1,7 +1,7 @@
 {
   "format": "eungmo-toss-v4",
   "review": "ai-double-checked",
-  "updatedAt": "2026-12-22T09:29:54+09:00",
+  "updatedAt": "2026-12-22T14:22:21+09:00",
   "officialHosts": [
     "kosis.kr",
     "www.ganghwa.go.kr",
@@ -294,7 +294,8 @@
     "1894.or.kr",
     "www.namuk.or.kr",
     "foodlife-edu.or.kr",
-    "www.kofice.or.kr"
+    "www.kofice.or.kr",
+    "www.sangjumind.org"
   ],
   "events": [
     {
@@ -403,6 +404,34 @@
       "image": {
         "wide": "images/eungmo-20261220-vm2842-wide.webp",
         "square": "images/eungmo-20261220-vm2842-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
+    },
+    {
+      "id": "eungmo-20261222-vm2155",
+      "title": "2026 마음 어워즈 올해의 나에게 주는 상",
+      "organizer": "상주시정신건강복지센터",
+      "source": "public",
+      "category": "event",
+      "prize": "파리바게뜨 3천 원 교환권 · 추첨 20명",
+      "startDate": "2026-12-01",
+      "deadline": "2026-12-22",
+      "deadlineTime": "23:59",
+      "announcementDate": "2026-12-23",
+      "announcementMethod": "17시에 개별 연락과 센터 홈페이지·인스타그램으로 안내해요.",
+      "rules": "상주시민과 상주시 생활권자가 참여할 수 있어요. 올해 마음건강 경험, 자신에게 주는 상의 이름과 이유, 새해 마음건강 약속을 작성해 공식 안내의 폼으로 제출해요. 1인 1회 참여할 수 있어요.",
+      "referenceUrl": "https://www.sangjumind.org/sub.php?idx=83&menukey=33&mode=view",
+      "entryUrl": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "image": {
+        "wide": "images/eungmo-20261222-vm2155-wide.webp",
+        "square": "images/eungmo-20261222-vm2155-square.webp",
         "kind": "ai",
         "credit": "AI 이미지",
         "sourceUrl": null,
@@ -2122,32 +2151,6 @@
         "kind": "ai",
         "credit": "AI 이미지"
       }
-    },
-    {
-      "id": "incheon-2045-plan-survey",
-      "title": "2045년 인천도시기본계획 및 생활권계획 시민의견 수렴",
-      "organizer": "인천광역시",
-      "category": "survey",
-      "startDate": "2026-08-18",
-      "deadline": "2027-07-31",
-      "deadlineTime": "18:00",
-      "announcementDate": null,
-      "announcementMethod": "공고에서 발표 일정과 방법을 안내하지 않았어요.",
-      "prize": "모바일 기프티콘 5천 원 상당 · 추첨",
-      "rules": "인천시민이 생활권별 시설과 도시서비스에 관한 설문에 참여해요. 설문을 마친 참여자 중에서 추첨해요.",
-      "referenceUrl": "https://www.incheon.go.kr/cool/COOL070002/view?qestnarNo=1298&srchSttus=",
-      "entryUrl": "https://www.incheon.go.kr/cool/COOL070002/privacy?qestnarNo=1298&complete=CREATE",
-      "announcementUrl": null,
-      "resultUrl": null,
-      "firstPublishedOn": "2026-11-27",
-      "verifiedAt": "2026-11-27",
-      "image": {
-        "kind": "ai",
-        "credit": "AI 이미지",
-        "wide": "images/incheon-2045-plan-survey-wide.webp",
-        "square": "images/incheon-2045-plan-survey-square.webp"
-      },
-      "source": "public"
     },
     {
       "id": "s1091-2297",
