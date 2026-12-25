@@ -1,7 +1,7 @@
 {
   "format": "eungmo-toss-v4",
   "review": "ai-double-checked",
-  "updatedAt": "2026-12-25T11:03:10+09:00",
+  "updatedAt": "2026-12-25T20:24:46+09:00",
   "officialHosts": [
     "kosis.kr",
     "www.ganghwa.go.kr",
@@ -350,7 +350,13 @@
     "www.samsung.com",
     "blog.bizppurio.com",
     "ksurv.kr",
-    "greentrust.or.kr"
+    "greentrust.or.kr",
+    "english.seoul.go.kr",
+    "www.365mc.co.kr",
+    "www.asan.go.kr",
+    "www.isaac-toast.co.kr",
+    "www.istans.or.kr",
+    "www.nuc.co.kr"
   ],
   "events": [
     {
@@ -632,6 +638,26 @@
       }
     },
     {
+      "id": "eungmo-20261225-vm2031",
+      "title": "2026 커진 옷 기부캠페인 (인스타그램 인증 챌린지)",
+      "organizer": "365mc",
+      "prize": "공식 페이지에서 확인",
+      "rules": "체중 감량으로 커진 옷을 가까운 365mc 지점에 기부하고 공식 안내에 따라 인스타그램 인증 챌린지(@365mc_jibang2)에 참여해요. 일반인도 참여 가능해요.",
+      "source": "public",
+      "category": "event",
+      "startDate": "2026-11-16",
+      "deadline": "2026-12-26",
+      "deadlineTime": null,
+      "announcementDate": null,
+      "announcementMethod": "공식 페이지에서 발표 방법 확인",
+      "referenceUrl": "https://www.365mc.co.kr/v2/intro/notice/view/5608",
+      "entryUrl": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-25",
+      "verifiedAt": "2026-12-25"
+    },
+    {
       "title": "수소안전뮤지엄 포토리뷰 이벤트",
       "organizer": "한국가스안전공사 수소안전뮤지엄",
       "category": "event",
@@ -712,6 +738,26 @@
         "sourceUrl": null,
         "license": null
       }
+    },
+    {
+      "id": "eungmo-20261225-vm1984",
+      "title": "맑은공기챌린지 (#맑공챌)",
+      "organizer": "기후에너지환경부",
+      "prize": "스마트워치(3명) · 텀블러(5명) · 네이버페이 5천 원(100명)",
+      "rules": "일상 속 기후시민약속 4가지 중 1개 이상을 실천하고 사진 또는 영상을 촬영해 #맑공챌 해시태그와 함께 SNS에 올린 뒤, 공식 공고에 안내된 구글폼으로 게시물 링크를 제출해요.",
+      "source": "public",
+      "category": "event",
+      "startDate": "2026-11-25",
+      "deadline": "2026-12-27",
+      "deadlineTime": null,
+      "announcementDate": "2027-01-04",
+      "announcementMethod": "2027년 1월 4일 발표 예정이에요.",
+      "referenceUrl": "https://www.airkorea.or.kr/portal/web/board/10/7392/?pMENU_NO=165",
+      "entryUrl": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-25",
+      "verifiedAt": "2026-12-25"
     },
     {
       "id": "ijto-jeju-data-quiz-2026-12",
@@ -1121,34 +1167,6 @@
       "image": {
         "wide": "images/eungmo-20261222-vm12031-wide.webp",
         "square": "images/eungmo-20261222-vm12031-square.webp",
-        "kind": "ai",
-        "credit": "AI 이미지",
-        "sourceUrl": null,
-        "license": null
-      }
-    },
-    {
-      "id": "eungmo-20261222-vm12032",
-      "title": "2026 해외한류실태조사 만족도 조사",
-      "organizer": "한국국제문화교류진흥원",
-      "source": "public",
-      "category": "survey",
-      "prize": "커피 기프티콘 5천 원권 · 100명",
-      "startDate": "2026-12-11",
-      "deadline": "2026-12-31",
-      "deadlineTime": null,
-      "announcementDate": null,
-      "announcementMethod": "발표 일정과 방법은 공식 응모 페이지에서 확인해요.",
-      "rules": "해외한류실태조사 보고서 이용자가 공식 공지의 만족도 조사 바로가기 또는 QR코드를 통해 보고서 만족도 설문에 참여해요.",
-      "referenceUrl": "https://www.kofice.or.kr/www/bbs/view.do?bbsSn=55697&mnucd=102&scBbsMngSn=1",
-      "entryUrl": "https://www.kofice.or.kr/www/bbs/view.do?bbsSn=55697&mnucd=102&scBbsMngSn=1",
-      "announcementUrl": null,
-      "resultUrl": null,
-      "firstPublishedOn": "2026-12-22",
-      "verifiedAt": "2026-12-22",
-      "image": {
-        "wide": "images/eungmo-20261222-vm12032-wide.webp",
-        "square": "images/eungmo-20261222-vm12032-square.webp",
         "kind": "ai",
         "credit": "AI 이미지",
         "sourceUrl": null,
@@ -2342,34 +2360,6 @@
       "resultUrl": null,
       "firstPublishedOn": "2026-12-25",
       "verifiedAt": "2026-12-25"
-    },
-    {
-      "id": "eungmo-20261222-vm12033",
-      "title": "상미당 뉴스룸 가로세로 낱말 퍼즐 이벤트",
-      "organizer": "상미당 뉴스룸",
-      "source": "company",
-      "category": "quiz",
-      "prize": "해피콘 1만 원권 10명 · 해피콘 2만 원권 5명 · 해피 폭탄 패키지 3명",
-      "startDate": null,
-      "deadline": "2026-12-31",
-      "deadlineTime": null,
-      "announcementDate": null,
-      "announcementMethod": "발표 일정과 방법은 공식 응모 페이지에서 확인해요.",
-      "rules": "공식 뉴스룸의 가로세로 낱말 퍼즐을 풀어 참여해요.",
-      "referenceUrl": "https://www.smdnewsroom.co.kr/spc-event-2026-1210/",
-      "entryUrl": null,
-      "announcementUrl": null,
-      "resultUrl": null,
-      "firstPublishedOn": "2026-12-22",
-      "verifiedAt": "2026-12-22",
-      "image": {
-        "wide": "images/eungmo-20261222-vm12033-wide.webp",
-        "square": "images/eungmo-20261222-vm12033-square.webp",
-        "kind": "ai",
-        "credit": "AI 이미지",
-        "sourceUrl": null,
-        "license": null
-      }
     },
     {
       "id": "legoland-winter-follow-2026",
