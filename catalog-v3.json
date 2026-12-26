@@ -1,7 +1,7 @@
 {
   "format": "eungmo-toss-v3",
   "review": "ai-double-checked",
-  "updatedAt": "2026-12-26T14:26:28+09:00",
+  "updatedAt": "2026-12-26T20:22:52+09:00",
   "officialHosts": [
     "kosis.kr",
     "www.ganghwa.go.kr",
@@ -385,7 +385,9 @@
     "mba.knou.ac.kr",
     "www.mmca.go.kr",
     "www.musinsa.com",
-    "sabo.samchully.co.kr"
+    "sabo.samchully.co.kr",
+    "earth-event-2026-mbv4.vercel.app",
+    "haevichibluepost.com"
   ],
   "events": [
     {
@@ -1641,46 +1643,6 @@
       "verifiedAt": "2026-12-25"
     },
     {
-      "id": "eungmo-20261225-vm16844",
-      "title": "HP 옴니북 5 에어 AI 14-mh0276TU 노트북 체험단",
-      "organizer": "다나와(커넥트웨이브)",
-      "prize": "노트북 대여 체험(리뷰 후 회수) + 원고료 네이버페이 10만원 · 1명",
-      "rules": "다나와 로그인 후 체험단 신청. 당첨 시 블로그 등 리뷰 3건 작성 필요. · 로그인·인증: 사이트로그인",
-      "source": "company",
-      "category": "event",
-      "startDate": null,
-      "deadline": "2026-12-28",
-      "deadlineTime": null,
-      "announcementDate": null,
-      "announcementMethod": "공식 페이지에서 발표 방법 확인",
-      "referenceUrl": "https://event.danawa.com/mobile/hp_261224",
-      "entryUrl": null,
-      "announcementUrl": null,
-      "resultUrl": null,
-      "firstPublishedOn": "2026-12-25",
-      "verifiedAt": "2026-12-25"
-    },
-    {
-      "id": "eungmo-20261225-vm16845",
-      "title": "아이젠 인클린R 클래식 IB-7900RN 비데 체험단",
-      "organizer": "아이젠(다나와)",
-      "prize": "비데 제품 제공(자가 설치, 설치비 미지원) · 10명",
-      "rules": "다나와 로그인 후 체험단 신청. 당첨 시 블로그 등 리뷰 3건 작성 필요. · 로그인·인증: 사이트로그인",
-      "source": "company",
-      "category": "event",
-      "startDate": null,
-      "deadline": "2026-12-28",
-      "deadlineTime": null,
-      "announcementDate": null,
-      "announcementMethod": "공식 페이지에서 발표 방법 확인",
-      "referenceUrl": "https://event.danawa.com/mobile/izen_261224",
-      "entryUrl": null,
-      "announcementUrl": null,
-      "resultUrl": null,
-      "firstPublishedOn": "2026-12-25",
-      "verifiedAt": "2026-12-25"
-    },
-    {
       "id": "eungmo-20261225-vm16870",
       "title": "『꼬마 흡혈귀 21』 시리즈 알림 신청 + 기대평 이벤트",
       "organizer": "예스24",
@@ -2375,6 +2337,46 @@
         "sourceUrl": null,
         "license": null
       }
+    },
+    {
+      "id": "eungmo-20261224-vm15828",
+      "title": "<겨울 고양이> 한줄평 이벤트",
+      "organizer": "알라딘",
+      "prize": "적립금 1,000원 · 100명",
+      "rules": "<겨울 고양이> 한줄평을 남깁니다. 회원정보에 주소가 있어야 하고, 적립금은 본인인증한 회원에게 지급됩니다. · 로그인·인증: 본인인증",
+      "source": "company",
+      "category": "event",
+      "startDate": null,
+      "deadline": "2026-12-31",
+      "deadlineTime": null,
+      "announcementDate": null,
+      "announcementMethod": "공식 페이지에서 발표 방법 확인",
+      "referenceUrl": "https://www.aladin.co.kr/events/wevent.aspx?EventId=319851",
+      "entryUrl": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-24",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "eungmo-20261224-vm15846",
+      "title": "[오늘의 한국문학] 12월 리뷰 이벤트",
+      "organizer": "알라딘",
+      "prize": "적립금 2천 원 · 50명",
+      "rules": "대상 도서의 리뷰를 500자 이상 작성합니다.",
+      "source": "company",
+      "category": "event",
+      "startDate": null,
+      "deadline": "2026-12-31",
+      "deadlineTime": null,
+      "announcementDate": null,
+      "announcementMethod": "공식 페이지에서 발표 방법 확인",
+      "referenceUrl": "https://www.aladin.co.kr/events/wevent.aspx?EventId=319018",
+      "entryUrl": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-24",
+      "verifiedAt": "2026-12-24"
     }
   ],
   "companyHosts": {

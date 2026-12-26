@@ -1,7 +1,7 @@
 {
   "format": "eungmo-toss-v1",
   "review": "ai-double-checked",
-  "updatedAt": "2026-12-26T14:26:28+09:00",
+  "updatedAt": "2026-12-26T20:22:52+09:00",
   "officialHosts": [
     "kosis.kr",
     "www.ganghwa.go.kr",
@@ -385,7 +385,9 @@
     "mba.knou.ac.kr",
     "www.mmca.go.kr",
     "www.musinsa.com",
-    "sabo.samchully.co.kr"
+    "sabo.samchully.co.kr",
+    "earth-event-2026-mbv4.vercel.app",
+    "haevichibluepost.com"
   ],
   "events": [
     {
