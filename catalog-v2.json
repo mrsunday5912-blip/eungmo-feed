@@ -1,7 +1,7 @@
 {
   "format": "eungmo-toss-v2",
   "review": "ai-double-checked",
-  "updatedAt": "2026-12-26T20:22:52+09:00",
+  "updatedAt": "2026-12-27T08:29:36+09:00",
   "officialHosts": [
     "kosis.kr",
     "www.ganghwa.go.kr",
@@ -387,55 +387,26 @@
     "www.musinsa.com",
     "sabo.samchully.co.kr",
     "earth-event-2026-mbv4.vercel.app",
-    "haevichibluepost.com"
+    "haevichibluepost.com",
+    "event.kyobobook.co.kr",
+    "www.threads.com",
+    "edu.kocca.kr",
+    "www.ulsannamgu.go.kr",
+    "gsis.kwdi.re.kr",
+    "xmasncarmeet.com",
+    "www.dongwonmall.com",
+    "news.lguplus.com",
+    "m.oliveyoung.co.kr",
+    "ro.gnjoy.com",
+    "www.davichmarket.com",
+    "kakaomap.tistory.com",
+    "books.nl.go.kr",
+    "nodam.kr",
+    "events.fconline.nexon.com",
+    "lod.nexon.com",
+    "www.mbest.co.kr"
   ],
   "events": [
-    {
-      "id": "eungmo-20261225-vm2031",
-      "title": "2026 커진 옷 기부캠페인 (인스타그램 인증 챌린지)",
-      "organizer": "365mc",
-      "prize": "공식 페이지에서 확인",
-      "rules": "체중 감량으로 커진 옷을 가까운 365mc 지점에 기부하고 공식 안내에 따라 인스타그램 인증 챌린지(@365mc_jibang2)에 참여해요. 일반인도 참여 가능해요.",
-      "source": "public",
-      "category": "event",
-      "startDate": "2026-11-16",
-      "deadline": "2026-12-26",
-      "deadlineTime": null,
-      "announcementDate": null,
-      "announcementMethod": "공식 페이지에서 발표 방법 확인",
-      "referenceUrl": "https://www.365mc.co.kr/v2/intro/notice/view/5608",
-      "entryUrl": null,
-      "announcementUrl": null,
-      "resultUrl": null,
-      "firstPublishedOn": "2026-12-25",
-      "verifiedAt": "2026-12-25"
-    },
-    {
-      "title": "수소안전뮤지엄 포토리뷰 이벤트",
-      "organizer": "한국가스안전공사 수소안전뮤지엄",
-      "category": "event",
-      "prize": "2027 수소 달력 & 스티커 세트",
-      "startDate": "2026-11-18",
-      "deadline": "2026-12-26",
-      "deadlineTime": null,
-      "announcementDate": null,
-      "announcementMethod": "현장 안내데스크에 작성한 포토리뷰를 보여주고 경품을 받아요.",
-      "rules": "네이버 예약으로 방문한 개인 관람객이 대상이에요. 관람은 무료이며, 현장에서 도슨트 투어에 참여해야 해요. 네이버 플레이스에 텍스트 30자와 사진 3장 또는 영상 1개 이상의 포토리뷰를 작성한 뒤 안내데스크에 보여줘요. 경품은 참여한 인원에 맞춰 증정해요.",
-      "referenceUrl": "https://www.eumseong.go.kr/DATA/download/html5_ebook/2026/13/webview/epub/OEBPS/content/images/page00011/backgnd.png",
-      "id": "hydrogen-safety-museum-photo-review-2026",
-      "firstPublishedOn": "2026-12-01",
-      "verifiedAt": "2026-12-01",
-      "entryUrl": null,
-      "announcementUrl": null,
-      "resultUrl": null,
-      "image": {
-        "wide": "images/hydrogen-safety-museum-photo-review-2026-wide.webp",
-        "square": "images/hydrogen-safety-museum-photo-review-2026-square.webp",
-        "kind": "ai",
-        "credit": "AI 이미지"
-      },
-      "source": "public"
-    },
     {
       "id": "culture-invitation-2031-2026",
       "title": "문화초대이벤트 공연 <최예인 피아노 독주회>",
@@ -1059,54 +1030,6 @@
       }
     },
     {
-      "id": "eungmo-20261225-vm16860",
-      "title": "<내신 5등급제 고교학점제 통합수능의 사용설명서> 기대평 이벤트",
-      "organizer": "알라딘",
-      "prize": "아메리카노 기프티콘 · 10명",
-      "rules": "이벤트 페이지에 연결된 구글폼으로 기대평 제출. 회원정보에 주소가 있어야 추첨 대상. · 로그인·인증: 사이트로그인",
-      "source": "company",
-      "category": "event",
-      "startDate": null,
-      "deadline": "2026-12-26",
-      "deadlineTime": null,
-      "announcementDate": null,
-      "announcementMethod": "공식 페이지에서 발표 방법 확인",
-      "referenceUrl": "https://www.aladin.co.kr/events/wevent.aspx?EventId=318650",
-      "entryUrl": null,
-      "announcementUrl": null,
-      "resultUrl": null,
-      "firstPublishedOn": "2026-12-25",
-      "verifiedAt": "2026-12-25"
-    },
-    {
-      "id": "kumon-workman-free-trial-2026",
-      "title": "구몬학습·워크맨 무료체험 경품 이벤트",
-      "organizer": "교원구몬",
-      "prize": "아이패드 에어 11형 1명 · 에어팟 프로 2명 · 네이버페이 5만원 10명 · 투썸플레이스 아메리카노 200명 추첨",
-      "startDate": "2026-11-27",
-      "deadline": "2026-12-26",
-      "deadlineTime": null,
-      "announcementDate": null,
-      "announcementMethod": "2027년 1월 둘째 주에 발표해요. 정확한 날짜는 공고에 안내되지 않았어요. 모바일 쿠폰은 체험 신청 때 입력한 번호로 보내요.",
-      "rules": "이 이벤트 페이지의 무료체험 신청하기 버튼으로 신청하고 선생님과 무료체험을 완료하면 자동 응모돼요. 신청만 하고 체험을 마치지 않으면 제외되며 다른 홈페이지·앱·전화 경로의 신청도 추첨 대상에서 제외돼요. 같은 가구·휴대폰 번호의 중복 신청은 1회로 인정해요. 5만원 초과 경품의 제세공과금은 교원구몬이 부담하며 실물 경품 당첨자는 신분 확인 절차가 있어요.",
-      "referenceUrl": "https://www.kumon.co.kr/event/kumonpackage",
-      "announcementUrl": null,
-      "resultUrl": null,
-      "entryUrl": null,
-      "firstPublishedOn": "2026-12-02",
-      "verifiedAt": "2026-12-02",
-      "category": "event",
-      "source": "company",
-      "image": {
-        "wide": "images/kumon-workman-free-trial-2026-wide.webp",
-        "square": "images/kumon-workman-free-trial-2026-square.webp",
-        "kind": "ai",
-        "credit": "AI 이미지",
-        "sourceUrl": null,
-        "license": null
-      }
-    },
-    {
       "id": "dayu-instagram-follow-friends-2026",
       "title": "다유 올해 가기 전에 우리 친구해유 이벤트",
       "organizer": "다유",
@@ -1491,6 +1414,46 @@
       "verifiedAt": "2026-12-25"
     },
     {
+      "id": "eungmo-20261227-vm19601",
+      "title": "2027 에듀윌 위생사 한줄평 이벤트",
+      "organizer": "예스24(에듀윌)",
+      "prize": "공식 페이지에서 확인",
+      "rules": "공식 페이지에서 참여 방법 확인",
+      "source": "company",
+      "category": "event",
+      "startDate": null,
+      "deadline": "2026-12-27",
+      "deadlineTime": null,
+      "announcementDate": null,
+      "announcementMethod": "공식 페이지에서 발표 방법 확인",
+      "referenceUrl": "https://event.yes24.com/detail?eventNo=279335",
+      "entryUrl": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-27",
+      "verifiedAt": "2026-12-27"
+    },
+    {
+      "id": "eungmo-20261227-vm19605",
+      "title": "[사계절] 《모두를 위한 에너지 전환》 출간 기념 적립금 퀴즈 이벤트",
+      "organizer": "예스24(사계절)",
+      "prize": "공식 페이지에서 확인",
+      "rules": "공식 페이지에서 참여 방법 확인",
+      "source": "company",
+      "category": "quiz",
+      "startDate": null,
+      "deadline": "2026-12-27",
+      "deadlineTime": null,
+      "announcementDate": null,
+      "announcementMethod": "공식 페이지에서 발표 방법 확인",
+      "referenceUrl": "https://event.yes24.com/template?eventNo=278695",
+      "entryUrl": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-27",
+      "verifiedAt": "2026-12-27"
+    },
+    {
       "id": "eungmo-20261224-vm15811",
       "title": "COLORFUL BATTLE-AX B850M-PLUS S WIFI7 V14 도우정보 룰렛",
       "organizer": "도우정보",
@@ -1661,6 +1624,26 @@
       "resultUrl": null,
       "firstPublishedOn": "2026-12-25",
       "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "eungmo-20261227-vm19606",
+      "title": "[시리즈 알림] 『꼬마 흡혈귀 21』 시리즈 완결 : 시리즈 알림 신청 + 기대평",
+      "organizer": "예스24",
+      "prize": "공식 페이지에서 확인",
+      "rules": "공식 페이지에서 참여 방법 확인",
+      "source": "company",
+      "category": "event",
+      "startDate": null,
+      "deadline": "2026-12-28",
+      "deadlineTime": null,
+      "announcementDate": null,
+      "announcementMethod": "공식 페이지에서 발표 방법 확인",
+      "referenceUrl": "https://event.yes24.com/template?eventNo=279376",
+      "entryUrl": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-27",
+      "verifiedAt": "2026-12-27"
     },
     {
       "id": "eungmo-20261224-vm15797",
@@ -2019,6 +2002,26 @@
       "verifiedAt": "2026-12-25"
     },
     {
+      "id": "eungmo-20261227-vm19600",
+      "title": "안녕이라 그랬어와 함께 읽기 좋은 책 추천 시 적립금",
+      "organizer": "알라딘",
+      "prize": "공식 페이지에서 확인",
+      "rules": "공식 페이지에서 참여 방법 확인",
+      "source": "company",
+      "category": "event",
+      "startDate": null,
+      "deadline": "2026-12-29",
+      "deadlineTime": null,
+      "announcementDate": null,
+      "announcementMethod": "공식 페이지에서 발표 방법 확인",
+      "referenceUrl": "https://www.aladin.co.kr/events/wevent.aspx?EventId=317624",
+      "entryUrl": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-27",
+      "verifiedAt": "2026-12-27"
+    },
+    {
       "id": "eungmo-20261225-vm15835",
       "title": "<끝내 삶이 그 질문에 답하리라> 말자할매 고민 상담소 이벤트",
       "organizer": "알라딘",
@@ -2157,6 +2160,26 @@
       "resultUrl": null,
       "firstPublishedOn": "2026-12-25",
       "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "eungmo-20261227-vm19607",
+      "title": "『좋은 옷이야』 출간 기대평 이벤트",
+      "organizer": "예스24",
+      "prize": "공식 페이지에서 확인",
+      "rules": "공식 페이지에서 참여 방법 확인",
+      "source": "company",
+      "category": "event",
+      "startDate": null,
+      "deadline": "2026-12-30",
+      "deadlineTime": null,
+      "announcementDate": null,
+      "announcementMethod": "공식 페이지에서 발표 방법 확인",
+      "referenceUrl": "https://event.yes24.com/detail?eventNo=278856",
+      "entryUrl": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-27",
+      "verifiedAt": "2026-12-27"
     },
     {
       "id": "eungmo-20261225-vm16867",
@@ -2357,26 +2380,6 @@
       "resultUrl": null,
       "firstPublishedOn": "2026-12-24",
       "verifiedAt": "2026-12-24"
-    },
-    {
-      "id": "eungmo-20261224-vm15846",
-      "title": "[오늘의 한국문학] 12월 리뷰 이벤트",
-      "organizer": "알라딘",
-      "prize": "적립금 2천 원 · 50명",
-      "rules": "대상 도서의 리뷰를 500자 이상 작성합니다.",
-      "source": "company",
-      "category": "event",
-      "startDate": null,
-      "deadline": "2026-12-31",
-      "deadlineTime": null,
-      "announcementDate": null,
-      "announcementMethod": "공식 페이지에서 발표 방법 확인",
-      "referenceUrl": "https://www.aladin.co.kr/events/wevent.aspx?EventId=319018",
-      "entryUrl": null,
-      "announcementUrl": null,
-      "resultUrl": null,
-      "firstPublishedOn": "2026-12-24",
-      "verifiedAt": "2026-12-24"
     }
   ],
   "companyHosts": {
@@ -2523,6 +2526,36 @@
     ],
     "제이씨현시스템(다나와)": [
       "event.danawa.com"
+    ],
+    "예스24(에듀윌)": [
+      "event.yes24.com"
+    ],
+    "예스24X다산북스": [
+      "event.yes24.com"
+    ],
+    "예스24(사계절)": [
+      "event.yes24.com"
+    ],
+    "예스24(미래엔아이세움)": [
+      "event.yes24.com"
+    ],
+    "예스24(다른어린이)": [
+      "event.yes24.com"
+    ],
+    "예스24(박문각)": [
+      "event.yes24.com"
+    ],
+    "예스24(다산어린이)": [
+      "event.yes24.com"
+    ],
+    "예스24(공단기)": [
+      "event.yes24.com"
+    ],
+    "예스24(돌베개)": [
+      "event.yes24.com"
+    ],
+    "예스24·길벗스쿨": [
+      "event.yes24.com"
     ]
   }
 }
