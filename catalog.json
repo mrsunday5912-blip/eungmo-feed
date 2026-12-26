@@ -1,7 +1,7 @@
 {
   "format": "eungmo-toss-v1",
   "review": "ai-double-checked",
-  "updatedAt": "2026-12-26T08:27:36+09:00",
+  "updatedAt": "2026-12-26T14:26:28+09:00",
   "officialHosts": [
     "kosis.kr",
     "www.ganghwa.go.kr",
@@ -384,7 +384,8 @@
     "tongsangnews.kr",
     "mba.knou.ac.kr",
     "www.mmca.go.kr",
-    "www.musinsa.com"
+    "www.musinsa.com",
+    "sabo.samchully.co.kr"
   ],
   "events": [
     {
@@ -503,6 +504,25 @@
       "resultUrl": null,
       "firstPublishedOn": "2026-12-25",
       "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "eungmo-20261226-vm11046",
+      "title": "2026 서울특별시 외국어 공식 웹사이트 만족도 조사",
+      "organizer": "서울특별시",
+      "category": "survey",
+      "prize": "USD 10 상당 e-기프트카드(아마존·티몰·쇼피·패밀리마트·AU PAY 중 선택) · 추첨 150명",
+      "startDate": "2026-12-21",
+      "deadline": "2026-12-27",
+      "deadlineTime": null,
+      "announcementDate": "2026-12-31",
+      "announcementMethod": "당첨자 발표일은 2026년 12월 31일이며 세부 안내 방법은 공식 페이지에서 확인해 주세요.",
+      "rules": "서울특별시 영문 공식 웹사이트의 2026 이용자 만족도 설문에 응답해 제출하면 참여자 중 150명을 추첨해 미화 10달러 상당 온라인 기프트카드를 드려요.",
+      "referenceUrl": "https://english.seoul.go.kr/user-satisfaction-survey-for-seouls-official-foreign-language-website-2026/",
+      "entryUrl": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-26",
+      "verifiedAt": "2026-12-26"
     },
     {
       "id": "ijto-jeju-data-quiz-2026-12",
