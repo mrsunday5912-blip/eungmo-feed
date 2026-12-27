@@ -1,7 +1,7 @@
 {
   "format": "eungmo-toss-v1",
   "review": "ai-double-checked",
-  "updatedAt": "2026-12-27T08:29:36+09:00",
+  "updatedAt": "2026-12-27T14:27:00+09:00",
   "officialHosts": [
     "kosis.kr",
     "www.ganghwa.go.kr",
@@ -404,7 +404,9 @@
     "nodam.kr",
     "events.fconline.nexon.com",
     "lod.nexon.com",
-    "www.mbest.co.kr"
+    "www.mbest.co.kr",
+    "kocca.kr",
+    "www.alba.co.kr"
   ],
   "events": [
     {

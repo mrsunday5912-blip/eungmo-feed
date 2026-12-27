@@ -1,7 +1,7 @@
 {
   "format": "eungmo-toss-v3",
   "review": "ai-double-checked",
-  "updatedAt": "2026-12-27T08:29:36+09:00",
+  "updatedAt": "2026-12-27T14:27:00+09:00",
   "officialHosts": [
     "kosis.kr",
     "www.ganghwa.go.kr",
@@ -404,7 +404,9 @@
     "nodam.kr",
     "events.fconline.nexon.com",
     "lod.nexon.com",
-    "www.mbest.co.kr"
+    "www.mbest.co.kr",
+    "kocca.kr",
+    "www.alba.co.kr"
   ],
   "events": [
     {
@@ -1434,26 +1436,6 @@
       "verifiedAt": "2026-12-27"
     },
     {
-      "id": "eungmo-20261227-vm19605",
-      "title": "[사계절] 《모두를 위한 에너지 전환》 출간 기념 적립금 퀴즈 이벤트",
-      "organizer": "예스24(사계절)",
-      "prize": "공식 페이지에서 확인",
-      "rules": "공식 페이지에서 참여 방법 확인",
-      "source": "company",
-      "category": "quiz",
-      "startDate": null,
-      "deadline": "2026-12-27",
-      "deadlineTime": null,
-      "announcementDate": null,
-      "announcementMethod": "공식 페이지에서 발표 방법 확인",
-      "referenceUrl": "https://event.yes24.com/template?eventNo=278695",
-      "entryUrl": null,
-      "announcementUrl": null,
-      "resultUrl": null,
-      "firstPublishedOn": "2026-12-27",
-      "verifiedAt": "2026-12-27"
-    },
-    {
       "id": "eungmo-20261224-vm15811",
       "title": "COLORFUL BATTLE-AX B850M-PLUS S WIFI7 V14 도우정보 룰렛",
       "organizer": "도우정보",
@@ -1624,26 +1606,6 @@
       "resultUrl": null,
       "firstPublishedOn": "2026-12-25",
       "verifiedAt": "2026-12-25"
-    },
-    {
-      "id": "eungmo-20261227-vm19606",
-      "title": "[시리즈 알림] 『꼬마 흡혈귀 21』 시리즈 완결 : 시리즈 알림 신청 + 기대평",
-      "organizer": "예스24",
-      "prize": "공식 페이지에서 확인",
-      "rules": "공식 페이지에서 참여 방법 확인",
-      "source": "company",
-      "category": "event",
-      "startDate": null,
-      "deadline": "2026-12-28",
-      "deadlineTime": null,
-      "announcementDate": null,
-      "announcementMethod": "공식 페이지에서 발표 방법 확인",
-      "referenceUrl": "https://event.yes24.com/template?eventNo=279376",
-      "entryUrl": null,
-      "announcementUrl": null,
-      "resultUrl": null,
-      "firstPublishedOn": "2026-12-27",
-      "verifiedAt": "2026-12-27"
     },
     {
       "id": "eungmo-20261224-vm15797",
@@ -2380,6 +2342,54 @@
       "resultUrl": null,
       "firstPublishedOn": "2026-12-24",
       "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "eungmo-20261224-vm15846",
+      "title": "[오늘의 한국문학] 12월 리뷰 이벤트",
+      "organizer": "알라딘",
+      "prize": "적립금 2천 원 · 50명",
+      "rules": "대상 도서의 리뷰를 500자 이상 작성합니다.",
+      "source": "company",
+      "category": "event",
+      "startDate": null,
+      "deadline": "2026-12-31",
+      "deadlineTime": null,
+      "announcementDate": null,
+      "announcementMethod": "공식 페이지에서 발표 방법 확인",
+      "referenceUrl": "https://www.aladin.co.kr/events/wevent.aspx?EventId=319018",
+      "entryUrl": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-24",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "id": "eungmo-20261224-vm15852",
+      "title": "<엄마의 무릎 성경: 신약> 기대평 댓글 이벤트",
+      "organizer": "알라딘",
+      "source": "company",
+      "category": "event",
+      "prize": "아메리카노 기프티콘 · 추첨 5명",
+      "startDate": null,
+      "deadline": "2026-12-31",
+      "deadlineTime": null,
+      "announcementDate": null,
+      "announcementMethod": "발표 일정과 방법은 주최 행사 페이지에서 확인해 주세요.",
+      "rules": "엄마의 무릎 성경: 신약 기대평을 남겨요. 알라딘 로그인이 필요하며 회원정보의 주소와 연락처를 정확히 등록해야 해요.",
+      "referenceUrl": "https://www.aladin.co.kr/events/wevent.aspx?EventId=318591",
+      "entryUrl": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-24",
+      "verifiedAt": "2026-12-24",
+      "image": {
+        "wide": "images/eungmo-20261224-vm15852-wide.webp",
+        "square": "images/eungmo-20261224-vm15852-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
     }
   ],
   "companyHosts": {
