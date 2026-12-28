@@ -1,7 +1,7 @@
 {
   "format": "eungmo-toss-v3",
   "review": "ai-double-checked",
-  "updatedAt": "2026-12-28T08:29:53+09:00",
+  "updatedAt": "2026-12-28T20:22:19+09:00",
   "officialHosts": [
     "1894.or.kr",
     "academy.visitkorea.or.kr",
@@ -416,65 +416,12 @@
     "h-event.hyundai.com",
     "www.samsun.or.kr",
     "scourt.go.kr",
-    "yongsannews.com"
+    "yongsannews.com",
+    "talk.daegu.go.kr",
+    "www.nhfire.co.kr",
+    "www.scourt.go.kr"
   ],
   "events": [
-    {
-      "id": "koat-agency-awareness-survey-2026",
-      "title": "2026년 한국농업기술진흥원 기관 인지도 설문조사",
-      "organizer": "한국농업기술진흥원",
-      "source": "public",
-      "category": "survey",
-      "prize": "약 1만 원 상당 경품 · 추첨 20명",
-      "startDate": "2026-12-17",
-      "deadline": "2026-12-28",
-      "deadlineTime": "16:00",
-      "announcementDate": null,
-      "announcementMethod": "발표 일정과 방법은 응모 페이지에서 확인해 주세요.",
-      "rules": "국민 누구나 기관 인지도와 정보 채널에 관한 설문 10문항에 응답할 수 있어요. 경품은 무작위 품목으로 발송하며, 발송용으로 수집한 정보는 1개월간 보관 후 폐기해요.",
-      "referenceUrl": "https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=a38cf854d53f4fd4a56bbf6958623206",
-      "entryUrl": null,
-      "announcementUrl": null,
-      "resultUrl": null,
-      "firstPublishedOn": "2026-12-19",
-      "verifiedAt": "2026-12-19",
-      "image": {
-        "wide": "images/koat-agency-awareness-survey-2026-wide.webp",
-        "square": "images/koat-agency-awareness-survey-2026-square.webp",
-        "kind": "ai",
-        "credit": "AI 이미지",
-        "sourceUrl": null,
-        "license": null
-      }
-    },
-    {
-      "id": "prep1208-pc2195",
-      "title": "2026년 12월 계양도서관 어린이 독서퀴즈",
-      "organizer": "인천광역시교육청계양도서관",
-      "category": "quiz",
-      "source": "public",
-      "prize": "상세 경품은 주최 안내에서 확인해요.",
-      "startDate": "2026-12-01",
-      "deadline": "2026-12-28",
-      "deadlineTime": "17:00",
-      "announcementDate": null,
-      "announcementMethod": "당첨자 발표 일정과 방법은 주최 안내에서 확인해요.",
-      "rules": "유아·초등학생·학부모 대상 독서퀴즈예요. 공식 안내의 QR코드로 온라인 참여하며 자세한 조건은 주최 안내를 확인해요.",
-      "referenceUrl": "https://lib.ice.go.kr/gyeyang/board/view.do?board_idx=1448848&manage_idx=108&menu_idx=87",
-      "entryUrl": null,
-      "announcementUrl": null,
-      "resultUrl": null,
-      "firstPublishedOn": "2026-12-08",
-      "verifiedAt": "2026-12-08",
-      "image": {
-        "wide": "images/prep1208-pc2195-wide.webp",
-        "square": "images/prep1208-pc2195-square.webp",
-        "kind": "ai",
-        "credit": "AI 이미지",
-        "sourceUrl": null,
-        "license": null
-      }
-    },
     {
       "id": "eungmo-20261220-vm5956",
       "title": "2026 EBS 고객만족도 설문조사",
@@ -982,6 +929,34 @@
       "image": {
         "wide": "images/kr-webzine-131-ox-quiz-2026-wide.webp",
         "square": "images/kr-webzine-131-ox-quiz-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      },
+      "source": "public"
+    },
+    {
+      "id": "kr-webzine-131-railro-event-2026",
+      "title": "철길로 미래로 11·12월호 레일로 찾기",
+      "organizer": "국가철도공단",
+      "category": "quiz",
+      "prize": "5천 원 상당 커피 쿠폰 · 10명(선정 방식 미기재)",
+      "startDate": null,
+      "deadline": "2026-12-31",
+      "deadlineTime": null,
+      "announcementDate": null,
+      "announcementMethod": "2027년 1·2월호 웹진 오픈일. 정확한 날짜는 미공개예요.",
+      "rules": "11·12월호 웹진의 페이지마다 숨은 레일로 스티커 5개를 찾아 클릭하고 응모 정보를 제출해요. 선정 방식은 공고에 안내되지 않았어요.",
+      "referenceUrl": "https://kr.enewsstory.com/131/sub3_8.html",
+      "entryUrl": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "image": {
+        "wide": "images/kr-webzine-131-railro-event-2026-wide.webp",
+        "square": "images/kr-webzine-131-railro-event-2026-square.webp",
         "kind": "ai",
         "credit": "AI 이미지",
         "sourceUrl": null,
@@ -2408,6 +2383,34 @@
       "resultUrl": null,
       "firstPublishedOn": "2026-12-27",
       "verifiedAt": "2026-12-27"
+    },
+    {
+      "id": "kumon-wings-kimyoungchul-event-2026",
+      "title": "구몬학습 X 김영철 하루 15분 성인구몬 이벤트",
+      "organizer": "교원구몬",
+      "source": "company",
+      "category": "event",
+      "prize": "갤럭시 워치9 1명 · 메디큐브 부스터 프로 미니 플러스 3명 · 쿠팡 기프트카드 3만원 80명 · 메가커피 아메리카노 200명(총 284명 추첨)",
+      "startDate": "2026-12-11",
+      "deadline": "2026-12-31",
+      "deadlineTime": null,
+      "announcementDate": null,
+      "announcementMethod": "2027년 1월 3주 차 구몬 홈페이지 발표",
+      "rules": "공식 이벤트 페이지에서 외국어 학습 무료 상담을 신청하고 지역 담당자 전화 상담을 마치면 추첨에 자동 응모돼요. 지역 및 접수 사정에 따라 상담이 제한될 수 있으며 5만원 초과 경품은 제세공과금 22%가 발생해요.",
+      "referenceUrl": "https://www.kumon.co.kr/event/WINGS",
+      "entryUrl": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-13",
+      "verifiedAt": "2026-12-13",
+      "image": {
+        "wide": "images/kumon-wings-kimyoungchul-event-2026-wide.webp",
+        "square": "images/kumon-wings-kimyoungchul-event-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
     }
   ],
   "companyHosts": {
