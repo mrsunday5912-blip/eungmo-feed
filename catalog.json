@@ -1,7 +1,7 @@
 {
   "format": "eungmo-toss-v1",
   "review": "ai-double-checked",
-  "updatedAt": "2026-12-30T14:58:35+09:00",
+  "updatedAt": "2026-12-31T08:24:53+09:00",
   "officialHosts": [
     "1894.or.kr",
     "academy.visitkorea.or.kr",
@@ -437,59 +437,11 @@
     "tsmagazine.co.kr",
     "www.aomeitech.com",
     "www.fis.kr",
-    "zeus.com2us.com"
+    "zeus.com2us.com",
+    "unipluscenter.go.kr",
+    "www.icheon.go.kr"
   ],
   "events": [
-    {
-      "id": "ansan-newsletter-2026-12-wish",
-      "title": "안산톡톡 12월 독자참여 2027년 새해 바람",
-      "organizer": "안산시",
-      "category": "event",
-      "prize": "1만원 상당 모바일 상품권 · 100명 추첨",
-      "startDate": "2026-11-30",
-      "deadline": "2026-12-30",
-      "announcementDate": null,
-      "announcementMethod": "발표 날짜와 방법은 공고에 안내되지 않았어요.",
-      "rules": "공식 지면의 QR코드를 스캔한 뒤 안산시에 바라는 새해 소망을 작성해요. 참여자 중 100명을 추첨해 모바일 상품권을 보내요.",
-      "entryUrl": "https://m.site.naver.com/2loSi",
-      "deadlineTime": null,
-      "referenceUrl": "https://ansan.go.kr/ansantalktalk/content/participation/event.html?pg=vv&page=1&fidx=26637&opt=&sword=",
-      "announcementUrl": null,
-      "resultUrl": null,
-      "firstPublishedOn": "2026-12-01",
-      "verifiedAt": "2026-12-01",
-      "image": {
-        "wide": "images/ansan-newsletter-2026-12-wish-wide.webp",
-        "square": "images/ansan-newsletter-2026-12-wish-square.webp",
-        "kind": "ai",
-        "credit": "AI 이미지"
-      }
-    },
-    {
-      "id": "gapyeong-jojong-reading-bingo-2026-12",
-      "title": "조종도서관 책으로 완성하는 행복 빙고",
-      "organizer": "가평군 조종도서관",
-      "category": "event",
-      "prize": "기념품 · 구체적인 종류와 수량 미기재",
-      "startDate": "2026-12-01",
-      "deadline": "2026-12-30",
-      "announcementDate": null,
-      "announcementMethod": "전체 빙고 완성 시 기념품을 증정해요. 지급 날짜와 방법은 공고에 구체적으로 안내되지 않았어요.",
-      "rules": "도서관 이용자가 조종도서관의 책으로 완성하는 행복 빙고에 참여해 전체 빙고를 완성해요. 기념품 증정이 안내돼 있으며, 빙고의 자세한 미션과 지급 수량은 도서관에서 확인해요. 방문 전 마감 여부를 전화로 확인해 달라는 안내가 있어요.",
-      "entryUrl": null,
-      "deadlineTime": null,
-      "referenceUrl": "https://www.gp.go.kr/portal/downloadBbsFile.do?atchmnflNo=97752#page=13",
-      "announcementUrl": null,
-      "resultUrl": null,
-      "firstPublishedOn": "2026-12-01",
-      "verifiedAt": "2026-12-01",
-      "image": {
-        "wide": "images/gapyeong-jojong-reading-bingo-2026-12-wide.webp",
-        "square": "images/gapyeong-jojong-reading-bingo-2026-12-square.webp",
-        "kind": "ai",
-        "credit": "AI 이미지"
-      }
-    },
     {
       "id": "eungmo-20261220-vm7659",
       "title": "광주백범기념관 12월 '이달의 나라사랑 퀴즈'",
