@@ -1,7 +1,7 @@
 {
   "format": "eungmo-toss-v3",
   "review": "ai-double-checked",
-  "updatedAt": "2026-12-30T08:29:38+09:00",
+  "updatedAt": "2026-12-30T14:58:35+09:00",
   "officialHosts": [
     "1894.or.kr",
     "academy.visitkorea.or.kr",
@@ -430,7 +430,14 @@
     "www.2030db.go.kr",
     "itour.yongin.go.kr",
     "www.momq.co.kr",
-    "www.inven.co.kr"
+    "www.inven.co.kr",
+    "funkeys.co.kr",
+    "nhallonebank.nonghyup.com",
+    "ririnco.com",
+    "tsmagazine.co.kr",
+    "www.aomeitech.com",
+    "www.fis.kr",
+    "zeus.com2us.com"
   ],
   "events": [
     {
@@ -1890,6 +1897,26 @@
       "verifiedAt": "2026-12-29"
     },
     {
+      "id": "eungmo-20261230-vm25769",
+      "title": "겨울방학 선착순 퀴즈 상품권 1천원 (EventNo=279434)",
+      "organizer": "예스24",
+      "prize": "공식 페이지에서 확인",
+      "rules": "공식 페이지에서 참여 방법 확인",
+      "source": "company",
+      "category": "quiz",
+      "startDate": null,
+      "deadline": "2026-12-31",
+      "deadlineTime": null,
+      "announcementDate": null,
+      "announcementMethod": "공식 페이지에서 발표 방법 확인",
+      "referenceUrl": "https://event.yes24.com/template?EventNo=279434",
+      "entryUrl": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-30",
+      "verifiedAt": "2026-12-30"
+    },
+    {
       "id": "kumon-wings-kimyoungchul-event-2026",
       "title": "구몬학습 X 김영철 하루 15분 성인구몬 이벤트",
       "organizer": "교원구몬",
@@ -2403,34 +2430,6 @@
       "image": {
         "wide": "images/eungmo-20261224-vm15842-wide.webp",
         "square": "images/eungmo-20261224-vm15842-square.webp",
-        "kind": "ai",
-        "credit": "AI 이미지",
-        "sourceUrl": null,
-        "license": null
-      }
-    },
-    {
-      "id": "eungmo-20261225-vm16894",
-      "title": "천선란 작가 『이토록 환한 생』 신작 알림 신청 이벤트",
-      "organizer": "예스24",
-      "prize": "YES포인트 1,000원 · 알림 신청 200명, 기대평 댓글 200명",
-      "rules": "작가 알림을 신청하고, 원하면 기대평 댓글도 남긴다. 지급일까지 신청과 문자 수신을 유지해야 한다.",
-      "source": "company",
-      "category": "event",
-      "startDate": null,
-      "deadline": "2027-01-06",
-      "deadlineTime": null,
-      "announcementDate": null,
-      "announcementMethod": "공식 페이지에서 발표 방법 확인",
-      "referenceUrl": "https://event.yes24.com/template?EventNo=278944",
-      "entryUrl": null,
-      "announcementUrl": null,
-      "resultUrl": null,
-      "firstPublishedOn": "2026-12-25",
-      "verifiedAt": "2026-12-25",
-      "image": {
-        "wide": "images/eungmo-20261225-vm16894-wide.webp",
-        "square": "images/eungmo-20261225-vm16894-square.webp",
         "kind": "ai",
         "credit": "AI 이미지",
         "sourceUrl": null,
