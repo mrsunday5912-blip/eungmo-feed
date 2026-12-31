@@ -1,7 +1,7 @@
 {
   "format": "eungmo-toss-v4",
   "review": "ai-double-checked",
-  "updatedAt": "2026-12-31T08:24:53+09:00",
+  "updatedAt": "2026-12-31T14:27:06+09:00",
   "officialHosts": [
     "1894.or.kr",
     "academy.visitkorea.or.kr",
@@ -442,34 +442,6 @@
     "www.icheon.go.kr"
   ],
   "events": [
-    {
-      "id": "eungmo-20261220-vm7659",
-      "title": "광주백범기념관 12월 '이달의 나라사랑 퀴즈'",
-      "organizer": "광주백범기념관",
-      "source": "public",
-      "category": "quiz",
-      "prize": "모바일 문화상품권 5,000원 (10명 추첨 예정)",
-      "startDate": "2026-12-01",
-      "deadline": "2026-12-31",
-      "deadlineTime": "12:00",
-      "announcementDate": "2026-12-31",
-      "announcementMethod": "12월 31일 정오 이후에 발표해요.",
-      "rules": "전국 누구나 광주백범기념관 홈페이지의 「참여 → 이달의 나라사랑 퀴즈」에서 참여해요.",
-      "referenceUrl": "https://gjkimkoo.or.kr/bbs/board.php?bo_table=4sub1&wr_id=363",
-      "entryUrl": null,
-      "announcementUrl": null,
-      "resultUrl": null,
-      "firstPublishedOn": "2026-12-20",
-      "verifiedAt": "2026-12-20",
-      "image": {
-        "wide": "images/eungmo-20261220-vm7659-wide.webp",
-        "square": "images/eungmo-20261220-vm7659-square.webp",
-        "kind": "ai",
-        "credit": "AI 이미지",
-        "sourceUrl": null,
-        "license": null
-      }
-    },
     {
       "id": "eungmo-20261222-vm12031",
       "title": "2026 에어코리아 고객만족도 조사",
@@ -1015,24 +987,32 @@
       }
     },
     {
-      "id": "eungmo-20261225-vm16867",
-      "title": "920회차 다나와 로또 이벤트 (이엠텍)",
-      "organizer": "다나와",
-      "prize": "신세계백화점 모바일 상품권 2만원권 · 3명",
-      "rules": "자세한 조건은 공식 페이지에서 확인",
-      "source": "company",
+      "id": "mohw-nodam-plus-mini-test-2026",
+      "title": "나만의 금연구독 PLUS 찾기 이벤트",
+      "organizer": "보건복지부",
+      "source": "public",
       "category": "event",
-      "startDate": null,
-      "deadline": "2026-12-31",
-      "deadlineTime": "13:00",
-      "announcementDate": null,
-      "announcementMethod": "공식 페이지에서 발표 방법 확인",
-      "referenceUrl": "https://event.danawa.com/emtek_lotto_261225",
-      "entryUrl": null,
+      "prize": "LG 스탠바이미 2 1명 · CGV 2인 패키지 10명 · GS25 모바일 상품권 30명",
+      "startDate": "2026-12-01",
+      "deadline": "2027-01-08",
+      "deadlineTime": null,
+      "announcementDate": "2027-01-29",
+      "announcementMethod": "2027년 1월 29일 금연캠페인 누리집에서 발표하고 당첨자에게 문자 또는 인스타그램 DM으로 연락할 예정이에요. 운영 사정에 따라 일정이 바뀔 수 있어요.",
+      "rules": "금연구독 PLUS 미니테스트에 참여하고 주최 측 응모 화면에서 정보를 등록해요. 테스트 참여만으로 응모할 수 있다고 안내해요. 결과 카드를 인스타그램에 올릴 때 공식 계정 태그와 지정 해시태그가 필요하며 비공개 계정이나 태그 누락은 선정에서 제외될 수 있어요. 반복 참여, 게시 여부와 반응 등을 고려한 내부 심사 안내도 함께 있어요. 5만 원 이상 경품의 제세공과금 22%는 당첨자 부담이에요.",
+      "referenceUrl": "https://www.mohw.go.kr/gallery.es?act=view&bid=0015&list_no=380703&mid=a10314000000",
+      "entryUrl": "https://nodam.kr/plus/",
       "announcementUrl": null,
       "resultUrl": null,
-      "firstPublishedOn": "2026-12-25",
-      "verifiedAt": "2026-12-25"
+      "firstPublishedOn": "2026-12-05",
+      "verifiedAt": "2026-12-05",
+      "image": {
+        "wide": "images/mohw-nodam-plus-mini-test-2026-wide.webp",
+        "square": "images/mohw-nodam-plus-mini-test-2026-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
     },
     {
       "id": "eungmo-20261222-vm12033",
@@ -2428,6 +2408,34 @@
       "image": {
         "wide": "images/eungmo-20261225-vm16894-wide.webp",
         "square": "images/eungmo-20261225-vm16894-square.webp",
+        "kind": "ai",
+        "credit": "AI 이미지",
+        "sourceUrl": null,
+        "license": null
+      }
+    },
+    {
+      "id": "eungmo-20261225-vm16882",
+      "title": "『수학 수호대』 출간 기념 한줄평 이벤트",
+      "organizer": "예스24",
+      "prize": "YES포인트 1,000원 · 100명",
+      "rules": "한줄평 이벤트이며 세부 절차는 확인 필요.",
+      "source": "company",
+      "category": "event",
+      "startDate": null,
+      "deadline": "2027-01-08",
+      "deadlineTime": null,
+      "announcementDate": null,
+      "announcementMethod": "공식 페이지에서 발표 방법 확인",
+      "referenceUrl": "https://event.yes24.com/detail?eventNo=279263",
+      "entryUrl": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2026-12-25",
+      "verifiedAt": "2026-12-25",
+      "image": {
+        "wide": "images/eungmo-20261225-vm16882-wide.webp",
+        "square": "images/eungmo-20261225-vm16882-square.webp",
         "kind": "ai",
         "credit": "AI 이미지",
         "sourceUrl": null,
