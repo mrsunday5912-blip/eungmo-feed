@@ -465,7 +465,8 @@
     "bomnae.chuncheon.go.kr",
     "airtransport.or.kr",
     "welfare.dobong.go.kr",
-    "ax.kt.com"
+    "ax.kt.com",
+    "www.thankage.com"
   ],
   "events": [
     {
@@ -2057,6 +2058,26 @@
       "verifiedAt": "2027-01-01"
     },
     {
+      "id": "eungmo-20270102-vm28012",
+      "title": "세라마이드 모찌 로션 체험단 50명 모집",
+      "organizer": "토니모리",
+      "prize": "세라마이드 모찌 로션 (50명)",
+      "rules": "토니모리 공식몰 회원만 참여할 수 있어요(신규 가입 가능) · 당첨되면 1월 15일~31일에 후기를 작성해야 해요 · 회원정보에 주소가 없으면 당첨이 취소될 수 있어요",
+      "source": "company",
+      "category": "event",
+      "startDate": "2027-01-01",
+      "deadline": "2027-01-13",
+      "deadlineTime": null,
+      "announcementDate": "2027-01-14",
+      "announcementMethod": "공식 페이지에서 발표 방법 확인",
+      "referenceUrl": "https://tonymoly.com/event/event_beautytester_view.do?i_sEventcd=BT20261228000503783",
+      "entryUrl": null,
+      "announcementUrl": null,
+      "resultUrl": null,
+      "firstPublishedOn": "2027-01-02",
+      "verifiedAt": "2027-01-02"
+    },
+    {
       "id": "eungmo-20261224-vm15787",
       "title": "마이현대 앱 푸시 동의 이벤트",
       "organizer": "현대자동차",
@@ -2367,26 +2388,6 @@
       "resultUrl": null,
       "firstPublishedOn": "2026-12-27",
       "verifiedAt": "2026-12-27"
-    },
-    {
-      "id": "eungmo-20261227-vm20079",
-      "title": "2026 온라인 북페어 출판사 찜하기 이벤트",
-      "organizer": "예스24",
-      "prize": "상품권 500원, 매일 선착순 240명",
-      "rules": "북페어 페이지에서 출판사 5곳 이상을 하트로 찜한다.",
-      "source": "company",
-      "category": "event",
-      "startDate": null,
-      "deadline": "2027-01-17",
-      "deadlineTime": null,
-      "announcementDate": null,
-      "announcementMethod": "공식 페이지에서 발표 방법 확인",
-      "referenceUrl": "https://event.yes24.com/bookfair/2026",
-      "entryUrl": null,
-      "announcementUrl": null,
-      "resultUrl": null,
-      "firstPublishedOn": "2026-12-27",
-      "verifiedAt": "2026-12-27"
     }
   ],
   "companyHosts": {
@@ -2584,6 +2585,9 @@
     ],
     "Seagate(다나와)": [
       "event.danawa.com"
+    ],
+    "토니모리": [
+      "tonymoly.com"
     ]
   },
   "officialSocial": []
